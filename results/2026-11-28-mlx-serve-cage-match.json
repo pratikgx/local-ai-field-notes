@@ -1,0 +1,78 @@
+{
+ "inkling-2-mini-4bit-oq4e-mtp": {
+  "server_generated_tokens": 629803,
+  "pi_output_tokens_sum": 629872,
+  "server_prompt_tokens": 15254108,
+  "prefix_cache_tokens": 11960072,
+  "avg_aggregate_tok_s": 87.2,
+  "peak_2min_aggregate_tok_s": 205.16,
+  "median_2min_aggregate_tok_s": 82.87,
+  "server_peak_footprint_gib": 37.21,
+  "requests_ok": 1428,
+  "requests_failed": 0,
+  "apps_working": 8,
+  "apps_perfect": 8,
+  "deep_tests_passed": 67,
+  "deep_tests_total": 67,
+  "total_files": 48,
+  "total_lines": 6283,
+  "tool_calls": 1593,
+  "tool_errors": 88,
+  "window_minutes": 120.0,
+  "measured_minutes": 120.4,
+  "concurrency": [
+   "8"
+  ]
+ },
+ "qwen3.8-27b-4bit-mtp": {
+  "server_generated_tokens": 133761,
+  "pi_output_tokens_sum": 133761,
+  "server_prompt_tokens": 2888479,
+  "prefix_cache_tokens": 697312,
+  "avg_aggregate_tok_s": 18.52,
+  "peak_2min_aggregate_tok_s": 79.13,
+  "median_2min_aggregate_tok_s": 12.95,
+  "server_peak_footprint_gib": 29.31,
+  "requests_ok": 359,
+  "requests_failed": 0,
+  "apps_working": 8,
+  "apps_perfect": 7,
+  "deep_tests_passed": 66,
+  "deep_tests_total": 67,
+  "total_files": 48,
+  "total_lines": 5988,
+  "tool_calls": 491,
+  "tool_errors": 82,
+  "window_minutes": 120.0,
+  "measured_minutes": 120.4,
+  "concurrency": [
+   "8"
+  ]
+ },
+ "qwen3.8-27b-8bit-mtp": {
+  "server_generated_tokens": 155672,
+  "pi_output_tokens_sum": 155672,
+  "server_prompt_tokens": 3889329,
+  "prefix_cache_tokens": 2290795,
+  "avg_aggregate_tok_s": 21.55,
+  "peak_2min_aggregate_tok_s": 56.2,
+  "median_2min_aggregate_tok_s": 17.03,
+  "server_peak_footprint_gib": 42.71,
+  "requests_ok": 427,
+  "requests_failed": 0,
+  "apps_working": 6,
+  "apps_perfect": 4,
+  "deep_tests_passed": 54,
+  "deep_tests_total": 67,
+  "total_files": 48,
+  "total_lines": 5977,
+  "tool_calls": 569,
+  "tool_errors": 109,
+  "window_minutes": 120.0,
+  "measured_minutes": 120.4,
+  "concurrency": [
+   "8"
+  ]
+ },
+ "_note": "bg_app fields omitted; see the public dataset for system metrics. Single 2-hour runs, 8 pi agents, mlx-serve 26.11.4 on a 64GB M5 Pro Mac mini."
+}

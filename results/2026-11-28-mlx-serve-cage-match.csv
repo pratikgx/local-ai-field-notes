@@ -1,0 +1,4 @@
+run,server_generated_tokens,pi_output_tokens_sum,server_prompt_tokens,prefix_cache_tokens,avg_aggregate_tok_s,peak_2min_aggregate_tok_s,median_2min_aggregate_tok_s,server_peak_footprint_gib,requests_ok,requests_failed,apps_working,apps_perfect,deep_tests_passed,deep_tests_total,total_files,total_lines,tool_calls,tool_errors
+inkling-2-mini-4bit-oq4e-mtp,629803,629872,15254108,11960072,87.2,205.16,82.87,37.21,1428,0,8,8,67,67,48,6283,1593,88
+qwen3.8-27b-4bit-mtp,133761,133761,2888479,697312,18.52,79.13,12.95,29.31,359,0,8,7,66,67,48,5988,491,82
+qwen3.8-27b-8bit-mtp,155672,155672,3889329,2290795,21.55,56.2,17.03,42.71,427,0,6,4,54,67,48,5977,569,109
