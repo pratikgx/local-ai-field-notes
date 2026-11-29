@@ -1,4 +1,6 @@
 type,repo,revision,updated,status,note
+dataset,pratikgx/mac-mini-subscription-day-m5-pro-bench,e40e4fffeee5c59ff5fced5ffb1303092f370b34,2026-11-28,public,notes/2026-11-28-mac-mini-subscription-day.md
+dataset,pratikgx/qwen3.8-27b-tensorfold-1.3.5-subscription-day-chat-m5-pro-mac-mini-bench,e35e317d0575e8d4c2a38a4c3b314d9fb52c4aaa,2026-11-28,public,notes/2026-11-28-mac-mini-subscription-day.md
 dataset,pratikgx/mlx-serve-26.11.4-m5-pro-mac-mini-bench,ea93322e0c7f6dfb657ed9a74a97244e5ad22243,2026-11-27,public,notes/2026-11-27-mlx-serve-8-agents.md
 model,pratikgx/Aion-1.0-Instruct-2.3B-MLX-4bit,0ac6e521e5d19972cd3519e373336a34982118d5,2026-11-26,public,notes/2026-11-25-microsoft-aion-1.0-instruct-2.3b.md
 dataset,pratikgx/aion-1.0-instruct-2.3b-m5-pro-mac-mini-bench,aa6f98197c001c97edbe5dc876dfd42b24f874c8,2026-11-26,public,notes/2026-11-25-microsoft-aion-1.0-instruct-2.3b.md
