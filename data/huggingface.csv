@@ -1,4 +1,5 @@
 type,repo,revision,updated,status,note
+dataset,pratikgx/cellgemma-e4b-m5-pro-mac-mini-bench,e25ad54835801e7b4a1e06a876e7f13c2118a497,2026-12-01,public,notes/2026-12-01-google-cellgemma-e4b.md
 dataset,pratikgx/inkling-2-mini-pi-adapted-m5-pro-mac-mini-bench,7ea7d465dc0784ad768f5aa83cb677babfea6b4c,2026-11-30,public,notes/2026-11-30-inkling-2-mini-pi-adapted.md
 dataset,pratikgx/clipstral-mistral-multimodal-embed-1b-m5-pro-mac-mini-bench,d6b91c112dec1faff767de75c2f2ebeae3b236f3,2026-11-30,public,notes/2026-11-30-mistral-clipstral-multimodal-embed.md
 dataset,pratikgx/mac-mini-subscription-day-m5-pro-bench,e40e4fffeee5c59ff5fced5ffb1303092f370b34,2026-11-28,public,notes/2026-11-28-mac-mini-subscription-day.md
