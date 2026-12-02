@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-02",
+  "timezone_label": "America/Los_Angeles",
+  "hardware": {
+    "chip": "Apple M5 Pro",
+    "ram_gb": 64,
+    "macos": "27.2.1 (26B131)",
+    "power": "AC Power",
+    "peak_bandwidth_gbs": 307
+  },
+  "runtime": {
+    "name": "mlx-lm",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.32.3.dev26+g3c5fda5c2",
+    "mlx_lm_commit": "3c5fda5c25b7a0822fbd5db7d4b9223a6f9a18ca",
+    "python": "3.12.15"
+  },
+  "background_app_running": true,
+  "settings_standard_suite": {
+    "temp": 0,
+    "thinking": "on",
+    "gen_tokens": 256,
+    "warmup": 1,
+    "timed_runs": 3,
+    "suite": "v1"
+  },
+  "builds": {
+    "official_mlx_int4": {
+      "repo": "RecursiveSI/flint-v1.1-int4",
+      "quant": "mlx-int4-gs32-qat",
+      "size_gb": 25.05,
+      "load_s": 5.4,
+      "context_sweep_median_of_3": [
+        {
+          "ctx": 512,
+          "prompt_tps": 2188.5743170123933,
+          "decode_tps": 95.99269103228521,
+          "ttft_s": 0.23516162499436177,
+          "peak_mem_gb": 25.536092216,
+          "spread": 0.0032529025617850822,
+          "effective_gbs_corrected": 159.13122773670565,
+          "utilization_corrected": 0.5183427613573474
+        },
+        {
+          "ctx": 4096,
+          "prompt_tps": 2520.3292302997684,
+          "decode_tps": 92.466786325314,
+          "ttft_s": 1.6295145000040065,
+          "peak_mem_gb": 26.259123952,
+          "spread": 0.0011882103281445273,
+          "effective_gbs_corrected": 162.79473970485847,
+          "utilization_corrected": 0.5302760250972589
+        },
+        {
+          "ctx": 16384,
+          "prompt_tps": 2198.925225635867,
+          "decode_tps": 83.89899837791181,
+          "ttft_s": 7.465304916026071,
+          "peak_mem_gb": 26.592685788,
+          "spread": 0.003867292395987261,
+          "effective_gbs_corrected": 177.269927880663,
+          "utilization_corrected": 0.5774264751813127
+        },
+        {
+          "ctx": 32768,
+          "prompt_tps": 1997.1218541287021,
+          "decode_tps": 72.20053361086757,
+          "ttft_s": 16.435800000006566,
+          "peak_mem_gb": 27.079994068,
+          "spread": 0.010619500668928214,
+          "effective_gbs_corrected": 186.46934927084558,
+          "utilization_corrected": 0.6073920171688781
+        }
+      ],
+      "quality": {
+        "math": "20/20",
+        "code": "10/10",
+        "instruction": "10/10",
+        "unclosed_think": 0,
+        "quality_gen_s": 50.36766576766968
+      },
+      "short_prompt_5run": {
+        "median_decode_tps": 101.01285361426433,
+        "min": 100.76712707012798,
+        "max": 101.03113504136702
+      },
+      "t1": {
+        "prompt_tokens": 20561,
+        "prefill_s": 10.266780416015536,
+        "prompt_tps": 2002.672616619532,
+        "decode_tps": 71.26024116243914,
+        "gen_tokens": 3237,
+        "tests": "40/40",
+        "peak_mem_gb": 26.710355676
+      },
+      "t2": {
+        "passed": true,
+        "turns": 3,
+        "total_gen_tokens": 38086,
+        "wall_s": 613.5563464170264,
+        "turn1": "no code, 24000 tokens, think unclosed",
+        "turn2_failing_lines": 14,
+        "turn3": "pass"
+      }
+    },
+    "community_mlx_8bit": {
+      "repo": "lmstudio-community/flint-v1.1-MLX-8bit",
+      "quant": "mlx-8bit-gs64",
+      "size_gb": 42.3,
+      "load_s": 16.4,
+      "context_sweep_median_of_3": [
+        {
+          "ctx": 512,
+          "prompt_tps": 1945.5989113623034,
+          "decode_tps": 72.49867361737522,
+          "ttft_s": 0.2641644579998683,
+          "peak_mem_gb": 42.77756524,
+          "spread": 0.01018697652096266,
+          "effective_gbs_corrected": 199.18240118469575,
+          "utilization_corrected": 0.648802609722136
+        },
+        {
+          "ctx": 4096,
+          "prompt_tps": 2691.780236720077,
+          "decode_tps": 70.36337564292792,
+          "ttft_s": 1.525950166018447,
+          "peak_mem_gb": 43.479690972,
+          "spread": 0.011952459054660941,
+          "effective_gbs_corrected": 200.5515125729138,
+          "utilization_corrected": 0.6532622559378299
+        },
+        {
+          "ctx": 16384,
+          "prompt_tps": 2186.2263225098554,
+          "decode_tps": 63.98935577056221,
+          "ttft_s": 7.5098085409845226,
+          "peak_mem_gb": 43.834158812,
+          "spread": 0.0010136403613247081,
+          "effective_gbs_corrected": 204.92894443877418,
+          "utilization_corrected": 0.6675209916572449
+        },
+        {
+          "ctx": 32768,
+          "prompt_tps": 1998.89438484801,
+          "decode_tps": 56.326987038311024,
+          "ttft_s": 16.42370737498277,
+          "peak_mem_gb": 44.321467092,
+          "spread": 0.0033146371636283726,
+          "effective_gbs_corrected": 206.8501262275472,
+          "utilization_corrected": 0.6737789127933134
+        }
+      ],
+      "quality": {
+        "math": "20/20",
+        "code": "10/10",
+        "instruction": "10/10",
+        "unclosed_think": 0,
+        "quality_gen_s": 55.21894884109497
+      },
+      "short_prompt_5run": {
+        "median_decode_tps": 72.58965591195498,
+        "min": 72.35529068843059,
+        "max": 72.74740248115873
+      },
+      "short_prompt_3run_contaminated": {
+        "median_decode_tps": 36.434479981814015,
+        "runs": [
+          70.19419557066561,
+          36.434479981814015,
+          35.454005220836564
+        ],
+        "note": "runs 2 and 3 were slowed by a background app; use the 5-run median"
+      },
+      "t1": {
+        "prompt_tokens": 20561,
+        "prefill_s": 13.557941374980146,
+        "prompt_tps": 1516.5281683503451,
+        "decode_tps": 52.58228185788847,
+        "gen_tokens": 1297,
+        "tests": "40/40",
+        "peak_mem_gb": 43.9518287
+      },
+      "t2": {
+        "passed": true,
+        "turns": 3,
+        "total_gen_tokens": 27125,
+        "wall_s": 444.2962039990234,
+        "turn1_failing_lines": 8,
+        "turn2_failing_lines": 4,
+        "turn3": "pass"
+      }
+    }
+  },
+  "huggingface_dataset": "https://huggingface.co/datasets/pratikgx/flint-1.1-m5-pro-mac-mini-bench",
+  "note": "https://github.com/pratikgx/local-ai-field-notes/blob/main/notes/2026-12-02-recursive-flint-1.1.md"
+}

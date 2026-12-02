@@ -1,0 +1,9 @@
+build,repo,quant,context,prompt_tps,decode_tps,ttft_s,peak_mem_gb,effective_gbs_corrected,utilization_corrected
+official_mlx_int4,RecursiveSI/flint-v1.1-int4,mlx-int4-gs32-qat,512,2188.6,95.99,0.235,25.54,159.1,0.5183
+official_mlx_int4,RecursiveSI/flint-v1.1-int4,mlx-int4-gs32-qat,4096,2520.3,92.47,1.63,26.26,162.8,0.5303
+official_mlx_int4,RecursiveSI/flint-v1.1-int4,mlx-int4-gs32-qat,16384,2198.9,83.9,7.465,26.59,177.3,0.5774
+official_mlx_int4,RecursiveSI/flint-v1.1-int4,mlx-int4-gs32-qat,32768,1997.1,72.2,16.436,27.08,186.5,0.6074
+community_mlx_8bit,lmstudio-community/flint-v1.1-MLX-8bit,mlx-8bit-gs64,512,1945.6,72.5,0.264,42.78,199.2,0.6488
+community_mlx_8bit,lmstudio-community/flint-v1.1-MLX-8bit,mlx-8bit-gs64,4096,2691.8,70.36,1.526,43.48,200.6,0.6533
+community_mlx_8bit,lmstudio-community/flint-v1.1-MLX-8bit,mlx-8bit-gs64,16384,2186.2,63.99,7.51,43.83,204.9,0.6675
+community_mlx_8bit,lmstudio-community/flint-v1.1-MLX-8bit,mlx-8bit-gs64,32768,1998.9,56.33,16.424,44.32,206.9,0.6738
