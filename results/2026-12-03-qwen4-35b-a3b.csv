@@ -1,0 +1,5 @@
+build,repo,quant,context,prompt_tps,decode_tps,ttft_s,peak_mem_gb,effective_gbs,utilization
+community_mlx_4bit_text,mlx-community/Qwen4-35B-A3B-4bit-text,mlx-4bit-gs64,512,1603.0,69.76,0.321,32.3,133.4,0.4346
+community_mlx_4bit_text,mlx-community/Qwen4-35B-A3B-4bit-text,mlx-4bit-gs64,4096,2070.8,63.7,1.982,33.42,126.5,0.4121
+community_mlx_4bit_text,mlx-community/Qwen4-35B-A3B-4bit-text,mlx-4bit-gs64,16384,1910.4,62.84,8.589,33.88,140.6,0.458
+community_mlx_4bit_text,mlx-community/Qwen4-35B-A3B-4bit-text,mlx-4bit-gs64,32768,1901.8,61.81,17.255,34.53,159.0,0.5181

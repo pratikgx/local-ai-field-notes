@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "timezone_label": "America/Los_Angeles",
+  "hardware": {
+    "chip": "Apple M5 Pro",
+    "ram_gb": 64,
+    "macos": "27.2.1 (26B131)",
+    "power": "AC Power",
+    "peak_bandwidth_gbs": 307
+  },
+  "runtime": {
+    "name": "mlx-lm",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.32.3.dev27+g7b35ab571",
+    "mlx_lm_commit": "7b35ab57159442082a64f0a8282ea61b4940cd17",
+    "python": "3.12.15",
+    "source": "git PR #2140 (draft, text-only)"
+  },
+  "background_app_paused_at_pratiks_request": true,
+  "settings_standard_suite": {
+    "temp": 0,
+    "thinking": "off",
+    "gen_tokens": 256,
+    "warmup": 1,
+    "timed_runs": 3,
+    "suite": "v1"
+  },
+  "build": {
+    "repo": "mlx-community/Qwen4-35B-A3B-4bit-text",
+    "quant": "mlx-4bit-gs64",
+    "size_gb": 31.26,
+    "bits_per_weight_overall": 4.401,
+    "load_s": 2.0,
+    "load_s_note": "warm cache after hello and suite smoke, not a cold load",
+    "context_sweep_median_of_3": [
+      {
+        "ctx": 512,
+        "prompt_tps": 1602.9932992946226,
+        "decode_tps": 69.75741993410563,
+        "ttft_s": 0.3205798749695532,
+        "peak_mem_gb": 32.297926124,
+        "spread": 0.002153822192882804,
+        "effective_gbs": 133.41318848178045,
+        "utilization": 0.4345706465204575
+      },
+      {
+        "ctx": 4096,
+        "prompt_tps": 2070.7707563808654,
+        "decode_tps": 63.703324318153335,
+        "ttft_s": 1.9818965420126915,
+        "peak_mem_gb": 33.41864629,
+        "spread": 0.0019854299227322365,
+        "effective_gbs": 126.51039076805014,
+        "utilization": 0.4120859634138441
+      },
+      {
+        "ctx": 16384,
+        "prompt_tps": 1910.403812101404,
+        "decode_tps": 62.836335212730475,
+        "ttft_s": 8.589087041968014,
+        "peak_mem_gb": 33.877973932,
+        "spread": 0.0019656223847131344,
+        "effective_gbs": 140.60189196962767,
+        "utilization": 0.4579866187935755
+      },
+      {
+        "ctx": 32768,
+        "prompt_tps": 1901.8412926611463,
+        "decode_tps": 61.80937840259489,
+        "ttft_s": 17.255186083028093,
+        "peak_mem_gb": 34.531088156,
+        "spread": 0.006720068038756441,
+        "effective_gbs": 159.04377056173024,
+        "utilization": 0.5180578845658965
+      }
+    ],
+    "quality": {
+      "math": "20/20",
+      "code": "6/10",
+      "instruction": "9/10",
+      "unclosed_think": 0,
+      "quality_gen_s": 33.552571058273315,
+      "code_note": "Automatic score. At least three misses look like the scorer used a later example block instead of the function definition."
+    },
+    "needles": [
+      {
+        "ctx": 32768,
+        "depth": 0.1,
+        "ok": true
+      },
+      {
+        "ctx": 32768,
+        "depth": 0.3,
+        "ok": true
+      },
+      {
+        "ctx": 32768,
+        "depth": 0.5,
+        "ok": true
+      },
+      {
+        "ctx": 32768,
+        "depth": 0.7,
+        "ok": true
+      },
+      {
+        "ctx": 32768,
+        "depth": 0.9,
+        "ok": true
+      },
+      {
+        "ctx": 65536,
+        "depth": 0.25,
+        "ok": true
+      },
+      {
+        "ctx": 65536,
+        "depth": 0.5,
+        "ok": true
+      },
+      {
+        "ctx": 65536,
+        "depth": 0.75,
+        "ok": true
+      }
+    ]
+  },
+  "huggingface_dataset": "pratikgx/qwen4-35b-a3b-m5-pro-mac-mini-bench",
+  "note": "notes/2026-12-03-qwen4-35b-a3b.md"
+}
