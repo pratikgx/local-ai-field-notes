@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-04",
+  "timezone_label": "America/Los_Angeles",
+  "hardware": {
+    "chip": "Apple M5 Pro",
+    "ram_gb": 64,
+    "macos": "27.2.1",
+    "power": "AC Power",
+    "peak_bandwidth_gbs": 307
+  },
+  "runtime_mlx": {
+    "name": "mlx-lm",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.32.3.dev27+g7b35ab571",
+    "mlx_lm_commit": "7b35ab57159442082a64f0a8282ea61b4940cd17",
+    "python": "3.12.15",
+    "source": "git PR #2140 (draft, text-only)"
+  },
+  "runtime_splash": {
+    "name": "Splash",
+    "version": "1.7.6",
+    "publisher": "Inco AI",
+    "source": "official incoai/splash release tarball splash-1.7.6-arm64-macos26.tar.gz",
+    "sha256": "c46573ebf623a2a7e54c9a1a8b676783bdca6a9ff013a47cf26743f75ef93765",
+    "draft_model": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "draft_by": "RadixArk",
+    "speculative_decoding": true,
+    "ssd_cache": "off",
+    "unique_prompt_ids": true,
+    "cache_n_on_timed_runs": 0
+  },
+  "background_app_paused_at_pratiks_request": true,
+  "settings": {
+    "temp": 0,
+    "thinking": "off",
+    "gen_tokens": 256,
+    "timed_runs": 3,
+    "mlx_warmup": "1 at 512 and 32K, none at 128K",
+    "prompts": "same suite v1 family as 2026-12-03"
+  },
+  "build": {
+    "repo": "mlx-community/Qwen4-35B-A3B-4bit-text",
+    "quant": "mlx-4bit-gs64",
+    "size_gb": 31.26,
+    "snapshot": "a273992c21ffb7ce7fdfd67c360a6497d5bb364f"
+  },
+  "huggingface_dataset": "pratikgx/qwen4-35b-a3b-round2-m5-pro-mac-mini-bench",
+  "huggingface_dataset_sha": "240d9f9d4320426cfbd8ac517c9abfbdb43634f2",
+  "round1_dataset": "pratikgx/qwen4-35b-a3b-m5-pro-mac-mini-bench",
+  "note": "notes/2026-12-04-qwen4-35b-a3b-round2.md",
+  "headline": {
+    "mlx_512_decode_tps": 64.2,
+    "mlx_32k_decode_tps": 60.3,
+    "mlx_128k_decode_tps": 53.4,
+    "splash_512_decode_tps": 121.2,
+    "splash_32k_decode_tps": 123.2,
+    "needles_128k": "3/3",
+    "concurrency_4_agg_tps": 158.0
+  },
+  "mlx_perf_median": [
+    {
+      "ctx": 512,
+      "prompt_tps": 1553.9482954679643,
+      "gen_tps": 64.18909640814738,
+      "ttft_s": 0.3307809170219116,
+      "peak_mem_gb": 32.297926124,
+      "runs_gen_tps": [
+        66.28724841729556,
+        64.18909640814738,
+        63.67598079230316
+      ]
+    },
+    {
+      "ctx": 32768,
+      "prompt_tps": 1817.8876570570412,
+      "gen_tps": 60.32847499619865,
+      "ttft_s": 18.050800124998204,
+      "peak_mem_gb": 34.530924316,
+      "runs_gen_tps": [
+        60.11274132433119,
+        60.32847499619865,
+        60.358229628949005
+      ]
+    },
+    {
+      "ctx": 131072,
+      "prompt_tps": 1508.931994684739,
+      "gen_tps": 53.43446501606293,
+      "ttft_s": 86.97016116598388,
+      "peak_mem_gb": 37.601312545,
+      "runs_gen_tps": [
+        52.98118961792745,
+        53.43446501606293,
+        54.82737355133428
+      ],
+      "warmup": false
+    }
+  ],
+  "splash_perf_median": [
+    {
+      "ctx": 512,
+      "prompt_tps": 2454.8375849298413,
+      "gen_tps": 121.22646958570496,
+      "ttft_s": 0.212234,
+      "peak_mem_gb": 22.070935552,
+      "runs_gen_tps": [
+        121.22646958570496,
+        119.10934237630146,
+        123.63192787264845
+      ],
+      "draft_accepted_over_n": [
+        "150/459",
+        "145/443",
+        "150/423"
+      ]
+    },
+    {
+      "ctx": 32768,
+      "prompt_tps": 2265.015758704606,
+      "gen_tps": 123.21203631807646,
+      "ttft_s": 14.470098,
+      "peak_mem_gb": 23.322279936,
+      "runs_gen_tps": [
+        207.14933273544347,
+        123.21203631807646,
+        117.3024305063601
+      ],
+      "draft_accepted_over_n": [
+        "195/291",
+        "154/433",
+        "150/460"
+      ]
+    }
+  ],
+  "needles_128k": [
+    {
+      "depth": 0.25,
+      "ok": true,
+      "prompt_tokens": 131008,
+      "prompt_tps": 1500.846579711565,
+      "ttft_s": 87.3940603749943,
+      "peak_mem_gb": 37.61827112
+    },
+    {
+      "depth": 0.5,
+      "ok": true,
+      "prompt_tokens": 131008,
+      "prompt_tps": 1488.9181856069588,
+      "ttft_s": 88.0886112920125,
+      "peak_mem_gb": 37.618254736
+    },
+    {
+      "depth": 0.75,
+      "ok": true,
+      "prompt_tokens": 131008,
+      "prompt_tps": 1459.7034878973561,
+      "ttft_s": 89.8519071249757,
+      "peak_mem_gb": 37.61827112
+    }
+  ],
+  "concurrency_mlx_batch": [
+    {
+      "n": 1,
+      "agg_gen_tps": 59.69438570317543,
+      "per_req_gen_tps": 59.69438570317543,
+      "agg_e2e_tps": 55.40448674536018,
+      "peak_mem_gb": 32.25154192,
+      "wall_s": 4.620564417040441
+    },
+    {
+      "n": 2,
+      "agg_gen_tps": 103.07159735642594,
+      "per_req_gen_tps": 51.53579867821297,
+      "agg_e2e_tps": 92.57111527678985,
+      "peak_mem_gb": 32.850979328,
+      "wall_s": 5.530882916005794
+    },
+    {
+      "n": 4,
+      "agg_gen_tps": 157.96962543805842,
+      "per_req_gen_tps": 39.492406359514604,
+      "agg_e2e_tps": 135.35475585392587,
+      "peak_mem_gb": 33.675871956,
+      "wall_s": 7.565304916992318
+    }
+  ],
+  "caveats": [
+    "Splash uses speculative decoding with the RadixArk DFlash2 draft; not apples to apples with plain MLX.",
+    "One 32K Splash run hit 207.1 tok/s; headline is the median 123.2 tok/s.",
+    "Splash streams about 11 GB of the n-gram table from SSD by default, which lowers reported peak memory.",
+    "MLX 512 decode was 64.2 tok/s vs 69.8 in round 1; mediaanalysisd was using CPU at the start of the 512 runs.",
+    "6-bit, 8-bit, llama.cpp, TensorFold and Qwegn were not run."
+  ]
+}
