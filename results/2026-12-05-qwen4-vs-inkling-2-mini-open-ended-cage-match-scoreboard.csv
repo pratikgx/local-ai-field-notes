@@ -1,0 +1,9 @@
+app,Qwen4-35B-A3B 4-bit works,Inkling 2 Mini 4-bit works,Qwen4-35B-A3B 4-bit deep,Inkling 2 Mini 4-bit deep,Qwen4 finish_s,Inkling finish_s,Qwen4 reason,Inkling reason
+Snake,no,yes,4/7,7/7,1430.3,531.1,declared_done,declared_done
+Expenses,yes,yes,7/7,7/7,997.5,560.2,declared_done,declared_done
+Kanban,no,yes,1/7,7/7,979.8,459.1,declared_done,declared_done
+Pomodoro,yes,yes,7/7,7/7,408.1,492.7,declared_done,declared_done
+Markdown to HTML,no,no,11/11,11/11,12147.2,630.1,declared_done,declared_done
+Todo API,yes,yes,9/9,9/9,534.0,504.9,declared_done,declared_done
+Unit converter,yes,yes,10/11,11/11,2084.3,719.7,declared_done,declared_done
+Typing test,yes,yes,8/8,8/8,832.8,572.8,declared_done,declared_done

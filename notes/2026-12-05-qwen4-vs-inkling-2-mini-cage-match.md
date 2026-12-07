@@ -10,6 +10,8 @@ Qwen4 ran from 10:59 PM on 4 December to 12:59 AM on 5 December. Inkling 2 Mini 
 
 The public dataset is [pratikgx/qwen4-vs-inkling-2-mini-cage-match-m5-pro-mac-mini-bench](https://huggingface.co/datasets/pratikgx/qwen4-vs-inkling-2-mini-cage-match-m5-pro-mac-mini-bench). Raw numbers are also in [results/2026-12-05-qwen4-vs-inkling-2-mini-cage-match.json](../results/2026-12-05-qwen4-vs-inkling-2-mini-cage-match.json).
 
+A follow-up open-ended run, with thinking off, is in [Open-ended cage match: Qwen4-35B-A3B vs Inkling 2 Mini](2026-12-05-qwen4-vs-inkling-2-mini-open-ended-cage-match.md).
+
 ## Headline
 
 Qwen4-35B-A3B 4-bit passed 47/67 deep tests and built 6/8 working apps, at 135.0 tok/s aggregate, with a 34.9 GiB peak. Inkling 2 Mini 4-bit passed 41/67 tests and built 5/8 working apps, at 112.6 tok/s, with a 46.7 GiB peak. Together the server served 1,072 requests with 0 failed. Swap never grew, and concurrency stayed at 8.
