@@ -1,4 +1,5 @@
 type,repo,revision,updated,status,note
+dataset,pratikgx/openembed-m5-pro-mac-mini-bench,536c8da8284ea7421bc79f64a2ec1cb1812fd088,2026-12-06,public,notes/2026-12-02-ucsc-openembed.md
 dataset,pratikgx/olmicro-base-m5-pro-mac-mini-bench,bbbb44938934b92e6625472b898c821ca2073f25,2026-12-06,public,notes/2026-11-30-allenai-olmicro-base.md
 dataset,pratikgx/qwen4-vs-inkling-2-mini-cage-match-m5-pro-mac-mini-bench,664d6e816dc23475dc259951d6e369e34aff355b,2026-12-05,public,notes/2026-12-05-qwen4-vs-inkling-2-mini-cage-match.md
 dataset,pratikgx/qwen4-35b-a3b-round2-m5-pro-mac-mini-bench,240d9f9d4320426cfbd8ac517c9abfbdb43634f2,2026-12-04,public,notes/2026-12-04-qwen4-35b-a3b-round2.md
