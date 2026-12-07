@@ -1,0 +1,278 @@
+{
+  "suite": "olmicro-v1",
+  "date": "2026-11-30",
+  "timezone": "America/Vancouver (UTC-7)",
+  "hardware": {
+    "machine": "Mac mini",
+    "chip": "Apple M5 Pro",
+    "unified_memory_gb": 64,
+    "macos": "27.2.1 (26B131)",
+    "peak_bandwidth_gb_s": 307
+  },
+  "runtime": {
+    "framework": "PyTorch",
+    "torch": "2.11.0",
+    "device": "mps",
+    "dtype": "bfloat16",
+    "attn_implementation": "sdpa",
+    "transformers": "5.15.1",
+    "python": "3.13.16",
+    "trust_remote_code": true,
+    "mlx": "not used; mlx-lm 0.32.2 has no olmicro model type",
+    "flash_linear_attention": "not used; built-in PyTorch Gated DeltaNet fallback"
+  },
+  "method": {
+    "temperature": 0,
+    "seed": 42,
+    "gen_tokens": 256,
+    "warmup": 1,
+    "timed_runs": 3,
+    "stat": "median; spread is (max-min)/median",
+    "contexts_completed": [
+      512,
+      8192
+    ],
+    "contexts_not_completed": [
+      32768,
+      65536
+    ],
+    "background_app": "A background app was left running and was not paused or stopped during official timed cells."
+  },
+  "long_context": {
+    "status": "not completed",
+    "summary": "A 32,768-token timed prefill of Olmicro 2.7B ran out of memory and was not finished. A first single-forward attempt failed while allocating a 68,719,476,736-byte Metal buffer. A later 256-token chunked retry reached 20,480 of 32,768 tokens, then the process grew to 47.03 GiB of resident pages and was killed by the operating system. A 65,536-token prefill was not run. An earlier 2,048-token chunked attempt the same morning also ran out of memory (43.17 GiB resident) and the machine rebooted.",
+    "2.7B_32768": "ran out of memory; not finished",
+    "65536": "not run",
+    "claimed_2.7B_65536_context_memory_gib": 1.55,
+    "claimed_memory_basis": "arithmetic from measured 24 KiB/token KV plus fixed recurrent and conv state, not a live 64k prefill"
+  },
+  "models": {
+    "275M": {
+      "name": "275M",
+      "repo": "allenai/olmicro-275m-base",
+      "nparams": 275493760,
+      "load_s_median": 2.4822715000000244,
+      "load_s_spread": 0.05091571369212499,
+      "speed": {
+        "512": {
+          "prefill_tok_s_median": 9344.202344027959,
+          "prefill_tok_s_spread": 0.1447756449223063,
+          "decode_tok_s_median": 85.84283200197245,
+          "decode_tok_s_spread": 0.006137691011049083,
+          "context_gib_after_prefill_median": 0.01190185546875,
+          "kv_bytes_median": 4194304,
+          "recurrent_bytes_median": 8388608,
+          "conv_bytes_median": 196608,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "8192": {
+          "prefill_tok_s_median": 10516.364579492976,
+          "prefill_tok_s_spread": 0.009704792503794376,
+          "decode_tok_s_median": 76.29678738467285,
+          "decode_tok_s_spread": 0.001725079352053528,
+          "context_gib_after_prefill_median": 0.07049560546875,
+          "kv_bytes_median": 67108864,
+          "recurrent_bytes_median": 8388608,
+          "conv_bytes_median": 196608,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "32768": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        },
+        "65536": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        }
+      },
+      "needles": {
+        "8192": {
+          "hit": 3,
+          "total": 3
+        },
+        "32768": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        },
+        "65536": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        }
+      }
+    },
+    "450M": {
+      "name": "450M",
+      "repo": "allenai/olmicro-450m-base",
+      "nparams": 454166976,
+      "load_s_median": 2.4728961660002824,
+      "load_s_spread": 0.01667560594282344,
+      "speed": {
+        "512": {
+          "prefill_tok_s_median": 3783.1312615162383,
+          "prefill_tok_s_spread": 0.14820143563690868,
+          "decode_tok_s_median": 37.50837413644741,
+          "decode_tok_s_spread": 0.0017971460297228508,
+          "context_gib_after_prefill_median": 0.017852783203125,
+          "kv_bytes_median": 6291456,
+          "recurrent_bytes_median": 12582912,
+          "conv_bytes_median": 294912,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "8192": {
+          "prefill_tok_s_median": 3460.5911911539847,
+          "prefill_tok_s_spread": 0.07072573188212848,
+          "decode_tok_s_median": 34.6611856410338,
+          "decode_tok_s_spread": 0.16184288715054365,
+          "context_gib_after_prefill_median": 0.105743408203125,
+          "kv_bytes_median": 100663296,
+          "recurrent_bytes_median": 12582912,
+          "conv_bytes_median": 294912,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        }
+      },
+      "needles": {
+        "8192": {
+          "hit": 3,
+          "total": 3
+        }
+      }
+    },
+    "810M": {
+      "name": "810M",
+      "repo": "allenai/olmicro-810m-base",
+      "nparams": 810354816,
+      "load_s_median": 2.419093125001382,
+      "load_s_spread": 0.028978955493495513,
+      "speed": {
+        "512": {
+          "prefill_tok_s_median": 1692.3037127499865,
+          "prefill_tok_s_spread": 0.2333507243229837,
+          "decode_tok_s_median": 30.05322987692051,
+          "decode_tok_s_spread": 0.07162509915780944,
+          "context_gib_after_prefill_median": 0.02984619140625,
+          "kv_bytes_median": 6291456,
+          "recurrent_bytes_median": 25165824,
+          "conv_bytes_median": 589824,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "8192": {
+          "prefill_tok_s_median": 1908.0566649438945,
+          "prefill_tok_s_spread": 0.10879396970882452,
+          "decode_tok_s_median": 19.04737369221946,
+          "decode_tok_s_spread": 0.23194678350714573,
+          "context_gib_after_prefill_median": 0.11773681640625,
+          "kv_bytes_median": 100663296,
+          "recurrent_bytes_median": 25165824,
+          "conv_bytes_median": 589824,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        }
+      },
+      "needles": {
+        "8192": {
+          "hit": 3,
+          "total": 3
+        }
+      }
+    },
+    "1.4B": {
+      "name": "1.4B",
+      "repo": "allenai/olmicro-1.4b-base",
+      "nparams": 1422110720,
+      "load_s_median": 2.439295750002202,
+      "load_s_spread": 0.019060760877751104,
+      "speed": {
+        "512": {
+          "prefill_tok_s_median": 1489.6737517570339,
+          "prefill_tok_s_spread": 1.1536641648103318,
+          "decode_tok_s_median": 23.09641188895415,
+          "decode_tok_s_spread": 0.20310979596804185,
+          "context_gib_after_prefill_median": 0.039794921875,
+          "kv_bytes_median": 8388608,
+          "recurrent_bytes_median": 33554432,
+          "conv_bytes_median": 786432,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "8192": {
+          "prefill_tok_s_median": 1903.8801406116281,
+          "prefill_tok_s_spread": 0.44566698905814023,
+          "decode_tok_s_median": 20.650027301055264,
+          "decode_tok_s_spread": 0.3971562612245694,
+          "context_gib_after_prefill_median": 0.156982421875,
+          "kv_bytes_median": 134217728,
+          "recurrent_bytes_median": 33554432,
+          "conv_bytes_median": 786432,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        }
+      },
+      "needles": {
+        "8192": {
+          "hit": 3,
+          "total": 3
+        }
+      }
+    },
+    "2.7B": {
+      "name": "2.7B",
+      "repo": "allenai/olmicro-2.7b-base",
+      "nparams": 2688613632,
+      "load_s_median": 2.467009791987948,
+      "load_s_spread": 0.22137802281057026,
+      "speed": {
+        "512": {
+          "prefill_tok_s_median": 841.2087117760261,
+          "prefill_tok_s_spread": 0.03527310903496616,
+          "decode_tok_s_median": 13.359642871158634,
+          "decode_tok_s_spread": 0.0015744358775820464,
+          "context_gib_after_prefill_median": 0.0596923828125,
+          "kv_bytes_median": 12582912,
+          "recurrent_bytes_median": 50331648,
+          "conv_bytes_median": 1179648,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "8192": {
+          "prefill_tok_s_median": 870.6576790119375,
+          "prefill_tok_s_spread": 0.04900349809886065,
+          "decode_tok_s_median": 9.048878986651022,
+          "decode_tok_s_spread": 0.027041061750924324,
+          "context_gib_after_prefill_median": 0.2354736328125,
+          "kv_bytes_median": 201326592,
+          "recurrent_bytes_median": 50331648,
+          "conv_bytes_median": 1179648,
+          "warmup_discarded": true,
+          "timed_runs": 3
+        },
+        "32768": {
+          "status": "aborted",
+          "reason": "The 2.7B 32,768-token prefill ran out of memory and was not finished. A 256-token chunked warmup reached 20,480 of 32,768 tokens at 15:04:06 America/Vancouver (UTC-7), with process RSS still 0.34 GiB, while swap was already 7,680 MiB used / 7,680 MiB total. The machine then stopped responding briefly. At 15:05:53 the operating system killed python3.13 pid 23320 after it reached 47.03 GiB of resident pages (JetsamEvent-2026-11-30-150553.ips, low-swap). A 65,536-token prefill was not run."
+        },
+        "65536": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        }
+      },
+      "needles": {
+        "8192": {
+          "hit": 3,
+          "total": 3
+        },
+        "32768": {
+          "status": "not_run",
+          "reason": "Not run: 2.7B 32k speed warmup aborted (jetsam). Long-context tests stopped with no retry."
+        },
+        "65536": {
+          "status": "not_run",
+          "reason": "Not run. Long-context tests stopped after the 2.7B 32,768-token prefill ran out of memory at 15:05:53 America/Vancouver (UTC-7)."
+        }
+      }
+    }
+  }
+}
