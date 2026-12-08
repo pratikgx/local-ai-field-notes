@@ -1,0 +1,10 @@
+label,repo,size_gb,load_s_med,n_runs,hour_wall_s_med,x_realtime_med,rtf_med,mlx_peak_gb,wordts_x_realtime,wer_clean,wer_other,longform_wer_1h
+cohere2-bf16,mlx-community/cohere-transcribe-2.0-bf16,4.337,0.6309,3,41.2531,87.2661,0.0115,4.8016,82.0477,1.1573,2.4093,1.5284
+cohere2-8bit,mlx-community/cohere-transcribe-2.0-8bit,2.568,0.491,6,35.8513,100.4406,0.01,3.0403,98.2263,1.2099,2.4093,1.5395
+cohere2-6bit,mlx-community/cohere-transcribe-2.0-6bit,2.096,0.4992,3,32.2782,111.5305,0.009,2.5684,93.9572,1.1573,2.381,1.5506
+cohere2-4bit,nativ-community/cohere-transcribe-2.0-4bit,1.624,0.4847,6,31.7982,113.3532,0.0088,2.0965,100.7799,1.1573,2.381,1.5506
+nano-bf16,mlx-community/cohere-transcribe-2.0-nano-bf16,0.939,0.3328,6,19.4148,185.4262,0.0054,1.3667,129.5436,1.3414,3.0612,1.8164
+nano-8bit,mlx-community/cohere-transcribe-2.0-nano-8bit,0.565,0.31,3,15.7964,227.8997,0.0044,0.9892,170.6936,1.394,3.0612,1.7942
+nano-6bit,mlx-community/cohere-transcribe-2.0-nano-6bit,0.465,0.2986,3,15.2697,235.7615,0.0042,0.8894,176.0812,1.3414,3.0329,1.7942
+nano-4bit,nativ-community/cohere-transcribe-2.0-nano-4bit,0.365,0.3131,6,14.309,251.6249,0.004,0.7896,166.4683,1.5518,3.0329,1.7721
+whisper-turbo,mlx-community/whisper-large-v3-turbo,1.614,0.87,3,49.1087,73.3067,0.0136,4.2805,42.0646,1.6307,3.5714,8.4395

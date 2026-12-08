@@ -1,0 +1,414 @@
+{
+ "cohere2-bf16": {
+  "label": "Transcribe 2 (2B) bf16",
+  "repo": "mlx-community/cohere-transcribe-2.0-bf16",
+  "size_gb": 4.337,
+  "load_s_med": 0.6309000829933211,
+  "n_runs": 3,
+  "load_s_all": [
+   0.6309000829933211,
+   0.6473824999993667,
+   0.4088717499980703
+  ],
+  "hour_wall_s_med": 41.253132671066204,
+  "hour_wall_s_all": [
+   41.677019409137856,
+   41.253132671066204,
+   40.87028856676365
+  ],
+  "x_realtime_med": 87.26609997608593,
+  "rtf_med": 0.011459203519740613,
+  "mlx_peak_gb": 4.801560203,
+  "mlx_active_after_load_gb": 4.337685448,
+  "max_rss_gb": 5.16890624,
+  "wordts_x_realtime": 82.04773559252838,
+  "wordts_wall_s": 44.03546345804352,
+  "wer_clean": 1.157285639137296,
+  "wer_other": 2.409297052154195,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.528408461623657,
+  "bg_cpu_before": [
+   3.2,
+   1.8,
+   1.7
+  ],
+  "q_x_realtime_clean": 49.59948591827812,
+  "q_x_realtime_other": 58.17589813135899,
+  "spread_pct": 1.955562620678323
+ },
+ "cohere2-8bit": {
+  "label": "Transcribe 2 (2B) 8-bit",
+  "repo": "mlx-community/cohere-transcribe-2.0-8bit",
+  "size_gb": 2.568,
+  "load_s_med": 0.4910060834954493,
+  "n_runs": 6,
+  "load_s_all": [
+   0.5812534580472857,
+   0.38638858299236745,
+   0.5813020000932738,
+   0.5830066670896485,
+   0.4007587089436129,
+   0.3709748749388382
+  ],
+  "hour_wall_s_med": 35.85126486927098,
+  "hour_wall_s_all": [
+   42.64792481501778,
+   40.79690933532154,
+   32.89986982982734,
+   34.72395093767978,
+   35.27763497643139,
+   36.424894762110554
+  ],
+  "x_realtime_med": 100.44058083196286,
+  "rtf_med": 0.009958684685908603,
+  "mlx_peak_gb": 3.040328914,
+  "mlx_active_after_load_gb": 2.579387336,
+  "max_rss_gb": 3.4166784000000003,
+  "wordts_x_realtime": 98.22629309973074,
+  "wordts_wall_s": 36.78251462499611,
+  "wer_clean": 1.209889531825355,
+  "wer_other": 2.409297052154195,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.5394838852586112,
+  "bg_cpu_before": [
+   5.5,
+   10.3,
+   1.7,
+   2.1,
+   4.4,
+   2.4
+  ],
+  "q_x_realtime_clean": 69.29541806032624,
+  "q_x_realtime_other": 70.87853617748141,
+  "spread_pct": 27.190267960519705
+ },
+ "cohere2-6bit": {
+  "label": "Transcribe 2 (2B) 6-bit",
+  "repo": "mlx-community/cohere-transcribe-2.0-6bit",
+  "size_gb": 2.096,
+  "load_s_med": 0.4992471250006929,
+  "n_runs": 3,
+  "load_s_all": [
+   0.4992471250006929,
+   0.5668815420940518,
+   0.3942716249730438
+  ],
+  "hour_wall_s_med": 32.2781536946123,
+  "hour_wall_s_all": [
+   32.2781536946123,
+   31.836986532408034,
+   32.715601757347166
+  ],
+  "x_realtime_med": 111.53054273364134,
+  "rtf_med": 0.008966153804058971,
+  "mlx_peak_gb": 2.568404178,
+  "mlx_active_after_load_gb": 2.1074626,
+  "max_rss_gb": 2.94453248,
+  "wordts_x_realtime": 93.95718545629464,
+  "wordts_wall_s": 38.45379195804708,
+  "wer_clean": 1.157285639137296,
+  "wer_other": 2.380952380952381,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.5505593088935652,
+  "bg_cpu_before": [
+   4.3,
+   3.2,
+   1.7
+  ],
+  "q_x_realtime_clean": 79.60196617209795,
+  "q_x_realtime_other": 74.99368906651195,
+  "spread_pct": 2.7220120247639383
+ },
+ "cohere2-4bit": {
+  "label": "Transcribe 2 (2B) 4-bit*",
+  "repo": "nativ-community/cohere-transcribe-2.0-4bit",
+  "size_gb": 1.624,
+  "load_s_med": 0.48467883351258934,
+  "n_runs": 6,
+  "load_s_all": [
+   0.48769695800729096,
+   0.3921415829099715,
+   0.5346772919874638,
+   0.4816607090178877,
+   0.5715038339840248,
+   0.3488837080076337
+  ],
+  "hour_wall_s_med": 31.798218759963433,
+  "hour_wall_s_all": [
+   30.683516481005196,
+   34.381506167961234,
+   32.912921038921674,
+   36.05714481799066,
+   30.190925990872877,
+   29.79565276224618
+  ],
+  "x_realtime_med": 113.35318704993222,
+  "rtf_med": 0.008832838544434288,
+  "mlx_peak_gb": 2.096479442,
+  "mlx_active_after_load_gb": 1.635537864,
+  "max_rss_gb": 2.472214528,
+  "wordts_x_realtime": 100.77987017010594,
+  "wordts_wall_s": 35.85051316698082,
+  "wer_clean": 1.157285639137296,
+  "wer_other": 2.380952380952381,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.5505593088935652,
+  "bg_cpu_before": [
+   5.1,
+   5.5,
+   3.6,
+   2.2,
+   2.5,
+   2.1
+  ],
+  "q_x_realtime_clean": 75.87632541217704,
+  "q_x_realtime_other": 75.69549795399215,
+  "spread_pct": 19.691329577329068
+ },
+ "nano-bf16": {
+  "label": "Transcribe 2 Nano bf16",
+  "repo": "mlx-community/cohere-transcribe-2.0-nano-bf16",
+  "size_gb": 0.939,
+  "load_s_med": 0.3328333545359783,
+  "n_runs": 6,
+  "load_s_all": [
+   0.3053913339972496,
+   0.40741724998224527,
+   0.33535654202569276,
+   0.3395987499970943,
+   0.295172082958743,
+   0.3303101670462638
+  ],
+  "hour_wall_s_med": 19.414808846955896,
+  "hour_wall_s_all": [
+   23.40585426988412,
+   19.29285160891003,
+   19.45452732907408,
+   19.264851050352586,
+   19.375090364837714,
+   20.240881933292336
+  ],
+  "x_realtime_med": 185.42624319712291,
+  "rtf_med": 0.005393002457487749,
+  "mlx_peak_gb": 1.366724359,
+  "mlx_active_after_load_gb": 0.939057784,
+  "max_rss_gb": 1.756512256,
+  "wordts_x_realtime": 129.54362055517404,
+  "wordts_wall_s": 27.890297083067708,
+  "wer_clean": 1.3413992635455023,
+  "wer_other": 3.061224489795918,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.8163694761324618,
+  "bg_cpu_before": [
+   5.8,
+   2.0,
+   2.8,
+   1.7,
+   1.7,
+   4.2
+  ],
+  "q_x_realtime_clean": 135.98563735100257,
+  "q_x_realtime_other": 128.90946414292696,
+  "spread_pct": 21.329096012092922
+ },
+ "nano-8bit": {
+  "label": "Transcribe 2 Nano 8-bit",
+  "repo": "mlx-community/cohere-transcribe-2.0-nano-8bit",
+  "size_gb": 0.565,
+  "load_s_med": 0.3099898749496788,
+  "n_runs": 3,
+  "load_s_all": [
+   0.3456483749905601,
+   0.3099898749496788,
+   0.30074358300771564
+  ],
+  "hour_wall_s_med": 15.796424909266412,
+  "hour_wall_s_all": [
+   15.784663538777933,
+   15.831720023080083,
+   15.796424909266412
+  ],
+  "x_realtime_med": 227.8996684805679,
+  "rtf_med": 0.004387895808129558,
+  "mlx_peak_gb": 0.989220135,
+  "mlx_active_after_load_gb": 0.57048332,
+  "max_rss_gb": 1.390870528,
+  "wordts_x_realtime": 170.6935883667313,
+  "wordts_wall_s": 21.166641917079687,
+  "wer_clean": 1.3940031562335613,
+  "wer_other": 3.061224489795918,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.794218628862554,
+  "bg_cpu_before": [
+   3.6,
+   2.0,
+   2.2
+  ],
+  "q_x_realtime_clean": 156.13132850689192,
+  "q_x_realtime_other": 160.4049239545809,
+  "spread_pct": 0.29789325478669487
+ },
+ "nano-6bit": {
+  "label": "Transcribe 2 Nano 6-bit",
+  "repo": "mlx-community/cohere-transcribe-2.0-nano-6bit",
+  "size_gb": 0.465,
+  "load_s_med": 0.29863529093563557,
+  "n_runs": 3,
+  "load_s_all": [
+   0.3429199169622734,
+   0.2965671250130981,
+   0.29863529093563557
+  ],
+  "hour_wall_s_med": 15.269669844711016,
+  "hour_wall_s_all": [
+   16.091875428806567,
+   15.1772446108765,
+   15.269669844711016
+  ],
+  "x_realtime_med": 235.76148250821143,
+  "rtf_med": 0.004241574956864172,
+  "mlx_peak_gb": 0.889408807,
+  "mlx_active_after_load_gb": 0.470671992,
+  "max_rss_gb": 1.291075584,
+  "wordts_x_realtime": 176.0811635462726,
+  "wordts_wall_s": 20.519003791967407,
+  "wer_clean": 1.3413992635455023,
+  "wer_other": 3.0328798185941044,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.794218628862554,
+  "bg_cpu_before": [
+   4.7,
+   2.0,
+   2.4
+  ],
+  "q_x_realtime_clean": 175.42313568848493,
+  "q_x_realtime_other": 165.0569104110344,
+  "spread_pct": 5.9898532661914095
+ },
+ "nano-4bit": {
+  "label": "Transcribe 2 Nano 4-bit*",
+  "repo": "nativ-community/cohere-transcribe-2.0-nano-4bit",
+  "size_gb": 0.365,
+  "load_s_med": 0.31313485448481515,
+  "n_runs": 6,
+  "load_s_all": [
+   0.3349776250543073,
+   0.31761783396359533,
+   0.2879612499382347,
+   0.3566607090178877,
+   0.30865187500603497,
+   0.2909884999971837
+  ],
+  "hour_wall_s_med": 14.308983009907179,
+  "hour_wall_s_all": [
+   14.133389007137588,
+   19.54474155338979,
+   14.476882155149045,
+   14.549525089370626,
+   14.141083864665312,
+   14.1163756587417
+  ],
+  "x_realtime_med": 251.62485157392769,
+  "rtf_med": 0.003974717502751994,
+  "mlx_peak_gb": 0.789597959,
+  "mlx_active_after_load_gb": 0.370860664,
+  "max_rss_gb": 1.1910758399999999,
+  "wordts_x_realtime": 166.4683470910806,
+  "wordts_wall_s": 21.703886208008043,
+  "wer_clean": 1.551814834297738,
+  "wer_other": 3.0328798185941044,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 1.772067781592646,
+  "bg_cpu_before": [
+   6.4,
+   6.1,
+   1.8,
+   1.5,
+   6.3,
+   1.5
+  ],
+  "q_x_realtime_clean": 183.550186408493,
+  "q_x_realtime_other": 144.0965249581668,
+  "spread_pct": 37.936769446784766
+ },
+ "whisper-turbo": {
+  "label": "Whisper large-v3-turbo fp16",
+  "repo": "mlx-community/whisper-large-v3-turbo",
+  "size_gb": 1.614,
+  "load_s_med": 0.8699872080469504,
+  "n_runs": 3,
+  "load_s_all": [
+   0.9634046669816598,
+   0.8699872080469504,
+   0.6813091250369325
+  ],
+  "hour_wall_s_med": 49.10872222391435,
+  "hour_wall_s_all": [
+   49.611224270587016,
+   49.10872222391435,
+   48.54157276481782
+  ],
+  "x_realtime_med": 73.30673324354828,
+  "rtf_med": 0.013641311728865096,
+  "mlx_peak_gb": 4.280478614,
+  "mlx_active_after_load_gb": 1.613931632,
+  "max_rss_gb": 2.228371456,
+  "wordts_x_realtime": 42.06460422382737,
+  "wordts_wall_s": 85.891930499929,
+  "wer_clean": 1.6307206733298263,
+  "wer_other": 3.571428571428571,
+  "words_clean": 3802,
+  "words_other": 3528,
+  "longform_wer_1h": 8.439472809834976,
+  "bg_cpu_before": [
+   2.5,
+   3.7,
+   1.7
+  ],
+  "q_x_realtime_clean": 32.07551457479044,
+  "q_x_realtime_other": 23.03662485083155,
+  "spread_pct": 2.1781293776939457
+ },
+ "_bootstrap_wer_diff_pts_95ci": {
+  "cohere2-bf16 minus whisper-turbo | test-clean": [
+   -0.823599447746607,
+   -0.13796339372046787
+  ],
+  "cohere2-bf16 minus whisper-turbo | test-other": [
+   -1.7580502036699892,
+   -0.6030584883277974
+  ],
+  "nano-bf16 minus whisper-turbo | test-clean": [
+   -0.6126018353069445,
+   0.02751393014083816
+  ],
+  "nano-bf16 minus whisper-turbo | test-other": [
+   -1.0273159072249876,
+   0.0
+  ],
+  "nano-bf16 minus cohere2-bf16 | test-clean": [
+   0.0,
+   0.3966245929592171
+  ],
+  "nano-bf16 minus cohere2-bf16 | test-other": [
+   0.25220001847653484,
+   1.1045411504037406
+  ],
+  "cohere2-4bit minus cohere2-bf16 | test-clean": [
+   0.0,
+   0.0
+  ],
+  "cohere2-4bit minus cohere2-bf16 | test-other": [
+   -0.12357311781903502,
+   0.05873758263147268
+  ]
+ }
+}
