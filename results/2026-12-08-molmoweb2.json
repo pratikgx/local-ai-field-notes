@@ -1,0 +1,1336 @@
+{
+ "title": "Ai2 MolmoWeb 2 on a 64GB M5 Pro Mac mini",
+ "date": "2026-12-08",
+ "timezone": "America/Vancouver",
+ "hardware": "Mac mini, Apple M5 Pro, 64 GB unified memory, macOS 27.2.1",
+ "runtime": "mlx-vlm 0.7.11, mlx 0.32.4, mlx-lm 0.32.2, transformers 5.22.2, torch 2.15.0, Python 3.12",
+ "models": [
+  "allenai/molmoweb2_4B",
+  "allenai/molmoweb2_9B",
+  "allenai/molmoweb2_27B"
+ ],
+ "harness": "github.com/allenai/molmoweb at commit 9c1b1c0, agent_type molmoweb2, local headless Chromium, mlx_vlm.server in place of vLLM",
+ "dataset": "https://huggingface.co/datasets/pratikgx/molmoweb2-m5-pro-mac-mini-bench",
+ "analysis": {
+  "table": [
+   {
+    "label": "4B_bf16",
+    "load_s": 1.536820083972998,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 114,
+    "ttft_s": 0.9685810410883278,
+    "prefill_tps": 1759.2745756052923,
+    "decode_tps": 29.53166510817393,
+    "step_s": 5.431462959037162,
+    "step_s_by_hist": {
+     "0": 3.7052032500505447,
+     "10": 7.149561458034441,
+     "30": 5.431462959037162
+    },
+    "prefill_by_hist": {
+     "0": 1504.6800696182397,
+     "10": 1759.2745756052923,
+     "30": 2272.270282958421
+    },
+    "peak_mem_gb": 11.924222026,
+    "max_spread_decode": 0.5443945339113323,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 2459.4832525503034,
+      "decode_tps": 28.941159933088922,
+      "ttft_s": 3.330374374985695,
+      "step_s": 12.216951166046783,
+      "peak_mem_gb": 10.916294756,
+      "bw_gbs": 251.206526912543
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 2423.923905428548,
+      "decode_tps": 28.249609751695786,
+      "ttft_s": 6.758875541971065,
+      "step_s": 15.373052041977644,
+      "peak_mem_gb": 11.236913226,
+      "bw_gbs": 252.78713371720224
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 2312.8095912978165,
+      "decode_tps": 26.971391640379036,
+      "ttft_s": 14.167616790975444,
+      "step_s": 21.377904415945522,
+      "peak_mem_gb": 11.924222026,
+      "bw_gbs": 255.82935815009304
+     }
+    },
+    "bytes_per_token": 8467339264,
+    "eff_bw_gbs": 250.05462750173993,
+    "size_gb": 9.078620504,
+    "pressure_max": 2,
+    "load1_med": 2.87158203125,
+    "grounded": 13,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8145101873020845
+   },
+   {
+    "label": "4B_8bit",
+    "load_s": 0.8301635000389069,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 122,
+    "ttft_s": 0.8580652920063585,
+    "prefill_tps": 1985.8628660013123,
+    "decode_tps": 54.34259661309919,
+    "step_s": 3.1055540000088513,
+    "step_s_by_hist": {
+     "0": 2.4251082080882043,
+     "10": 3.436633792007342,
+     "30": 3.463285082951188
+    },
+    "prefill_by_hist": {
+     "0": 1555.315735962842,
+     "10": 1985.8628660013123,
+     "30": 2316.213139395328
+    },
+    "peak_mem_gb": 8.051945558,
+    "max_spread_decode": 0.15540981453226527,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 2510.0143489297584,
+      "decode_tps": 52.0990772478813,
+      "ttft_s": 3.263327958062291,
+      "step_s": 6.49263462505769,
+      "peak_mem_gb": 7.094857826,
+      "bw_gbs": 246.84099332700626
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 2447.6844885239725,
+      "decode_tps": 49.375364928729034,
+      "ttft_s": 6.693264624918811,
+      "step_s": 11.272684082970954,
+      "peak_mem_gb": 7.40928317,
+      "bw_gbs": 247.19037480106522
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 2193.6649352444033,
+      "decode_tps": 44.90910844712996,
+      "ttft_s": 14.937103417003527,
+      "step_s": 20.01172962493729,
+      "peak_mem_gb": 8.051945558,
+      "bw_gbs": 248.94112417286706
+     }
+    },
+    "bytes_per_token": 4525348864,
+    "eff_bw_gbs": 245.91920784989864,
+    "size_gb": 5.136694595,
+    "pressure_max": 2,
+    "load1_med": 2.6484375,
+    "grounded": 12,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8010397649833831
+   },
+   {
+    "label": "4B_4bit",
+    "load_s": 0.7630545409629121,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 97,
+    "ttft_s": 0.8257852499373257,
+    "prefill_tps": 2069.5453208079307,
+    "decode_tps": 92.83348046014451,
+    "step_s": 2.2163515420397744,
+    "step_s_by_hist": {
+     "0": 1.5793488329509273,
+     "10": 2.340354165993631,
+     "30": 2.5505616249283776
+    },
+    "prefill_by_hist": {
+     "0": 1609.5069154539203,
+     "10": 2069.5453208079307,
+     "30": 2370.4974101909615
+    },
+    "peak_mem_gb": 5.949943894,
+    "max_spread_decode": 0.04742303535242409,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 2581.7244007981535,
+      "decode_tps": 86.87167470719558,
+      "ttft_s": 3.1726856660097837,
+      "step_s": 4.876319166040048,
+      "peak_mem_gb": 4.992823394,
+      "bw_gbs": 228.9520361243081
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 2562.5400225920225,
+      "decode_tps": 79.76756968852644,
+      "ttft_s": 6.393265999970026,
+      "step_s": 8.94106354098767,
+      "peak_mem_gb": 5.328334934,
+      "bw_gbs": 231.64146920885656
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 2321.222358909068,
+      "decode_tps": 68.61663654628168,
+      "ttft_s": 14.116269332938828,
+      "step_s": 17.049817416002043,
+      "peak_mem_gb": 5.949943894,
+      "bw_gbs": 236.09793231191847
+     }
+    },
+    "bytes_per_token": 2422953984,
+    "eff_bw_gbs": 224.9312513294933,
+    "size_gb": 3.034299183,
+    "pressure_max": 2,
+    "load1_med": 2.53173828125,
+    "grounded": 13,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.7326750857638219
+   },
+   {
+    "label": "9B_bf16",
+    "load_s": 3.371059582917951,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 95,
+    "ttft_s": 1.4919514580396935,
+    "prefill_tps": 1142.5540026465694,
+    "decode_tps": 16.80119937377372,
+    "step_s": 6.920691458974034,
+    "step_s_by_hist": {
+     "0": 6.618735208990984,
+     "10": 6.920691458974034,
+     "30": 7.823370832949877
+    },
+    "prefill_by_hist": {
+     "0": 922.7350006262019,
+     "10": 1142.5540026465694,
+     "30": 1294.6706268384337
+    },
+    "peak_mem_gb": 21.919475244,
+    "max_spread_decode": 0.009928412404692125,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 1444.3609580109535,
+      "decode_tps": 16.64144098974424,
+      "ttft_s": 5.671020083012991,
+      "step_s": 11.4397512919968,
+      "peak_mem_gb": 20.90564972,
+      "bw_gbs": 268.6223424802231
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 1565.8668552265365,
+      "decode_tps": 16.615891321012402,
+      "ttft_s": 10.462575374986045,
+      "step_s": 16.240176958031952,
+      "peak_mem_gb": 21.24160364,
+      "bw_gbs": 272.6702199222038
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 1501.1920439571752,
+      "decode_tps": 16.054199368615098,
+      "ttft_s": 21.82732058293186,
+      "step_s": 26.928681958001107,
+      "peak_mem_gb": 21.919475244,
+      "bw_gbs": 272.07177123927556
+     }
+    },
+    "bytes_per_token": 15929205760,
+    "eff_bw_gbs": 267.62976183962473,
+    "size_gb": 18.81972236,
+    "pressure_max": 2,
+    "load1_med": 1.7197265625,
+    "grounded": 12,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8717581818880284
+   },
+   {
+    "label": "9B_8bit",
+    "load_s": 1.1560419580200687,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 97,
+    "ttft_s": 1.51650620799046,
+    "prefill_tps": 1123.6353606873724,
+    "decode_tps": 30.56966855086974,
+    "step_s": 5.258978000027128,
+    "step_s_by_hist": {
+     "0": 4.236366749973968,
+     "10": 4.478220792021602,
+     "30": 5.327408124925569
+    },
+    "prefill_by_hist": {
+     "0": 930.9172619123315,
+     "10": 1123.6353606873724,
+     "30": 1263.973818049331
+    },
+    "peak_mem_gb": 13.419914808,
+    "max_spread_decode": 0.011541965805632264,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 1437.9390021881554,
+      "decode_tps": 30.13602373645293,
+      "ttft_s": 5.696347332908772,
+      "step_s": 8.877028707996942,
+      "peak_mem_gb": 12.39362106,
+      "bw_gbs": 262.2474472451978
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 1453.0648544064213,
+      "decode_tps": 29.49537069825983,
+      "ttft_s": 11.274789249990135,
+      "step_s": 14.529537291033193,
+      "peak_mem_gb": 12.729542212,
+      "bw_gbs": 264.59000767261153
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 1373.925639620819,
+      "decode_tps": 27.64508705143052,
+      "ttft_s": 23.849180083023384,
+      "step_s": 27.100857000099495,
+      "peak_mem_gb": 13.419914808,
+      "bw_gbs": 262.833769351986
+     }
+    },
+    "bytes_per_token": 8489559040,
+    "eff_bw_gbs": 259.5230059958399,
+    "size_gb": 10.426590911,
+    "pressure_max": 2,
+    "load1_med": 1.6259765625,
+    "grounded": 13,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8453518110613678
+   },
+   {
+    "label": "9B_4bit",
+    "load_s": 0.8378446249989793,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 112,
+    "ttft_s": 1.3885819999268278,
+    "prefill_tps": 1227.1511513830608,
+    "decode_tps": 54.48943071539072,
+    "step_s": 3.9831153749255463,
+    "step_s_by_hist": {
+     "0": 2.9747517079813406,
+     "10": 3.4862587079405785,
+     "30": 4.215900541981682
+    },
+    "prefill_by_hist": {
+     "0": 974.1553355876007,
+     "10": 1227.1511513830608,
+     "30": 1416.3687766077578
+    },
+    "peak_mem_gb": 8.939349556,
+    "max_spread_decode": 0.5485687437826116,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 1542.7785548956688,
+      "decode_tps": 52.53828758953009,
+      "ttft_s": 5.309251916944049,
+      "step_s": 7.42884912493173,
+      "peak_mem_gb": 7.913006656,
+      "bw_gbs": 248.73272273092272
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 1513.1403965971674,
+      "decode_tps": 49.76008968576482,
+      "ttft_s": 10.827151292003691,
+      "step_s": 13.05656812491361,
+      "peak_mem_gb": 8.267408948,
+      "bw_gbs": 248.9372353326438
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 1462.1600518682021,
+      "decode_tps": 45.22007948108586,
+      "ttft_s": 22.40999537508469,
+      "step_s": 45.1119569579605,
+      "peak_mem_gb": 8.939349556,
+      "bw_gbs": 250.50204945980013
+     }
+    },
+    "bytes_per_token": 4521747456,
+    "eff_bw_gbs": 246.38744471620623,
+    "size_gb": 5.95021956,
+    "pressure_max": 2,
+    "load1_med": 1.88037109375,
+    "grounded": 11,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "05_cookie_banner",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8025649665023005
+   },
+   {
+    "label": "27B_4bit",
+    "load_s": 2.901696041924879,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 106,
+    "ttft_s": 3.976902624941431,
+    "prefill_tps": 426.8742553602668,
+    "decode_tps": 17.70571424194576,
+    "step_s": 10.119796750019304,
+    "step_s_by_hist": {
+     "0": 8.623095958027989,
+     "10": 9.44045404100325,
+     "30": 13.800835749949329
+    },
+    "prefill_by_hist": {
+     "0": 385.0779091688539,
+     "10": 426.8742553602668,
+     "30": 444.64194190303266
+    },
+    "peak_mem_gb": 21.443071532,
+    "max_spread_decode": 0.08078962603460405,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 456.60564715390836,
+      "decode_tps": 17.00090816539083,
+      "ttft_s": 17.938893334008753,
+      "step_s": 26.82077179197222,
+      "peak_mem_gb": 19.566448184,
+      "bw_gbs": 254.2391601181364
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 445.1906927289945,
+      "decode_tps": 16.43247738251391,
+      "ttft_s": 36.799960708012804,
+      "step_s": 46.29202537506353,
+      "peak_mem_gb": 20.18763116,
+      "bw_gbs": 254.5607118896792
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 417.3169134591436,
+      "decode_tps": 15.454279847223212,
+      "ttft_s": 78.51826500007883,
+      "step_s": 91.68434845807496,
+      "peak_mem_gb": 21.443071532,
+      "bw_gbs": 256.00105067188036
+     }
+    },
+    "bytes_per_token": 14529313792,
+    "eff_bw_gbs": 257.25187813271333,
+    "size_gb": 16.054541349,
+    "pressure_max": 2,
+    "load1_med": 1.7958984375,
+    "grounded": 13,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.837954000432291
+   },
+   {
+    "label": "27B_8bit",
+    "load_s": 3.3306150840362534,
+    "n": 15,
+    "valid": 15,
+    "prompt_tokens_med": 1704,
+    "gen_tokens_med": 109,
+    "ttft_s": 4.4581446659285575,
+    "prefill_tps": 383.3433250968862,
+    "decode_tps": 9.748753900670023,
+    "step_s": 16.928301334031858,
+    "step_s_by_hist": {
+     "0": 17.267031166004017,
+     "10": 14.323420832981355,
+     "30": 19.586887250072323
+    },
+    "prefill_by_hist": {
+     "0": 353.5779289440246,
+     "10": 383.3433250968862,
+     "30": 413.7660198540729
+    },
+    "peak_mem_gb": 34.888945196,
+    "max_spread_decode": 0.0044122126277959094,
+    "deterministic": 15,
+    "sweep": {
+     "sweep8k": {
+      "prompt_tokens": 8191,
+      "prefill_tps": 430.71965854902083,
+      "decode_tps": 9.599176341854621,
+      "ttft_s": 19.01700987503864,
+      "step_s": 35.47751529200468,
+      "peak_mem_gb": 33.012354616,
+      "bw_gbs": 266.5251925815005
+     },
+     "sweep16k": {
+      "prompt_tokens": 16383,
+      "prefill_tps": 420.7635016762806,
+      "decode_tps": 9.411256057874711,
+      "ttft_s": 38.936361958039925,
+      "step_s": 56.60631395794917,
+      "peak_mem_gb": 33.633537592,
+      "bw_gbs": 266.3601360098312
+     },
+     "sweep32k": {
+      "prompt_tokens": 32767,
+      "prefill_tps": 393.6732494575319,
+      "decode_tps": 9.036095182457133,
+      "ttft_s": 83.23400191694964,
+      "step_s": 100.71943083393853,
+      "peak_mem_gb": 34.888945196,
+      "bw_gbs": 265.4446559335121
+     }
+    },
+    "bytes_per_token": 27340291072,
+    "eff_bw_gbs": 266.5337692336138,
+    "size_gb": 29.501218479,
+    "pressure_max": 1,
+    "load1_med": 1.82080078125,
+    "grounded": 13,
+    "grounded_n": 14,
+    "grounded_ids": [
+     "02_search_home",
+     "03_signup_form",
+     "04_weather_table",
+     "05_cookie_banner",
+     "06_docs",
+     "07_mail_list",
+     "08_map",
+     "09_article_scrolled",
+     "10_dashboard",
+     "11_error_404",
+     "12_recipe_list",
+     "13_real_wikipedia",
+     "15_real_github"
+    ],
+    "bw_util": 0.8681881733993935
+   }
+  ],
+  "agreement": {
+   "4B_8bit": {
+    "same_action_within30": 13,
+    "n": 15,
+    "same_action_type": 14,
+    "identical_text": 7
+   },
+   "4B_4bit": {
+    "same_action_within30": 12,
+    "n": 15,
+    "same_action_type": 14,
+    "identical_text": 1
+   },
+   "9B_8bit": {
+    "same_action_within30": 12,
+    "n": 15,
+    "same_action_type": 13,
+    "identical_text": 7
+   },
+   "9B_4bit": {
+    "same_action_within30": 12,
+    "n": 15,
+    "same_action_type": 13,
+    "identical_text": 0
+   },
+   "27B_4bit": {
+    "same_action_within30": 13,
+    "n": 15,
+    "same_action_type": 13,
+    "identical_text": 1
+   }
+  }
+ },
+ "browse_summary": {
+  "27B_4bit": {
+   "github_stars": {
+    "model_steps": 2,
+    "answer": "The allenai/molmoweb repository on GitHub has 668 stars, as shown in the Star count button and the \"668 stars\" line in the About sidebar on https://github.com/allenai/molmoweb.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 10.722895979881287,
+    "terminated": true,
+    "last_url": "https://github.com/allenai/molmoweb",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on news.ycombinator.com is \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11\" (from openwall.com), which is listed at position 1 on the front page with 599 points and 139 comments.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 10.988025903701782,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 14,
+    "answer": "The currently highest rated rapid player on Lichess is IM Unicorn7Love, with a rapid rating of 2962 (cited by Bing AI Mode from lichess.org's official rapid leaderboard, after direct access to lichess.org and its API was blocked by Cloudflare). Bing AI confirmed \"IMUnicorn7Love is still the #1 rapid player on Lichess, currently listed at a 2962 rapid rating, and no player is above them on today's official Lichess rapid leaderboard.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 19.56745077882494,
+    "terminated": true,
+    "last_url": "https://www.bing.com/copilotsearch?q=lichess+currently+highest+rated+rapid+player&FORM=CSSCOP",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 5,
+    "answer": "The default value of the exist_ok parameter of pathlib.Path.mkdir is False. This is confirmed on docs.python.org's pathlib reference (https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir), where the signature shows Path.mkdir(mode=0o777, parents=False, exist_ok=False, *, parent_mode=None) and the text states \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\" I reached this page via the docs.python.org search for \"pathlib.Path.mkdir\" and clicked the Path.mkdir result.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 13.410801410675049,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 7,
+    "answer": "The Space Needle in Seattle was completed in April 1962 (at a cost of $4.5 million, just before the 1962 World's Fair opened on April 21). This is stated in the Construction section of the English Wikipedia page https://en.wikipedia.org/wiki/Space_Needle, which I navigated to from en.wikipedia.org and opened via the Construction anchor.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 14.922945737838745,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "27B_8bit": {
+   "github_stars": {
+    "model_steps": 2,
+    "answer": "The allenai/molmoweb repository on GitHub has 668 stars, as shown in the Star count on https://github.com/allenai/molmoweb and confirmed in the About sidebar (668 stars, 84 forks).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 19.554665088653564,
+    "terminated": true,
+    "last_url": "https://github.com/allenai/molmoweb",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on news.ycombinator.com is titled \"Thank You HN: Six Years of Mathematics\" (item #1 on the front page, submitted by susan, 1020 points).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 14.051565885543823,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 25.25253357206072,
+    "terminated": false,
+    "last_url": "https://www.bing.com/copilotsearch?q=lichess+top+rapid+players+highest+rated+currently&FORM=CSSCOP",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 3,
+    "answer": "The default value of the exist_ok parameter of pathlib.Path.mkdir is False, as shown in the docs.python.org pathlib reference under \"Creating files and directories\" (Path.mkdir(mode=0o777, parents=False, exist_ok=False, *, parent_mode=None)), with the text confirming \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 18.682059288024902,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#creating-files-and-directories",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 8,
+    "answer": "The Space Needle in Seattle was completed in 1962 \u2014 specifically April 1962, at a cost of $4.5 million, just before the 1962 World's Fair opened on April 21. This is stated in the Construction section of the en.wikipedia.org/wiki/Space_Needle page.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 17.9650137424469,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "4B_4bit": {
+   "github_stars": {
+    "model_steps": 4,
+    "answer": "The allenai/molmoweb repository has 668 stars, as shown in the search results.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.081359028816223,
+    "terminated": true,
+    "last_url": "https://github.com/search?q=allenai%2Fmolmoweb&type=repositories",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on Hacker News is \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11\".",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.411639928817749,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 8.088697927338737,
+    "terminated": false,
+    "last_url": "https://lichess.org/",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 9,
+    "answer": "The default value of the exist_ok parameter for Path.mkdir is False, as shown in the docs.python.org signature: Path.mkdir(mode=0o777, parents=False, exist_ok=False, *, parent_mode=None).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.337301784091526,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#creating-files-and-directories",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 7,
+    "answer": "The Space Needle was completed on December 8, 1961 (it opened to the public on April 21, 1962 for the 1962 World's Fair).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.826608828135899,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle",
+    "verdict": "fail"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 4
+   }
+  },
+  "4B_8bit": {
+   "github_stars": {
+    "model_steps": 5,
+    "answer": "The allenai/molmoweb repository has 668 stars, confirmed on its GitHub page (668 stars, 84 forks).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.1059380054473875,
+    "terminated": true,
+    "last_url": "https://github.com/allenai/molmoweb",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on Hacker News is \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.3972690105438232,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 7.674227782658169,
+    "terminated": false,
+    "last_url": "https://lichess.org/",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 6,
+    "answer": "The default value of exist_ok for pathlib.Path.mkdir is False, as stated in the docs: \"If exist_ok is false (the default), FileNotFoundError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.888264497121175,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 8,
+    "answer": "The Space Needle in Seattle was completed in 1962 (finished in April 1962, for the 1962 World's Fair).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.400607615709305,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "4B_bf16": {
+   "github_stars": {
+    "model_steps": 4,
+    "answer": "The allenai/molmoweb repository has 668 stars, as shown in the search results on GitHub.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.187577486038208,
+    "terminated": true,
+    "last_url": "https://github.com/search?q=allenai%2Fmolmoweb&type=repositories",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on Hacker News is \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.6008970737457275,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 8.021515216146197,
+    "terminated": false,
+    "last_url": "https://lichess.org/",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 6,
+    "answer": "The default value of exist_ok for pathlib.Path.mkdir is False, as stated in the docs: \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.060365001360576,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 7,
+    "answer": "The Space Needle in Seattle was completed in 1962 (finished in April 1962, for the 1962 World's Fair), per the Wikipedia article's Construction section.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.9482981477464945,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "9B_4bit": {
+   "github_stars": {
+    "model_steps": 5,
+    "answer": "The allenai/molmoweb repository on GitHub currently has 668 stars, as confirmed on the repository page itself (star icon shows 668 and the About sidebar lists \"668 stars\").",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.59833459854126,
+    "terminated": true,
+    "last_url": "https://github.com/allenai/molmoweb",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on news.ycombinator.com is \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11\".",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.9973158836364746,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 7.9792748519352505,
+    "terminated": false,
+    "last_url": "https://www.bing.com/search?q=lichess+ratings+rapid+top+1",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 5,
+    "answer": "The default value of the exist_ok parameter of pathlib.Path.mkdir is False. The docs.python.org page states the signature as Path.mkdir(mode=0o777, parents=False, exist_ok=False, *, parent_mode=None) and explicitly notes \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.635857963562012,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 7,
+    "answer": "The Space Needle in Seattle was completed in 1962 (specifically April 1962, at a cost of $4.5 million), built for the 1962 World's Fair and opened on April 21, 1962. Confirmed on the Wikipedia Space Needle page's Construction section.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.520385844366891,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "9B_8bit": {
+   "github_stars": {
+    "model_steps": 2,
+    "answer": "The allenai/molmoweb repository on GitHub has 668 stars, shown in the About sidebar and next to the Star button on the repository page.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.868175029754639,
+    "terminated": true,
+    "last_url": "https://github.com/allenai/molmoweb",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The top story on Hacker News right now is titled \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11\" (from openwall.com), currently ranked #1 with 593 points.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 7.0442609786987305,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 8.950658508709498,
+    "terminated": false,
+    "last_url": "https://duckduckgo.com/static-pages/home-error/418.html?bno=84f2&is_tor=0&is_ar=0&is_netp=0",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 3,
+    "answer": "The default value of exist_ok for pathlib.Path.mkdir is False, as shown in the docs.python.org 3 library reference under \"Creating files and directories\": Path.mkdir(mode=0o777, parents=False, exist_ok=False, *, parent_mode=None), with the note \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 10.695473988850912,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#creating-files-and-directories",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 6,
+    "answer": "The Space Needle was completed in April 1962, as stated in the Construction section of its Wikipedia page (at a cost of $4.5 million), just before the World's Fair opened on April 21 that year.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.13798983891805,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "9B_bf16": {
+   "github_stars": {
+    "model_steps": 4,
+    "answer": "The allenai/molmoweb repository on GitHub currently has 668 stars, as shown in the search results for \"allenai/molmoweb\" on GitHub's repository search page.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 10.048632502555847,
+    "terminated": true,
+    "last_url": "https://github.com/search?q=allenai%2Fmolmoweb&type=repositories",
+    "verdict": "pass"
+   },
+   "hn_top_story": {
+    "model_steps": 1,
+    "answer": "The current top story on Hacker News (news.ycombinator.com) is titled \"Unprivileged users can hijack TCP ports on Linux kernels since 4.11\" from openwall.com, which appears as item 1 on the front page.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 10.002620935440063,
+    "terminated": true,
+    "last_url": "https://news.ycombinator.com/",
+    "verdict": "pass"
+   },
+   "lichess_top_rapid": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 11.932384082249232,
+    "terminated": false,
+    "last_url": "https://search.yahoo.com/search?p=lichess+highest+rated+rapid+player+username+rating",
+    "verdict": "blocked"
+   },
+   "pydocs_mkdir": {
+    "model_steps": 5,
+    "answer": "On docs.python.org (Library reference, pathlib.Path.mkdir), the exist_ok parameter defaults to False \u2014 the page states \"If exist_ok is false (the default), FileExistsError is raised if the target directory already exists.\"",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 8.850658798217774,
+    "terminated": true,
+    "last_url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir",
+    "verdict": "pass"
+   },
+   "wiki_space_needle": {
+    "model_steps": 6,
+    "answer": "The Space Needle in Seattle was completed in April 1962, at a cost of $4.5 million, per the Construction section of its Wikipedia article. It opened to the public during the 1962 World's Fair, which began April 21, 1962.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 9.469050168991089,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Space_Needle#Construction",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 4,
+    "scored": 4
+   }
+  },
+  "extra_27B_4bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 6,
+    "answer": "The latest released version of mlx-vlm on pypi.org is 0.8.4, released Dec 7, 2026 (2 release files). This was confirmed on the project page https://pypi.org/project/mlx-vlm/ with the Release history tab open, where 0.8.4 is marked \"THIS RELEASE\" at the top of the history.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 12.618489185969034,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 5,
+    "answer": "On en.wikipedia.org/wiki/Pacific_Ocean, the infobox lists the Pacific Ocean's Max. depth as 10,911 metres (35,797 ft), located at Challenger Deep in the Mariana Trench; the article text also notes Challenger Deep reaches 10,928 m (35,853 ft), with newer studies estimating about 10,935 m. The page's stated maximum depth figure is 10,911 m.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 24.367648220062257,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 7,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), per the Elevation entry in the infobox on the English Wikipedia page for Mount Rainier (https://en.wikipedia.org/wiki/Mount_Rainier), which cites the 2025 NAVD88 datum.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 11.37899671282087,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_27B_8bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 6,
+    "answer": "The latest released version of mlx-vlm on pypi.org is 0.8.4, released Dec 7, 2026. I navigated to https://pypi.org/project/mlx-vlm/ and confirmed via the Release history tab, which shows 0.8.4 as \"THIS RELEASE\" above earlier versions like 0.8.3.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 17.101852814356487,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 12,
+    "answer": "The maximum depth of the Pacific Ocean is 10,911 metres (35,797 ft), as shown in the infobox on the en.wikipedia.org Pacific Ocean page (deepest point: Challenger Deep in the Mariana Trench).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 27.237629512945812,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 4,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), per the Elevation entry in the infobox on en.wikipedia.org/wiki/Mount_Rainier (2025, NAVD88).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 12.382882237434387,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_4B_4bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 8,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released Dec 7, 2026, confirmed as \"THIS RELEASE\" in the release history (0.8.3 follows).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.9117477238178253,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 6,
+    "answer": "The maximum depth of the Pacific Ocean is 10,928 metres (the Challenger Deep in the Mariana Trench), though the infobox lists 10,911 m. This is confirmed in the Pacific Ocean article text.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.920362194379171,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 4,
+    "answer": "The summit elevation of Mount Rainier is 14,406 feet (4,391 m), as shown in the infobox on its Wikipedia page.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.4458757638931274,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_4B_8bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 11,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released Dec 7, 2026, confirmed as \"THIS RELEASE\" in the project's release history (followed by 0.8.3).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.3723038326610215,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 5,
+    "answer": "The maximum depth of the Pacific Ocean is 10,911 metres (35,797 ft), per the infobox on the Wikipedia article (Challenger Deep in the Mariana Trench).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.597516012191773,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 4,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), as shown in the infobox on its Wikipedia article.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 3.982394754886627,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_4B_bf16": {
+   "pypi_mlx_vlm": {
+    "model_steps": 9,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released Dec 7, 2026, confirmed as \"THIS RELEASE\" in the Release history (followed by 0.8.3).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.08957823117574,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 7,
+    "answer": "The maximum depth of the Pacific Ocean is 10,928 m (35,853 ft), reached at the Challenger Deep in the Mariana Trench; the article's infobox lists 10,911 m. Source: en.wikipedia.org Pacific Ocean article.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.580498286655971,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 4,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), as shown in the infobox on its Wikipedia article.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 4.941424012184143,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_9B_4bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 9,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released on Dec 7, 2026, as confirmed by the Release history tab on pypi.org/project/mlx-vlm/ which shows 0.8.4 marked with a \"THIS RELEASE\" badge, followed by 0.8.3 below it.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.4072436756557885,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 15,
+    "answer": "The maximum depth of the Pacific Ocean is 10,911 metres, found at the Mariana Trench (the lowest known point on Earth), which the Wikipedia Pacific Ocean article's Geography section states lies 10,911 m (5,966 fathoms; 35,797 ft) below sea level; its average depth is 4,280 m.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 7.795229996953692,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean#Geography",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 12,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), per the Mount Rainier Wikipedia infobox (listed under \"Highest point\" / Elevation, 2025), making it the highest mountain in the U.S. state of Washington.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 7.927857577800751,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_9B_8bit": {
+   "pypi_mlx_vlm": {
+    "model_steps": 9,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released Dec 7, 2026, confirmed on the project's Release history page (pypi.org/project/mlx-vlm/#history), which lists 0.8.4 as \"THIS RELEASE\" with 0.8.3 below it.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 6.960407786899143,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/#history",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 6,
+    "answer": "The Pacific Ocean's maximum depth is 10,911 m (5,966 fathoms; 35,797 ft) at the Mariana Trench, per the Geography section of the Wikipedia Pacific Ocean article, which also notes an average depth of 4,280 m and a surface area of about 165,250,000 km\u00b2.",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.980871518452962,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Pacific_Ocean#Geography",
+    "verdict": "pass"
+   },
+   "wiki_rainier": {
+    "model_steps": 4,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), as shown in the Wikipedia infobox for Mount Rainier's highest point (2025, NAVD88).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 5.649741291999817,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 3,
+    "scored": 3
+   }
+  },
+  "extra_9B_bf16": {
+   "pypi_mlx_vlm": {
+    "model_steps": 7,
+    "answer": "The latest released version of mlx-vlm on PyPI is 0.8.4, released on Dec 7, 2026 (project page https://pypi.org/project/mlx-vlm/ shows the title \"mlx-vlm 0.8.4\" and Key dates: Released: Dec 7, 2026).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 9.099301985331945,
+    "terminated": true,
+    "last_url": "https://pypi.org/project/mlx-vlm/",
+    "verdict": "pass"
+   },
+   "wiki_pacific_depth": {
+    "model_steps": 15,
+    "answer": null,
+    "invalid_tool_calls": 0,
+    "sec_per_step": 13.151628511292595,
+    "terminated": false,
+    "last_url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dpacific%2Bocean%2Bmaximum%2Bdepth%2Bmetres%26sei%3D2dYXa9KnOdCe0PEPi_yCsAw&q=EhAgAQVpfNHgAKVBlPs25TINGNqt39gGIjCh1ydxHPt3jUDhXrxsuus-gdbGxKMy5SQg5eF2y-qlIOeuoR4-RcH4LGXJpWvIgJoyAVJaAUNg5ffslY3Z7sZe",
+    "verdict": "fail"
+   },
+   "wiki_rainier": {
+    "model_steps": 15,
+    "answer": "Mount Rainier's summit elevation is 14,406 feet (4,391 m), as shown in the \"Highest point / Elevation\" field of the infobox on its Wikipedia page (2025).",
+    "invalid_tool_calls": 0,
+    "sec_per_step": 12.050628559929985,
+    "terminated": true,
+    "last_url": "https://en.wikipedia.org/wiki/Mount_Rainier",
+    "verdict": "pass"
+   },
+   "_score": {
+    "pass": 2,
+    "scored": 3
+   }
+  }
+ }
+}
