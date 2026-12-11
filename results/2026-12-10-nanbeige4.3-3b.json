@@ -1,0 +1,2097 @@
+{
+ "barozp-mlx-4bit": {
+  "name": "barozp-mlx-4bit",
+  "model": "models/barozp-MLX-4bit",
+  "versions": {
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2"
+  },
+  "size_gb": 3.184,
+  "background_app_running_check": "",
+  "date": "2026-12-10 00:52 MST",
+  "perf": [
+   {
+    "ctx": 512,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1609.3619603943166,
+      "gen_tokens": 256,
+      "gen_tps": 51.69583108254097,
+      "ttft_s": 0.3231465829303488,
+      "mlx_peak_gb": 3.89662325,
+      "footprint_peak_gb": 4.524773696,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1383.6494686947308,
+      "gen_tokens": 256,
+      "gen_tps": 51.72772016898186,
+      "ttft_s": 0.3734088341007009,
+      "mlx_peak_gb": 3.89662325,
+      "footprint_peak_gb": 4.014494016,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1567.0709036660771,
+      "gen_tokens": 256,
+      "gen_tps": 51.775766801734775,
+      "ttft_s": 0.3313248750055209,
+      "mlx_peak_gb": 3.89662325,
+      "footprint_peak_gb": 4.014477632,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     }
+    ],
+    "swap_mb": 3114.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 512,
+    "prompt_tps": 1567.0709036660771,
+    "gen_tokens": 256,
+    "gen_tps": 51.72772016898186,
+    "ttft_s": 0.3313248750055209,
+    "mlx_peak_gb": 3.89662325,
+    "footprint_peak_gb": 4.014494016
+   },
+   {
+    "ctx": 4096,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1450.8089306563559,
+      "gen_tokens": 256,
+      "gen_tps": 45.34989559355016,
+      "ttft_s": 2.8385195420123637,
+      "mlx_peak_gb": 4.65606866,
+      "footprint_peak_gb": 5.618487616,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1473.358196621949,
+      "gen_tokens": 256,
+      "gen_tps": 45.45933192177986,
+      "ttft_s": 2.7847485420061275,
+      "mlx_peak_gb": 4.65606866,
+      "footprint_peak_gb": 5.3924048,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1489.4094569717113,
+      "gen_tokens": 256,
+      "gen_tps": 45.446934989440415,
+      "ttft_s": 2.763664999976754,
+      "mlx_peak_gb": 4.65606866,
+      "footprint_peak_gb": 5.644259648,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     }
+    ],
+    "swap_mb": 3114.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 4096,
+    "prompt_tps": 1473.358196621949,
+    "gen_tokens": 256,
+    "gen_tps": 45.446934989440415,
+    "ttft_s": 2.7847485420061275,
+    "mlx_peak_gb": 4.65606866,
+    "footprint_peak_gb": 5.618487616
+   },
+   {
+    "ctx": 32768,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 775.0158010346955,
+      "gen_tokens": 256,
+      "gen_tps": 23.1962094788333,
+      "ttft_s": 42.356609917012975,
+      "mlx_peak_gb": 9.76068406,
+      "footprint_peak_gb": 14.682902848,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the recurring themes evident across the provided notes. The notes a"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 791.4234252402474,
+      "gen_tokens": 256,
+      "gen_tps": 23.228914724494246,
+      "ttft_s": 41.477796958060935,
+      "mlx_peak_gb": 9.76068406,
+      "footprint_peak_gb": 15.152697664,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the recurring themes evident across the provided notes. The notes a"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 794.8315798238878,
+      "gen_tokens": 256,
+      "gen_tps": 23.23228233389768,
+      "ttft_s": 41.30088579200674,
+      "mlx_peak_gb": 9.76068406,
+      "footprint_peak_gb": 14.972457304,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the recurring themes evident across the provided notes. The notes a"
+     }
+    ],
+    "swap_mb": 3114.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 32768,
+    "prompt_tps": 791.4234252402474,
+    "gen_tokens": 256,
+    "gen_tps": 23.228914724494246,
+    "ttft_s": 41.477796958060935,
+    "mlx_peak_gb": 9.76068406,
+    "footprint_peak_gb": 14.972457304
+   }
+  ],
+  "quality": {},
+  "load_s": 0.7,
+  "template_think_off_tail": "|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "footprint_peak_overall_gb": 15.487783232
+ },
+ "bf16": {
+  "name": "bf16",
+  "model": "hf-cache/hub/models--Nanbeige--Nanbeige4.3-3B/snapshots/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/",
+  "versions": {
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2"
+  },
+  "size_gb": 8.34,
+  "background_app_running_check": "",
+  "date": "2026-12-10 00:33 MST",
+  "perf": [
+   {
+    "ctx": 512,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1485.82175784676,
+      "gen_tokens": 256,
+      "gen_tps": 19.56480660633029,
+      "ttft_s": 0.3456480000168085,
+      "mlx_peak_gb": 8.765063232,
+      "footprint_peak_gb": 9.126190688,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1496.0345601745114,
+      "gen_tokens": 256,
+      "gen_tps": 19.579333183828318,
+      "ttft_s": 0.343661249964498,
+      "mlx_peak_gb": 8.765063232,
+      "footprint_peak_gb": 9.126190688,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1497.398927292117,
+      "gen_tokens": 256,
+      "gen_tps": 19.57656420506215,
+      "ttft_s": 0.3435594999464229,
+      "mlx_peak_gb": 8.765063232,
+      "footprint_peak_gb": 9.126305376,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     }
+    ],
+    "swap_mb": 3162.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 512,
+    "prompt_tps": 1496.0345601745114,
+    "gen_tokens": 256,
+    "gen_tps": 19.57656420506215,
+    "ttft_s": 0.343661249964498,
+    "mlx_peak_gb": 8.765063232,
+    "footprint_peak_gb": 9.126190688
+   },
+   {
+    "ctx": 4096,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1717.2833833702243,
+      "gen_tokens": 256,
+      "gen_tps": 18.56595696277957,
+      "ttft_s": 2.4534707081038505,
+      "mlx_peak_gb": 9.895508008,
+      "footprint_peak_gb": 10.54089996,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1660.6629020126613,
+      "gen_tokens": 256,
+      "gen_tps": 18.514443315981907,
+      "ttft_s": 2.4770940840244293,
+      "mlx_peak_gb": 9.895508008,
+      "footprint_peak_gb": 10.826096248,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1589.4843348622385,
+      "gen_tokens": 256,
+      "gen_tps": 18.423016255516345,
+      "ttft_s": 2.590623666997999,
+      "mlx_peak_gb": 9.895508008,
+      "footprint_peak_gb": 11.002289784,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     }
+    ],
+    "swap_mb": 3162.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 4096,
+    "prompt_tps": 1660.6629020126613,
+    "gen_tokens": 256,
+    "gen_tps": 18.514443315981907,
+    "ttft_s": 2.4770940840244293,
+    "mlx_peak_gb": 9.895508008,
+    "footprint_peak_gb": 10.826096248
+   },
+   {
+    "ctx": 32768,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 807.7386960915559,
+      "gen_tokens": 256,
+      "gen_tps": 13.521357194736582,
+      "ttft_s": 40.6483138340991,
+      "mlx_peak_gb": 15.016933404,
+      "footprint_peak_gb": 20.372659832,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive and detailed summary of the **recurring th"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 830.1656459170187,
+      "gen_tokens": 256,
+      "gen_tps": 13.568257015005734,
+      "ttft_s": 39.5464442090597,
+      "mlx_peak_gb": 15.016933404,
+      "footprint_peak_gb": 20.775345784,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive and detailed summary of the **recurring th"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 838.2253348785325,
+      "gen_tokens": 256,
+      "gen_tps": 13.527533733271396,
+      "ttft_s": 39.16921666695271,
+      "mlx_peak_gb": 15.016933404,
+      "footprint_peak_gb": 20.104289912,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive and detailed summary of the **recurring th"
+     }
+    ],
+    "swap_mb": 3162.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 32768,
+    "prompt_tps": 830.1656459170187,
+    "gen_tokens": 256,
+    "gen_tps": 13.527533733271396,
+    "ttft_s": 39.5464442090597,
+    "mlx_peak_gb": 15.016933404,
+    "footprint_peak_gb": 20.372659832
+   },
+   {
+    "ctx": 131072,
+    "n_runs": 1,
+    "warmup": false,
+    "runs": [
+     {
+      "prompt_tokens": 131072,
+      "prompt_tps": 278.4210297293078,
+      "gen_tokens": 256,
+      "gen_tps": 7.1268014078150745,
+      "ttft_s": 470.99687504197937,
+      "mlx_peak_gb": 33.375860764,
+      "footprint_peak_gb": 53.789482736,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the recurring themes can be distilled into several interconnected motifs. B"
+     }
+    ],
+    "swap_mb": 3114.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 131072,
+    "prompt_tps": 278.4210297293078,
+    "gen_tokens": 256,
+    "gen_tps": 7.1268014078150745,
+    "ttft_s": 470.99687504197937,
+    "mlx_peak_gb": 33.375860764,
+    "footprint_peak_gb": 53.789482736
+   }
+  ],
+  "quality": {
+   "think_on": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 185.5,
+    "gen_tokens": 3578,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 340,
+      "answer": "Total distance traveled:\n\\[\n240 + 160 = 400\\text{ km}\n\\]\n\nTotal time taken:\n\\[\n3 + 2 = 5\\text{ hours}\n\\]\n\nAverage speed for the whole trip:\n\\[\n\\frac{\\text{total distance}}{\\text{total time}}=\\frac{400}{5}=80\\text{ km/h}\n\\]\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 289,
+      "answer": "To convert days to minutes:\n\n- 1 day = 24 hours  \n- 1 hour = 60 minutes  \n- So, 1 day = 24 × 60 = 1,440 minutes  \n\nFor 3.5 days:\n\n\\[\n3.5 \\times 1440 = 5040\n\\]\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 231,
+      "answer": "The sum of the first 5 numbers is:\n\n\\[\n5 \\times 18 = 90\n\\]\n\nAfter adding the sixth number, the average of 6 numbers is 20, so their total sum is:\n\n\\[\n6 \\times 20 = 120\n\\]\n\nThus, the sixth number is:\n\n\\[\n120 - 90 = 30\n\\]\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 311,
+      "answer": "Prime factorizations:\n- \\(12 = 2^2 \\cdot 3\\)\n- \\(18 = 2 \\cdot 3^2\\)\n- \\(30 = 2 \\cdot 3 \\cdot 5\\)\n\nThe LCM takes the highest power of each prime appearing:\n\\[\n\\text{LCM} = 2^2 \\cdot 3^2 \\cdot 5 = 4 \\cdot 9 \\cdot 5 = 180\n\\]\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 299,
+      "answer": "```python\ndef is_palindrome(s):\n    filtered = [ch.lower() for ch in s if ch.isalnum()]\n    return filtered == filtered[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 731,
+      "answer": "```python\ndef roman_to_int(s):\n    \"\"\"Convert a Roman numeral string to an integer.\"\"\"\n    values = {\n        'I': 1,\n        'V': 5,\n        'X': 10,\n        'L': 50,\n        'C': 100,\n        'D': 500,\n        'M': 1000\n    }\n\n    total = 0\n    n = len(s)\n\n    for i in range(n):\n        current = values.get(s[i])\n\n        if current is None:\n            raise ValueError(f\"Invalid Roman numeral character: {s[i]!r}\")\n\n        # If the current numeral is less than the next numeral,\n        # it is subtracted (e.g., IV = 4, IX = 9).\n        if i + 1 < n and current < values[s[i + 1]]:\n            total -= current\n        else:\n            total += current\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 742,
+      "answer": "```python\ndef rle_encode(s):\n    \"\"\"\n    Run-length encodes a string.\n\n    Example:\n        rle_encode('aaabcc') -> 'a3b1c2'\n    \"\"\"\n    if not s:\n        return \"\"\n\n    encoded = []\n    current_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == current_char:\n            count += 1\n        else:\n            encoded.append(f\"{current_char}{count}\")\n            current_char = char\n            count = 1\n\n    encoded.append(f\"{current_char}{count}\")\n    return \"\".join(encoded)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 183,
+      "answer": "{\"name\":\"Aria Moonwhisper\",\"age\":28,\"city\":\"Lunaria Bay\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 300,
+      "answer": "A CAT IS SLIM, CURIOUS, AND AGILE, WITH FUR THAT GLISTENS AND EYES THAT GLOW IN THE LIGHT. IT PURRINTS SOFTLY WHEN RELAXED AND STEALS ATTENTION WITH PLAYFUL MOVEMENTS ACROSS THE HOME.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 152,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Mango\n5. Strawberry",
+      "ok": true
+     }
+    ]
+   },
+   "think_off": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 71.8,
+    "gen_tokens": 1369,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 184,
+      "answer": "To find the average speed of the train for the whole trip, we calculate the total distance traveled divided by the total time taken.\n\n1. **Calculate Total Distance:**\n   $$\\text{Total Distance} = 240\\text{ km} + 160\\text{ km} = 400\\text{ km}$$\n\n2. **Calculate Total Time:**\n   $$\\text{Total Time} = 3\\text{ hours} + 2\\text{ hours} = 5\\text{ hours}$$\n\n3. **Calculate Average Speed:**\n   $$\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{400\\text{ km}}{5\\text{ hours}} = 80\\text{ km/h}$$\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 153,
+      "answer": "To find the number of minutes in 3.5 days, we can follow these steps:\n\n1. **Convert days to hours:**\n   There are 24 hours in a day.\n   $$\\text{Hours} = 3.5 \\text{ days} \\times 24 \\text{ hours/day} = 84 \\text{ hours}$$\n\n2. **Convert hours to minutes:**\n   There are 60 minutes in an hour.\n   $$\\text{Minutes} = 84 \\text{ hours} \\times 60 \\text{ minutes/hour} = 5,040 \\text{ minutes}$$\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 192,
+      "answer": "To find the sixth number, we can follow these steps:\n\n1. **Calculate the sum of the first 5 numbers:**\n   The average of the first 5 numbers is $18$. \n   $$\\text{Sum of first 5 numbers} = 5 \\times 18 = 90$$\n\n2. **Calculate the sum of all 6 numbers:**\n   After adding the sixth number, the average of the 6 numbers becomes $20$.\n   $$\\text{Sum of all 6 numbers} = 6 \\times 20 = 120$$\n\n3. **Find the sixth number:**\n   Subtract the sum of the first 5 numbers from the total sum of the 6 numbers:\n   $$\\text{Sixth number} = 120 - 90 = 30$$\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 302,
+      "answer": "To find the least common multiple (LCM) of 12, 18, and 30, we can use prime factorization:\n\n1. **Prime factorization of each number:**\n   - $12 = 2^2 \\times 3^1$\n   - $18 = 2^1 \\times 3^2$\n   - $30 = 2^1 \\times 3^1 \\times 5^1$\n\n2. **Determine the LCM:**\n   The least common multiple is found by taking the highest power of each prime factor present across all three numbers:\n   - For prime $2$: highest power is $2^2$\n   - For prime $3$: highest power is $3^2$\n   - For prime $5$: highest power is $5^1$\n\n3. **Calculate the product:**\n   $$\\text{LCM}(12, 18, 30) = 2^2 \\times 3^2 \\times 5^1 = 4 \\times 9 \\times 5 = 180$$\n\n*(Verification: The multiples of 180 include 180, 360, 540, etc., which are divisible by 12, 18, and 30.)*\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 69,
+      "answer": "```python\ndef is_palindrome(s):\n    # Filter only alphanumeric characters and convert to lowercase\n    filtered = [char.lower() for char in s if char.isalnum()]\n    \n    # Check if the filtered list reads the same forwards and backwards\n    return filtered == filtered[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 205,
+      "answer": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"Converts a Roman numeral string to an integer.\"\"\"\n    roman_map = {\n        \"I\": 1,\n        \"V\": 5,\n        \"X\": 10,\n        \"L\": 50,\n        \"C\": 100,\n        \"D\": 500,\n        \"M\": 1000,\n    }\n\n    total = 0\n    prev_value = 0\n\n    # Traverse the string from right to left to easily handle subtractive notation\n    for char in reversed(s):\n        curr_value = roman_map[char]\n        if curr_value < prev_value:\n            total -= curr_value\n        else:\n            total += curr_value\n        prev_value = curr_value\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 142,
+      "answer": "```python\ndef rle_encode(s):\n    if not s:\n        return \"\"\n\n    encoded_parts = []\n    current_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == current_char:\n            count += 1\n        else:\n            encoded_parts.append(f\"{current_char}{count}\")\n            current_char = char\n            count = 1\n\n    # Append the final run\n    encoded_parts.append(f\"{current_char}{count}\")\n\n    return \"\".join(encoded_parts)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 25,
+      "answer": "{\"name\": \"Aria Solenne\", \"age\": 27, \"city\": \"Lumen Bay\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 77,
+      "answer": "A CAT IS A SMOOTHLY CURVED, FELINE ANIMAL WITH SLEEK FUR, LARGE EXPRESSIVE EYES, AND A TAIL THAT SWISHES WHEN MOVED. IT IS KNOWN FOR ITS INTRICATE PLAYFUL NATURE, QUIET MOBILITY, AND CURIOSITY TO INTERACT WITH ITS SURROUNDINGS.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 20,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Mango\n5. Strawberry",
+      "ok": true
+     }
+    ]
+   }
+  },
+  "load_s": 1.1,
+  "template_think_off_tail": "|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "footprint_peak_overall_gb": 53.789482736,
+  "elapsed_s": 1143
+ },
+ "gguf-Q4_K_M": {
+  "gguf": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+  "size_gb": 2.79367536,
+  "llama_bench": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench",
+  "runs": {
+   "pp": {
+    "cmd": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench -m models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf -ngl 99 -fa on -r 3 -o json -p 512,4096,32768 -n 0",
+    "secs": 326.4,
+    "peak_footprint_gb": 6.2080032,
+    "data": [
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 512,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T07:57:56Z",
+      "avg_ns": 342829014,
+      "stddev_ns": 331405,
+      "avg_ts": 1493.456791,
+      "stddev_ts": 1.443877,
+      "samples_ns": [
+       343144667,
+       342858542,
+       342483833
+      ],
+      "samples_ts": [
+       1492.08,
+       1493.33,
+       1494.96
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 4096,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T07:57:57Z",
+      "avg_ns": 3470693319,
+      "stddev_ns": 3536202,
+      "avg_ts": 1180.168472,
+      "stddev_ts": 1.201899,
+      "samples_ns": [
+       3470280584,
+       3467382583,
+       3474416792
+      ],
+      "samples_ts": [
+       1180.31,
+       1181.29,
+       1178.9
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 32768,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T07:58:12Z",
+      "avg_ns": 77733074666,
+      "stddev_ns": 53516109,
+      "avg_ts": 421.545275,
+      "stddev_ts": 0.290191,
+      "samples_ns": [
+       77729050208,
+       77788488666,
+       77681685125
+      ],
+      "samples_ts": [
+       421.567,
+       421.245,
+       421.824
+      ]
+     }
+    ]
+   },
+   "tg": {
+    "cmd": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench -m models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf -ngl 99 -fa on -r 3 -o json -p 0 -n 256 -d 512,4096,32768",
+    "secs": 155.3,
+    "peak_footprint_gb": 12.9932614,
+    "data": [
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 512,
+      "test_time": "2026-12-10T08:03:22Z",
+      "avg_ns": 4997300458,
+      "stddev_ns": 23493981,
+      "avg_ts": 51.228412,
+      "stddev_ts": 0.240426,
+      "samples_ns": [
+       4977544041,
+       5023279292,
+       4991078041
+      ],
+      "samples_ts": [
+       51.431,
+       50.9627,
+       51.2915
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 4096,
+      "test_time": "2026-12-10T08:03:38Z",
+      "avg_ns": 5993965305,
+      "stddev_ns": 44805217,
+      "avg_ts": 42.711221,
+      "stddev_ts": 0.32065,
+      "samples_ns": [
+       6019144416,
+       6020516584,
+       5942234917
+      ],
+      "samples_ts": [
+       42.531,
+       42.5213,
+       43.0814
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 2789707776,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 32768,
+      "test_time": "2026-12-10T08:04:00Z",
+      "avg_ns": 12873908972,
+      "stddev_ns": 176120869,
+      "avg_ts": 19.887652,
+      "stddev_ts": 0.271066,
+      "samples_ns": [
+       12717071834,
+       13064444084,
+       12840211000
+      ],
+      "samples_ts": [
+       20.1304,
+       19.5952,
+       19.9374
+      ]
+     }
+    ]
+   }
+  },
+  "llama_cpp_version": "version: 0.7.0-dev (build 1, commit eb7818c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64"
+ },
+ "gguf-Q8_0": {
+  "gguf": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+  "size_gb": 4.434786912,
+  "llama_bench": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench",
+  "runs": {
+   "pp": {
+    "cmd": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench -m models/gguf/Nanbeige4.3-3B-Q8_0.gguf -ngl 99 -fa on -r 3 -o json -p 512,4096,32768 -n 0",
+    "secs": 323.8,
+    "peak_footprint_gb": 6.204678424,
+    "data": [
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 512,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T08:06:13Z",
+      "avg_ns": 322295569,
+      "stddev_ns": 577586,
+      "avg_ts": 1588.6073,
+      "stddev_ts": 2.842849,
+      "samples_ns": [
+       322956625,
+       322039458,
+       321890625
+      ],
+      "samples_ts": [
+       1585.35,
+       1589.87,
+       1590.6
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 4096,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T08:06:14Z",
+      "avg_ns": 3307852444,
+      "stddev_ns": 8760442,
+      "avg_ts": 1238.271415,
+      "stddev_ts": 3.274914,
+      "samples_ns": [
+       3304175791,
+       3301529458,
+       3317852083
+      ],
+      "samples_ts": [
+       1239.64,
+       1240.64,
+       1234.53
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 32768,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-12-10T08:06:28Z",
+      "avg_ns": 76625334347,
+      "stddev_ns": 513820013,
+      "avg_ts": 427.652014,
+      "stddev_ts": 2.856799,
+      "samples_ns": [
+       77217522625,
+       76360795125,
+       76297685292
+      ],
+      "samples_ts": [
+       424.36,
+       429.121,
+       429.476
+      ]
+     }
+    ]
+   },
+   "tg": {
+    "cmd": "~/launch-benchmarks/llama.cpp/build/bin/llama-bench -m models/gguf/Nanbeige4.3-3B-Q8_0.gguf -ngl 99 -fa on -r 3 -o json -p 0 -n 256 -d 512,4096,32768",
+    "secs": 177.1,
+    "peak_footprint_gb": 12.992345096,
+    "data": [
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 512,
+      "test_time": "2026-12-10T08:11:36Z",
+      "avg_ns": 7912637986,
+      "stddev_ns": 30396290,
+      "avg_ts": 32.353624,
+      "stddev_ts": 0.124028,
+      "samples_ns": [
+       7891634625,
+       7947492709,
+       7898786625
+      ],
+      "samples_ts": [
+       32.4394,
+       32.2114,
+       32.41
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 4096,
+      "test_time": "2026-12-10T08:12:00Z",
+      "avg_ns": 8513230625,
+      "stddev_ns": 15552926,
+      "avg_ts": 30.070907,
+      "stddev_ts": 0.05489,
+      "samples_ns": [
+       8507584042,
+       8530818083,
+       8501289750
+      ],
+      "samples_ts": [
+       30.0908,
+       30.0088,
+       30.1131
+      ]
+     },
+     {
+      "build_commit": "eb7818c",
+      "build_number": 1,
+      "cpu_info": "Accelerate, Apple M5 Pro",
+      "gpu_info": "Apple M5 Pro",
+      "backends": "MTL,BLAS",
+      "model_filename": "models/gguf/Nanbeige4.3-3B-Q8_0.gguf",
+      "model_type": "nanbeige ?B Q4_K - Medium",
+      "model_size": 4430819328,
+      "model_n_params": 4169800704,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 6,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 1,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 256,
+      "n_depth": 32768,
+      "test_time": "2026-12-10T08:12:30Z",
+      "avg_ns": 14754124847,
+      "stddev_ns": 59858485,
+      "avg_ts": 17.35127,
+      "stddev_ts": 0.070414,
+      "samples_ns": [
+       14693049958,
+       14812687584,
+       14756637000
+      ],
+      "samples_ts": [
+       17.4232,
+       17.2825,
+       17.3481
+      ]
+     }
+    ]
+   }
+  },
+  "llama_cpp_version": "version: 0.7.0-dev (build 1, commit eb7818c)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64"
+ },
+ "mlx-4bit": {
+  "name": "mlx-4bit",
+  "model": "models/Nanbeige4.3-3B-MLX-4bit",
+  "versions": {
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2"
+  },
+  "size_gb": 2.346,
+  "background_app_running_check": "",
+  "date": "2026-12-10 00:01 MST",
+  "perf": [
+   {
+    "ctx": 512,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1700.5409380545589,
+      "gen_tokens": 256,
+      "gen_tps": 62.078924370341724,
+      "ttft_s": 0.3023953749798238,
+      "mlx_peak_gb": 3.064709268,
+      "footprint_peak_gb": 3.185839776,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly symbolic and seemingly randomly assembled corpus of terms—many of which"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1692.8282693154335,
+      "gen_tokens": 256,
+      "gen_tps": 62.05964444427089,
+      "ttft_s": 0.3039375829976052,
+      "mlx_peak_gb": 3.064709268,
+      "footprint_peak_gb": 3.42227728,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly symbolic and seemingly randomly assembled corpus of terms—many of which"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1702.0663614429807,
+      "gen_tokens": 256,
+      "gen_tps": 62.00688868951446,
+      "ttft_s": 0.3021732079796493,
+      "mlx_peak_gb": 3.064709268,
+      "footprint_peak_gb": 3.407629984,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly symbolic and seemingly randomly assembled corpus of terms—many of which"
+     }
+    ],
+    "swap_mb": 3218.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 512,
+    "prompt_tps": 1700.5409380545589,
+    "gen_tokens": 256,
+    "gen_tps": 62.05964444427089,
+    "ttft_s": 0.3023953749798238,
+    "mlx_peak_gb": 3.064709268,
+    "footprint_peak_gb": 3.407629984
+   },
+   {
+    "ctx": 4096,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1626.6506483515213,
+      "gen_tokens": 256,
+      "gen_tps": 53.66578214255889,
+      "ttft_s": 2.5278077920665964,
+      "mlx_peak_gb": 3.81786322,
+      "footprint_peak_gb": 4.328853152,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly algorithmic string of interconnected terms—**Copper, River, Ledger, Win"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1568.1008869059106,
+      "gen_tokens": 256,
+      "gen_tps": 53.63412861100955,
+      "ttft_s": 2.6212284170323983,
+      "mlx_peak_gb": 3.81786322,
+      "footprint_peak_gb": 4.546973344,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly algorithmic string of interconnected terms—**Copper, River, Ledger, Win"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1519.06531784657,
+      "gen_tokens": 256,
+      "gen_tps": 53.39315869896466,
+      "ttft_s": 2.7072670420166105,
+      "mlx_peak_gb": 3.81786322,
+      "footprint_peak_gb": 4.664413856,
+      "finish": "length",
+      "text_head": "## Long, Detailed Summary of Recurring Themes\n\nThe provided notes are a dense, seemingly algorithmic string of interconnected terms—**Copper, River, Ledger, Win"
+     }
+    ],
+    "swap_mb": 3218.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 4096,
+    "prompt_tps": 1568.1008869059106,
+    "gen_tokens": 256,
+    "gen_tps": 53.63412861100955,
+    "ttft_s": 2.6212284170323983,
+    "mlx_peak_gb": 3.81786322,
+    "footprint_peak_gb": 4.546973344
+   },
+   {
+    "ctx": 32768,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 756.6035467631281,
+      "gen_tokens": 256,
+      "gen_tps": 24.533043916443184,
+      "ttft_s": 43.36928149999585,
+      "mlx_peak_gb": 8.92247862,
+      "footprint_peak_gb": 14.040977104,
+      "finish": "length",
+      "text_head": "Below is a **long, detailed summary of the recurring themes** derived from the extensive notes provided. Because the notes are fragmentary and interwoven across"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 763.949702068278,
+      "gen_tokens": 256,
+      "gen_tps": 24.841982509789847,
+      "ttft_s": 42.946753334021196,
+      "mlx_peak_gb": 8.92247862,
+      "footprint_peak_gb": 13.974097616,
+      "finish": "length",
+      "text_head": "Below is a **long, detailed summary of the recurring themes** derived from the extensive notes provided. Because the notes are fragmentary and interwoven across"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 773.0953020227905,
+      "gen_tokens": 256,
+      "gen_tps": 24.433756150430817,
+      "ttft_s": 42.43886820797343,
+      "mlx_peak_gb": 8.92247862,
+      "footprint_peak_gb": 14.645235408,
+      "finish": "length",
+      "text_head": "Below is a **long, detailed summary of the recurring themes** derived from the extensive notes provided. Because the notes are fragmentary and interwoven across"
+     }
+    ],
+    "swap_mb": 3202.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 32768,
+    "prompt_tps": 763.949702068278,
+    "gen_tokens": 256,
+    "gen_tps": 24.533043916443184,
+    "ttft_s": 42.946753334021196,
+    "mlx_peak_gb": 8.92247862,
+    "footprint_peak_gb": 14.040977104
+   },
+   {
+    "ctx": 131072,
+    "n_runs": 1,
+    "warmup": false,
+    "runs": [
+     {
+      "prompt_tokens": 131072,
+      "prompt_tps": 259.70567072401013,
+      "gen_tokens": 256,
+      "gen_tps": 9.20622301425787,
+      "ttft_s": 504.9314350839704,
+      "mlx_peak_gb": 27.407169564,
+      "footprint_peak_gb": 49.887825712,
+      "finish": "length",
+      "text_head": "Here is a comprehensive, long, and detailed summary of the **recurring themes** derived from the provided notes. The analysis synthesizes the numerous interconn"
+     }
+    ],
+    "swap_mb": 3194.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 131072,
+    "prompt_tps": 259.70567072401013,
+    "gen_tokens": 256,
+    "gen_tps": 9.20622301425787,
+    "ttft_s": 504.9314350839704,
+    "mlx_peak_gb": 27.407169564,
+    "footprint_peak_gb": 49.887825712
+   }
+  ],
+  "quality": {
+   "think_on": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 50.7,
+    "gen_tokens": 3107,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 233,
+      "answer": "Total distance traveled = \\(240 + 160 = 400\\) km  \nTotal time taken = \\(3 + 2 = 5\\) hours  \n\nAverage speed = \\(\\frac{400}{5} = 80\\) km/h.\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 233,
+      "answer": "There are 24 hours in a day, and 60 minutes in an hour:\n\n\\[\n3.5 \\text{ days} \\times 24 \\text{ hours/day} \\times 60 \\text{ minutes/hour} = 5040 \\text{ minutes}\n\\]\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 267,
+      "answer": "The sum of the first 5 numbers is:\n\n\\[\n5 \\times 18 = 90\n\\]\n\nAfter adding the sixth number, the average of the 6 numbers is 20, so their total sum is:\n\n\\[\n6 \\times 20 = 120\n\\]\n\nThus, the sixth number is:\n\n\\[\n120 - 90 = 30\n\\]\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 269,
+      "answer": "Prime factorizations:\n- \\(12 = 2^2 \\cdot 3\\)\n- \\(18 = 2 \\cdot 3^2\\)\n- \\(30 = 2 \\cdot 3 \\cdot 5\\)\n\nThe least common multiple takes the highest power of each prime appearing:\n\\[\n\\operatorname{lcm}(12,18,30)=2^2 \\cdot 3^2 \\cdot 5 = 4 \\cdot 9 \\cdot 5 = 180\n\\]\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 343,
+      "answer": "```python\ndef is_palindrome(s):\n    \"\"\"\n    Returns True if the string s is a palindrome, ignoring case\n    and non-alphanumeric characters.\n    \"\"\"\n    if s is None:\n        return False\n\n    filtered = [ch.lower() for ch in s if ch.isalnum()]\n    return filtered == filtered[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 713,
+      "answer": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"\n    Convert a Roman numeral string to an integer.\n\n    Examples:\n        roman_to_int(\"III\") -> 3\n        roman_to_int(\"IV\")  -> 4\n        roman_to_int(\"LVIII\") -> 58\n    \"\"\"\n    roman_values = {\n        'I': 1,\n        'V': 5,\n        'X': 10,\n        'L': 50,\n        'C': 100,\n        'D': 500,\n        'M': 1000\n    }\n\n    total = 0\n    n = len(s)\n\n    for i in range(n):\n        current_value = roman_values[s[i]]\n\n        # If the current Roman numeral is followed by a larger value,\n        # it is subtracted (e.g., IV = 4, XC = 90).\n        if i + 1 < n and current_value < roman_values[s[i + 1]]:\n            total -= current_value\n        else:\n            total += current_value\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 618,
+      "answer": "```python\ndef rle_encode(s):\n    \"\"\"Run-length encode a string.\n\n    Each maximal run of identical characters is replaced by the character\n    followed by its run length.\n\n    Example:\n        rle_encode('aaabcc') -> 'a3b1c2'\n    \"\"\"\n    if not s:\n        return \"\"\n\n    encoded_parts = []\n    prev_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == prev_char:\n            count += 1\n        else:\n            encoded_parts.append(f\"{prev_char}{count}\")\n            prev_char = char\n            count = 1\n\n    encoded_parts.append(f\"{prev_char}{count}\")\n    return \"\".join(encoded_parts)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 107,
+      "answer": "{\"name\":\"Aria Thorne\",\"age\":32,\"city\":\"Lumen Bay\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 224,
+      "answer": "A CAT IS A SMALL, SLEEPY ANIMAL WITH PAWS, EYES, AND A PLAYFUL INNISPIRE. IT CAN PURR, SCOOP, AND FOLLOW LIGHT OR MOVEMENT WITH QUICK, CAREFUL MOVEMENTS.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 100,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Mango\n5. Strawberry",
+      "ok": true
+     }
+    ]
+   },
+   "think_off": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 23.4,
+    "gen_tokens": 1424,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 195,
+      "answer": "To find the average speed of the train for the whole trip, we calculate the total distance traveled divided by the total time taken.\n\n1. **Total Distance:**\n   $$\\text{Distance}_1 + \\text{Distance}_2 = 240\\text{ km} + 160\\text{ km} = 400\\text{ km}$$\n\n2. **Total Time:**\n   $$\\text{Time}_1 + \\text{Time}_2 = 3\\text{ hours} + 2\\text{ hours} = 5\\text{ hours}$$\n\n3. **Average Speed:**\n   $$\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} = \\frac{400\\text{ km}}{5\\text{ hours}} = 80\\text{ km/h}$$\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 122,
+      "answer": "To find the number of minutes in 3.5 days, we can convert the time from days to minutes:\n\n1. **Convert days to hours:**\n   $$3.5 \\text{ days} \\times 24 \\text{ hours/day} = 84 \\text{ hours}$$\n\n2. **Convert hours to minutes:**\n   $$84 \\text{ hours} \\times 60 \\text{ minutes/hour} = 5{,}040 \\text{ minutes}$$\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 225,
+      "answer": "To find the sixth number, we can use the definition of the average:\n\n1. **Calculate the sum of the first 5 numbers:**\n   The average of 5 numbers is 18, which means the sum of these 5 numbers is:\n   $$\\text{Sum}_5 = 5 \\times 18 = 90$$\n\n2. **Calculate the sum of the first 6 numbers:**\n   After adding the sixth number, the average of the 6 numbers becomes 20. The sum of these 6 numbers is:\n   $$\\text{Sum}_6 = 6 \\times 20 = 120$$\n\n3. **Find the sixth number ($x$):**\n   The sixth number is the difference between the total sum of the 6 numbers and the total sum of the first 5 numbers:\n   $$x = \\text{Sum}_6 - \\text{Sum}_5 = 120 - 90 = 30$$\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 274,
+      "answer": "To find the least common multiple (LCM) of 12, 18, and 30, we can use prime factorization:\n\n1. **Prime factorization of each number:**\n   - $12 = 2^2 \\times 3^1$\n   - $18 = 2^1 \\times 3^2$\n   - $30 = 2^1 \\times 3^1 \\times 5^1$\n\n2. **Determine the LCM:**\n   The least common multiple is found by taking the highest power of each prime factor that appears in the prime factorizations:\n   - For prime $2$: highest power is $2^2$ (from 12)\n   - For prime $3$: highest power is $3^2$ (from 18)\n   - For prime $5$: highest power is $5^1$ (from 30)\n\n3. **Calculate the LCM:**\n   $$\\text{LCM}(12, 18, 30) = 2^2 \\times 3^2 \\times 5^1 = 4 \\times 9 \\times 5 = 180$$\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 68,
+      "answer": "```python\ndef is_palindrome(s: str) -> bool:\n    \"\"\"Returns True if string s is a palindrome, ignoring case and non-alphanumeric characters.\"\"\"\n    filtered = [char.lower() for char in s if char.isalnum()]\n    return filtered == filtered[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 244,
+      "answer": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"Converts a Roman numeral string to an integer.\n\n    Handles standard Roman numeral conversion, including subtractive\n    combinations (e.g., 'IV', 'IX', 'XL').\n    \"\"\"\n    roman_map = {\n        \"I\": 1,\n        \"V\": 5,\n        \"X\": 10,\n        \"L\": 50,\n        \"C\": 100,\n        \"D\": 500,\n        \"M\": 1000,\n    }\n\n    total = 0\n    n = len(s)\n\n    for i in range(n):\n        current_val = roman_map[s[i]]\n        # If the next numeral is larger, the current numeral is subtracted\n        if i + 1 < n and current_val < roman_map[s[i + 1]]:\n            total -= current_val\n        else:\n            total += current_val\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 176,
+      "answer": "```python\ndef rle_encode(s: str) -> str:\n    \"\"\"Run-length encodes a string by grouping consecutive identical characters.\n\n    Example: 'aaabcc' -> 'a3b1c2'\n    \"\"\"\n    if not s:\n        return \"\"\n\n    encoded = []\n    current_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == current_char:\n            count += 1\n        else:\n            encoded.append(f\"{current_char}{count}\")\n            current_char = char\n            count = 1\n\n    # Append the final run\n    encoded.append(f\"{current_char}{count}\")\n\n    return \"\".join(encoded)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 24,
+      "answer": "{\"name\": \"Aria Thorne\", \"age\": 27, \"city\": \"Lumen Bay\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 76,
+      "answer": "A CAT IS A SMALL, SLEEKLY TAILLED ANIMAL WITH EYES THAT GLITTER WITH UNFORGETTABLE ATTRACTION AND A PLAYFUL, CURIOUS NATURE. IT OFTEN RESTS ON WARM PLANES, PURRING SOFTLY AS IT WATCHES ITS SURROUNDINGS WITH INTRIGGING DETERMINATION.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 20,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Strawberry\n5. Mango",
+      "ok": true
+     }
+    ]
+   }
+  },
+  "load_s": 0.6,
+  "template_think_off_tail": "|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "footprint_peak_overall_gb": 49.887825712,
+  "elapsed_s": 889
+ },
+ "mlx-8bit": {
+  "name": "mlx-8bit",
+  "model": "Nanbeige4.3-3B-MLX-8bit",
+  "versions": {
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2"
+  },
+  "size_gb": 4.431,
+  "background_app_running_check": "",
+  "date": "2026-12-10 00:16 MST",
+  "perf": [
+   {
+    "ctx": 512,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1488.7347210276646,
+      "gen_tokens": 256,
+      "gen_tps": 35.34123895891395,
+      "ttft_s": 0.34716833394486457,
+      "mlx_peak_gb": 5.002838152,
+      "footprint_peak_gb": 5.662888928,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1354.0589868648212,
+      "gen_tokens": 256,
+      "gen_tps": 34.83898773969165,
+      "ttft_s": 0.3809040829073638,
+      "mlx_peak_gb": 5.002838152,
+      "footprint_peak_gb": 5.239034872,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     },
+     {
+      "prompt_tokens": 512,
+      "prompt_tps": 1499.4980940436901,
+      "gen_tokens": 256,
+      "gen_tps": 35.32951921516262,
+      "ttft_s": 0.34307458298280835,
+      "mlx_peak_gb": 5.002838152,
+      "footprint_peak_gb": 5.248439288,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis and summary of the **recurring themes** extracted from the provided notes. Altho"
+     }
+    ],
+    "swap_mb": 3194.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 512,
+    "prompt_tps": 1488.7347210276646,
+    "gen_tokens": 256,
+    "gen_tps": 35.32951921516262,
+    "ttft_s": 0.34716833394486457,
+    "mlx_peak_gb": 5.002838152,
+    "footprint_peak_gb": 5.248439288
+   },
+   {
+    "ctx": 4096,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1519.0582053412281,
+      "gen_tokens": 256,
+      "gen_tps": 32.30232350202423,
+      "ttft_s": 2.7067057080566883,
+      "mlx_peak_gb": 5.902694452,
+      "footprint_peak_gb": 6.770512888,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1443.1509170719567,
+      "gen_tokens": 256,
+      "gen_tps": 32.28768105068379,
+      "ttft_s": 2.8501342920353636,
+      "mlx_peak_gb": 5.902694452,
+      "footprint_peak_gb": 6.419026936,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     },
+     {
+      "prompt_tokens": 4096,
+      "prompt_tps": 1409.8597592359465,
+      "gen_tokens": 256,
+      "gen_tps": 31.41829838993408,
+      "ttft_s": 2.9125732090324163,
+      "mlx_peak_gb": 5.902694452,
+      "footprint_peak_gb": 6.553244664,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBelow is a comprehensive analysis synthesizing the **recurring themes** evident across the provided notes. Althoug"
+     }
+    ],
+    "swap_mb": 3194.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 4096,
+    "prompt_tps": 1443.1509170719567,
+    "gen_tokens": 256,
+    "gen_tps": 32.28768105068379,
+    "ttft_s": 2.8501342920353636,
+    "mlx_peak_gb": 5.902694452,
+    "footprint_peak_gb": 6.553244664
+   },
+   {
+    "ctx": 32768,
+    "n_runs": 3,
+    "warmup": true,
+    "runs": [
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 730.714527697293,
+      "gen_tokens": 256,
+      "gen_tps": 19.19535946238103,
+      "ttft_s": 44.89006720902398,
+      "mlx_peak_gb": 10.998921256,
+      "footprint_peak_gb": 16.598143992,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive, structured summary of the **recurring the"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 746.3509422394336,
+      "gen_tokens": 256,
+      "gen_tps": 19.273822654882018,
+      "ttft_s": 43.966538915992714,
+      "mlx_peak_gb": 10.998921256,
+      "footprint_peak_gb": 15.927186424,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive, structured summary of the **recurring the"
+     },
+     {
+      "prompt_tokens": 32768,
+      "prompt_tps": 755.0746462163626,
+      "gen_tokens": 256,
+      "gen_tps": 19.139203303983212,
+      "ttft_s": 43.44993466697633,
+      "mlx_peak_gb": 10.998921256,
+      "footprint_peak_gb": 16.9649326,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, the following is a comprehensive, structured summary of the **recurring the"
+     }
+    ],
+    "swap_mb": 3178.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 32768,
+    "prompt_tps": 746.3509422394336,
+    "gen_tokens": 256,
+    "gen_tps": 19.19535946238103,
+    "ttft_s": 43.966538915992714,
+    "mlx_peak_gb": 10.998921256,
+    "footprint_peak_gb": 16.598143992
+   },
+   {
+    "ctx": 131072,
+    "n_runs": 1,
+    "warmup": false,
+    "runs": [
+     {
+      "prompt_tokens": 131072,
+      "prompt_tps": 266.88214853613005,
+      "gen_tokens": 256,
+      "gen_tps": 8.52579563021124,
+      "ttft_s": 491.3552790420363,
+      "mlx_peak_gb": 29.45636562,
+      "footprint_peak_gb": 51.459986544,
+      "finish": "length",
+      "text_head": "# Long, Detailed Summary of Recurring Themes\n\nBased on the extensive notes provided, I have synthesized and organized the **recurring themes** that emerge acros"
+     }
+    ],
+    "swap_mb": 3178.25,
+    "background_app_running_check": "",
+    "prompt_tokens": 131072,
+    "prompt_tps": 266.88214853613005,
+    "gen_tokens": 256,
+    "gen_tps": 8.52579563021124,
+    "ttft_s": 491.3552790420363,
+    "mlx_peak_gb": 29.45636562,
+    "footprint_peak_gb": 51.459986544
+   }
+  ],
+  "quality": {
+   "think_on": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 98.7,
+    "gen_tokens": 3542,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 329,
+      "answer": "Total distance traveled:\n\\[\n240\\text{ km}+160\\text{ km}=400\\text{ km}\n\\]\n\nTotal time taken:\n\\[\n3\\text{ h}+2\\text{ h}=5\\text{ h}\n\\]\n\nAverage speed for the whole trip:\n\\[\n\\text{Average speed}=\\frac{\\text{Total distance}}{\\text{Total time}}=\\frac{400}{5}=80\\text{ km/h}\n\\]\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 268,
+      "answer": "To convert days to minutes:\n\n- 1 day = 24 hours  \n- 1 hour = 60 minutes  \n- So, 1 day = 24 × 60 = 1,440 minutes  \n\nFor 3.5 days:\n\n\\[\n3.5 \\times 1440 = 5040 \\text{ minutes}\n\\]\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 232,
+      "answer": "The sum of the first 5 numbers is:\n\n\\[\n5 \\times 18 = 90\n\\]\n\nAfter adding the sixth number, the average of 6 numbers is 20, so their total sum is:\n\n\\[\n6 \\times 20 = 120\n\\]\n\nThus, the sixth number is:\n\n\\[\n120 - 90 = 30\n\\]\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 310,
+      "answer": "Prime factorizations:\n- \\(12 = 2^2 \\cdot 3\\)\n- \\(18 = 2 \\cdot 3^2\\)\n- \\(30 = 2 \\cdot 3 \\cdot 5\\)\n\nThe LCM takes the highest power of each prime appearing:\n\\[\n\\text{LCM} = 2^2 \\cdot 3^2 \\cdot 5 = 4 \\cdot 9 \\cdot 5 = 180\n\\]\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 250,
+      "answer": "```python\ndef is_palindrome(s):\n    cleaned = ''.join(ch.lower() for ch in s if ch.isalnum())\n    return cleaned == cleaned[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 1169,
+      "answer": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"Convert a Roman numeral string to an integer.\"\"\"\n    if not isinstance(s, str) or not s:\n        raise ValueError(\"Input must be a non-empty Roman numeral string.\")\n\n    roman_values = {\n        'I': 1,\n        'V': 5,\n        'X': 10,\n        'L': 50,\n        'C': 100,\n        'D': 500,\n        'M': 1000,\n    }\n\n    # Normalize to uppercase and validate all characters\n    s = s.upper()\n    for char in s:\n        if char not in roman_values:\n            raise ValueError(f\"Invalid Roman numeral character: {char!r}\")\n\n    total = 0\n    n = len(s)\n\n    for i in range(n):\n        current_value = roman_values[s[i]]\n\n        # If a smaller value appears before a larger value, subtract it\n        if i + 1 < n and current_value < roman_values[s[i + 1]]:\n            total -= current_value\n        else:\n            total += current_value\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 427,
+      "answer": "```python\ndef rle_encode(s):\n    if not s:\n        return \"\"\n\n    encoded = []\n    current_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == current_char:\n            count += 1\n        else:\n            encoded.append(f\"{current_char}{count}\")\n            current_char = char\n            count = 1\n\n    encoded.append(f\"{current_char}{count}\")\n    return \"\".join(encoded)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 169,
+      "answer": "{\"name\":\"Aria Moonwhisper\",\"age\":28,\"city\":\"Lunaria Heights\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 240,
+      "answer": "A CAT IS A FELINE KNOWN FOR ITS SLEEK FUR, CURIOUS EYES, AND PLAYFUL NATURE. IT CAN SEEK WARMTH, MOW AT THREATS, AND PURR HAPPILY WHEN GROOMED.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 148,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Mango\n5. Strawberry",
+      "ok": true
+     }
+    ]
+   },
+   "think_off": {
+    "score": 10,
+    "of": 10,
+    "by_kind": {
+     "math": [
+      4,
+      4
+     ],
+     "code": [
+      3,
+      3
+     ],
+     "if": [
+      3,
+      3
+     ]
+    },
+    "secs": 39.4,
+    "gen_tokens": 1397,
+    "items": [
+     {
+      "kind": "math",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 218,
+      "answer": "To find the average speed of the train for the whole trip, we use the formula:\n\n$$\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}$$\n\n**Step 1: Calculate the total distance traveled.**\n* First part: $240\\text{ km}$\n* Second part: $160\\text{ km}$\n* Total distance $= 240 + 160 = 400\\text{ km}$\n\n**Step 2: Calculate the total time taken.**\n* First part: $3\\text{ hours}$\n* Second part: $2\\text{ hours}$\n* Total time $= 3 + 2 = 5\\text{ hours}$\n\n**Step 3: Calculate the average speed.**\n$$\\text{Average Speed} = \\frac{400\\text{ km}}{5\\text{ hours}} = 80\\text{ km/h}$$\n\nANSWER: 80",
+      "expected": 80,
+      "got": 80.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 6,
+      "closed_think": true,
+      "gen_tokens": 153,
+      "answer": "To find the number of minutes in 3.5 days, we can follow these steps:\n\n1. **Convert days to hours:**\n   There are 24 hours in a day.\n   $$\\text{Hours} = 3.5 \\text{ days} \\times 24 \\text{ hours/day} = 84 \\text{ hours}$$\n\n2. **Convert hours to minutes:**\n   There are 60 minutes in an hour.\n   $$\\text{Minutes} = 84 \\text{ hours} \\times 60 \\text{ minutes/hour} = 5,040 \\text{ minutes}$$\n\nANSWER: 5040",
+      "expected": 5040,
+      "got": 5040.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 11,
+      "closed_think": true,
+      "gen_tokens": 192,
+      "answer": "To find the sixth number, we can follow these steps:\n\n1. **Calculate the sum of the first 5 numbers:**\n   The average of the first 5 numbers is $18$. \n   $$\\text{Sum of first 5 numbers} = 5 \\times 18 = 90$$\n\n2. **Calculate the sum of all 6 numbers:**\n   After adding the sixth number, the average of the 6 numbers becomes $20$.\n   $$\\text{Sum of all 6 numbers} = 6 \\times 20 = 120$$\n\n3. **Find the sixth number:**\n   Subtract the sum of the first 5 numbers from the total sum of the 6 numbers:\n   $$\\text{Sixth number} = 120 - 90 = 30$$\n\nANSWER: 30",
+      "expected": 30,
+      "got": 30.0,
+      "ok": true
+     },
+     {
+      "kind": "math",
+      "i": 16,
+      "closed_think": true,
+      "gen_tokens": 314,
+      "answer": "To find the least common multiple (LCM) of 12, 18, and 30, we can use prime factorization:\n\n1. **Prime factorization of each number:**\n   - $12 = 2^2 \\times 3^1$\n   - $18 = 2^1 \\times 3^2$\n   - $30 = 2^1 \\times 3^1 \\times 5^1$\n\n2. **Determine the LCM:**\n   The least common multiple is found by taking the highest power of each prime factor present across all three numbers:\n   - For prime $2$: highest power is $2^2$\n   - For prime $3$: highest power is $3^2$\n   - For prime $5$: highest power is $5^1$\n\n3. **Calculate the product:**\n   $$\\text{LCM}(12, 18, 30) = 2^2 \\times 3^2 \\times 5^1 = 4 \\times 9 \\times 5 = 180$$\n\n*(Verification: The multiples of 180 include $180, 360, 540, \\dots$, which are common multiples of 12, 18, and 30, and no smaller positive integer is a common multiple.)*\n\nANSWER: 180",
+      "expected": 180,
+      "got": 180.0,
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 0,
+      "closed_think": true,
+      "gen_tokens": 69,
+      "answer": "```python\ndef is_palindrome(s):\n    # Filter only alphanumeric characters and convert to lowercase\n    filtered = [char.lower() for char in s if char.isalnum()]\n    \n    # Check if the filtered list reads the same forwards and backwards\n    return filtered == filtered[::-1]\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 4,
+      "closed_think": true,
+      "gen_tokens": 205,
+      "answer": "```python\ndef roman_to_int(s: str) -> int:\n    \"\"\"Converts a Roman numeral string to an integer.\"\"\"\n    roman_map = {\n        \"I\": 1,\n        \"V\": 5,\n        \"X\": 10,\n        \"L\": 50,\n        \"C\": 100,\n        \"D\": 500,\n        \"M\": 1000,\n    }\n\n    total = 0\n    prev_value = 0\n\n    # Traverse the string from right to left to easily handle subtractive notation\n    for char in reversed(s):\n        curr_value = roman_map[char]\n        if curr_value < prev_value:\n            total -= curr_value\n        else:\n            total += curr_value\n        prev_value = curr_value\n\n    return total\n```",
+      "ok": true
+     },
+     {
+      "kind": "code",
+      "i": 8,
+      "closed_think": true,
+      "gen_tokens": 126,
+      "answer": "```python\ndef rle_encode(s):\n    if not s:\n        return \"\"\n\n    encoded = []\n    current_char = s[0]\n    count = 1\n\n    for char in s[1:]:\n        if char == current_char:\n            count += 1\n        else:\n            encoded.append(f\"{current_char}{count}\")\n            current_char = char\n            count = 1\n\n    encoded.append(f\"{current_char}{count}\")\n    return \"\".join(encoded)\n```",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 1,
+      "closed_think": true,
+      "gen_tokens": 24,
+      "answer": "{\"name\": \"Aria Solenne\", \"age\": 27, \"city\": \"Nova Bay\"}",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 3,
+      "closed_think": true,
+      "gen_tokens": 76,
+      "answer": "A CAT IS A SMOOTHLY CURVED, FELINE ANIMAL WITH SLEEK FUR, LARGE EXPRESSIVE EYES, AND A PLAYFUL, CURIOUS NATURE. IT IS REMARKABLY AGILE, CAPABLE OF SNEAKING AND PERCHING, AND OF GENTLY PURRING TO EXPRESS EMOTION AND CONNECTION.",
+      "ok": true
+     },
+     {
+      "kind": "if",
+      "i": 5,
+      "closed_think": true,
+      "gen_tokens": 20,
+      "answer": "1. Apple\n2. Banana\n3. Orange\n4. Mango\n5. Strawberry",
+      "ok": true
+     }
+    ]
+   }
+  },
+  "load_s": 0.9,
+  "template_think_off_tail": "|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "footprint_peak_overall_gb": 51.459986544,
+  "elapsed_s": 986
+ }
+}
