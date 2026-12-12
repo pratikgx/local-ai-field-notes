@@ -5,6 +5,18 @@ MLX official NVFP4/MXFP8,16384,3,998.9,29.57,16.405,measured,23.26,0.0048,536472
 MLX official NVFP4/MXFP8,32768,3,896.7,27.38,36.546,measured,23.79,0.0047,5901594458,161.6,52.6
 MLX official NVFP4/MXFP8,65536,1,716.4,23.39,91.485,measured,24.92,,6975336282,163.1,53.1
 MLX official NVFP4/MXFP8,131072,1,509.5,17.68,257.245,measured,27.26,,9122819930,161.3,52.5
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",512,3,928.3,39.39,0.552,measured,18.77,0.0019,4231469102,166.7,54.3
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",4096,3,1114.1,38.02,3.678,measured,20.66,0.0006,4432795694,168.5,54.9
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",16384,3,990.1,35.93,16.55,measured,21.04,0.0029,4835448878,173.8,56.6
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",32768,3,894.2,32.72,36.646,measured,21.58,0.0022,5372319790,175.8,57.3
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",65536,1,714.7,27.4,91.706,measured,22.67,,6446061614,176.6,57.5
+"MLX 4-bit (converted, NVFP4 experts + 4-bit affine rest)",131072,1,508.0,20.44,258.004,measured,25.01,,8593545262,175.6,57.2
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",512,3,918.6,36.94,0.558,measured,19.55,0.0027,4419094466,163.2,53.2
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",4096,3,1115.6,35.88,3.672,measured,21.45,0.0007,4620421058,165.8,54.0
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",16384,3,980.4,34.01,16.715,measured,21.83,0.0015,5023074242,170.8,55.6
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",32768,3,889.1,31.18,36.857,measured,22.36,0.002,5559945154,173.4,56.5
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",65536,1,710.7,26.42,92.218,measured,23.45,,6633686978,175.2,57.1
+"MLX 8-bit (converted, NVFP4 experts + 8-bit affine rest)",131072,1,505.9,19.69,259.087,measured,25.79,,8781170626,172.9,56.3
 llama.cpp Q4_K_M GGUF,512,3,526.6,34.54,0.972,derived (context / prompt tok/s),,0.0073,4271984272,147.6,48.1
 llama.cpp Q4_K_M GGUF,4096,3,418.1,33.3,9.797,derived (context / prompt tok/s),,0.0146,4473310864,148.9,48.5
 llama.cpp Q4_K_M GGUF,16384,3,329.6,31.42,49.712,derived (context / prompt tok/s),,0.0107,4875964048,153.2,49.9
