@@ -1,0 +1,11 @@
+build,context,runs,prompt_tok_s,gen_tok_s,first_token_s,first_token_note,mlx_peak_gb,gen_spread_fraction,est_bytes_per_token,est_effective_gb_s,est_pct_of_307_gb_s
+MLX official NVFP4/MXFP8,512,3,924.1,31.77,0.555,measured,20.96,0.0067,4760743770,151.2,49.3
+MLX official NVFP4/MXFP8,4096,3,1073.6,31.12,3.816,measured,22.92,0.0019,4962070362,154.4,50.3
+MLX official NVFP4/MXFP8,16384,3,998.9,29.57,16.405,measured,23.26,0.0048,5364723546,158.6,51.7
+MLX official NVFP4/MXFP8,32768,3,896.7,27.38,36.546,measured,23.79,0.0047,5901594458,161.6,52.6
+MLX official NVFP4/MXFP8,65536,1,716.4,23.39,91.485,measured,24.92,,6975336282,163.1,53.1
+MLX official NVFP4/MXFP8,131072,1,509.5,17.68,257.245,measured,27.26,,9122819930,161.3,52.5
+llama.cpp Q4_K_M GGUF,512,3,526.6,34.54,0.972,derived (context / prompt tok/s),,0.0073,4271984272,147.6,48.1
+llama.cpp Q4_K_M GGUF,4096,3,418.1,33.3,9.797,derived (context / prompt tok/s),,0.0146,4473310864,148.9,48.5
+llama.cpp Q4_K_M GGUF,16384,3,329.6,31.42,49.712,derived (context / prompt tok/s),,0.0107,4875964048,153.2,49.9
+llama.cpp Q4_K_M GGUF,32768,3,258.6,29.23,126.731,derived (context / prompt tok/s),,0.0042,5412834960,158.2,51.5
