@@ -1,0 +1,470 @@
+{
+ "model": "fishaudio/realtime1-mini-thinker",
+ "revision": "ef956067ef3ec89fc59d9391719b5472854d8a59",
+ "atd_revision": "86d58f08907d3c9f304eff936109f586516fb2d2",
+ "hardware": "Mac mini, Apple M5 Pro, 64GB, macOS 27.2.1",
+ "runtime": "mlx 0.32.4, mlx-lm 0.32.2 (+ local fish_omni shim and local MLX audio encoder); ATD: PyTorch 2.15 on MPS, transformers 5.19",
+ "primary": "clean runs (background app paused at the owner's request)",
+ "clean": {
+  "mlx-4bit": {
+   "weights_gb": 19.517929728,
+   "tasks": {
+    "trans10": {
+     "encode_s": 0.023322249995544553,
+     "prefill_s": 0.12953283400565851,
+     "ttft_s": 0.15285508400120307,
+     "prefill_tps": 1103.9671994959454,
+     "decode_tps": 104.92457603486542,
+     "total_s": 0.47689737499604234,
+     "peak_gb": 21.188577952,
+     "gen_tokens": 35,
+     "quality": {
+      "wer": 0,
+      "has_order_number": true
+     },
+     "eff_bw_gbs_est": 182.96366818658316,
+     "decode_spread": [
+      104.89892123469183,
+      104.95734371377051
+     ]
+    },
+    "trans60": {
+     "encode_s": 0.10525433400471229,
+     "prefill_s": 0.33232179199694656,
+     "ttft_s": 0.43748512500314973,
+     "prefill_tps": 2344.113503116755,
+     "decode_tps": 106.0529860692608,
+     "total_s": 2.5403689579979982,
+     "peak_gb": 22.134420608,
+     "gen_tokens": 224,
+     "quality": {
+      "wer": 0.010526315789473684
+     },
+     "eff_bw_gbs_est": 186.5994178956269,
+     "decode_spread": [
+      106.04444627193485,
+      106.05889790566093
+     ]
+    },
+    "reply10": {
+     "encode_s": 0.023331250005867332,
+     "prefill_s": 0.13016308299847879,
+     "ttft_s": 0.15344795800046995,
+     "prefill_tps": 1113.9871356742112,
+     "decode_tps": 105.31817406311494,
+     "total_s": 0.5237445419988944,
+     "peak_gb": 21.193579198,
+     "gen_tokens": 40,
+     "quality": {
+      "mentions_order": true,
+      "nonempty": true
+     },
+     "eff_bw_gbs_est": 183.65001014535943,
+     "decode_spread": [
+      105.31123012706824,
+      105.32098238358563
+     ]
+    },
+    "tool": {
+     "encode_s": 0.01339074999850709,
+     "prefill_s": 0.24383370799478143,
+     "ttft_s": 0.2572244579932885,
+     "prefill_tps": 2009.5662901967887,
+     "decode_tps": 105.31427253295763,
+     "total_s": 0.7891057919987361,
+     "peak_gb": 21.77525455,
+     "gen_tokens": 57,
+     "quality": {
+      "valid_tool_call": true,
+      "name_ok": true,
+      "restaurant_ok": true,
+      "party_ok": true,
+      "time_ok": true,
+      "all_correct": true,
+      "args": {
+       "restaurant": "Hawksworth",
+       "party_size": "4",
+       "time": "7:30 PM"
+      }
+     },
+     "eff_bw_gbs_est": 184.19535689182743,
+     "decode_spread": [
+      105.24396036770402,
+      105.4265988473819
+     ]
+    },
+    "math": {
+     "encode_s": 0.019789958001638297,
+     "prefill_s": 0.14970508300029906,
+     "ttft_s": 0.16952583300007973,
+     "prefill_tps": 641.2607913908189,
+     "decode_tps": 93.31816001571421,
+     "total_s": 0.23382199999468867,
+     "peak_gb": 21.14739441,
+     "gen_tokens": 7,
+     "quality": {
+      "correct": true
+     },
+     "eff_bw_gbs_est": 162.72482110601177,
+     "decode_spread": [
+      93.20883098217939,
+      93.3733450620496
+     ]
+    }
+   },
+   "thinking_on_reply10": {
+    "think_tokens": 126,
+    "first_token_s": 0.15319474999705562,
+    "first_spoken_s": 1.3230824580023182
+   }
+  },
+  "mlx-8bit": {
+   "weights_gb": 36.845254912,
+   "tasks": {
+    "trans10": {
+     "encode_s": 0.023963042003742885,
+     "prefill_s": 0.17372674999933224,
+     "ttft_s": 0.19789733400102705,
+     "prefill_tps": 823.131728421499,
+     "decode_tps": 66.98423986694038,
+     "total_s": 0.7049896669996087,
+     "peak_gb": 38.448017752,
+     "gen_tokens": 35,
+     "quality": {
+      "wer": 0,
+      "has_order_number": true
+     },
+     "eff_bw_gbs_est": 215.01506296364823,
+     "decode_spread": [
+      66.95410985012191,
+      67.08118895474338
+     ]
+    },
+    "trans60": {
+     "encode_s": 0.10775995800213423,
+     "prefill_s": 0.408314332998998,
+     "ttft_s": 0.5160742910011322,
+     "prefill_tps": 1907.8438767465743,
+     "decode_tps": 67.29696062637866,
+     "total_s": 3.841094041003089,
+     "peak_gb": 39.461729384,
+     "gen_tokens": 225,
+     "quality": {
+      "wer": 0
+     },
+     "eff_bw_gbs_est": 217.0773659739052,
+     "decode_spread": [
+      66.51361523520761,
+      67.36802089667833
+     ]
+    },
+    "reply10": {
+     "encode_s": 0.02462079100223491,
+     "prefill_s": 0.17759766599920113,
+     "ttft_s": 0.20233470799576025,
+     "prefill_tps": 816.4521711712824,
+     "decode_tps": 64.78726496052217,
+     "total_s": 0.6499535420007305,
+     "peak_gb": 38.451753412,
+     "gen_tokens": 30,
+     "quality": {
+      "mentions_order": true,
+      "nonempty": true
+     },
+     "eff_bw_gbs_est": 207.96291608892926,
+     "decode_spread": [
+      64.41917781208566,
+      64.90721485664739
+     ]
+    },
+    "tool": {
+     "encode_s": 0.014453791998676024,
+     "prefill_s": 0.31399333300214494,
+     "ttft_s": 0.328552958999353,
+     "prefill_tps": 1560.5426883272478,
+     "decode_tps": 65.208683337682,
+     "total_s": 1.1873342920007417,
+     "peak_gb": 39.005767456,
+     "gen_tokens": 57,
+     "quality": {
+      "valid_tool_call": true,
+      "name_ok": true,
+      "restaurant_ok": true,
+      "party_ok": true,
+      "time_ok": true,
+      "all_correct": true,
+      "args": {
+       "restaurant": "Hawksworth",
+       "party_size": "4",
+       "time": "7:30 PM"
+      }
+     },
+     "eff_bw_gbs_est": 209.6575230329428,
+     "decode_spread": [
+      65.18873839902955,
+      65.21196747082631
+     ]
+    },
+    "math": {
+     "encode_s": 0.02101312500599306,
+     "prefill_s": 0.19995641699642874,
+     "ttft_s": 0.2209695420024218,
+     "prefill_tps": 480.1046220072776,
+     "decode_tps": 58.969532191961385,
+     "total_s": 0.32271700000273995,
+     "peak_gb": 38.386374185,
+     "gen_tokens": 7,
+     "quality": {
+      "correct": true
+     },
+     "eff_bw_gbs_est": 189.28837144943492,
+     "decode_spread": [
+      58.89103296971256,
+      58.98972718855685
+     ]
+    }
+   },
+   "thinking_on_reply10": {
+    "think_tokens": 212,
+    "first_token_s": 0.200626416997693,
+    "first_spoken_s": 3.3679510000001756
+   }
+  },
+  "turn_detector": {
+   "device": "mps",
+   "dtype": "float32",
+   "median_chunk_ms": 125.89289550305693,
+   "rtf": 0.3934152984470529,
+   "mps_gb": 19.609750784,
+   "fixture": "PASS 26/26"
+  }
+ },
+ "with_background_load": {
+  "mlx-4bit": {
+   "tasks": {
+    "trans10": {
+     "encode_s": 0.023732000001473352,
+     "prefill_s": 0.13099716699798591,
+     "ttft_s": 0.15472916699945927,
+     "prefill_tps": 1091.6266609200688,
+     "decode_tps": 102.57978102383478,
+     "total_s": 0.4861785000030068,
+     "peak_gb": 21.188577952,
+     "gen_tokens": 35,
+     "quality": {
+      "wer": 0,
+      "has_order_number": true
+     },
+     "eff_bw_gbs_est": 178.87489973426932,
+     "decode_spread": [
+      102.40762093878293,
+      102.85342630670019
+     ]
+    },
+    "trans60": {
+     "encode_s": 0.10669341700122459,
+     "prefill_s": 0.35515920799662126,
+     "ttft_s": 0.46185262499784585,
+     "prefill_tps": 2193.382523838185,
+     "decode_tps": 103.79485790280619,
+     "total_s": 2.60047145900171,
+     "peak_gb": 22.134420608,
+     "gen_tokens": 224,
+     "quality": {
+      "wer": 0.010526315789473684
+     },
+     "eff_bw_gbs_est": 182.62625865691425,
+     "decode_spread": [
+      103.3132473169287,
+      105.31628830920963
+     ]
+    },
+    "reply10": {
+     "encode_s": 0.02357391599798575,
+     "prefill_s": 0.1350479999964591,
+     "ttft_s": 0.15851891599595547,
+     "prefill_tps": 1073.6923168340281,
+     "decode_tps": 103.11019339963435,
+     "total_s": 0.5367550410010153,
+     "peak_gb": 21.193579198,
+     "gen_tokens": 40,
+     "quality": {
+      "mentions_order": true,
+      "nonempty": true
+     },
+     "eff_bw_gbs_est": 179.79981358758428,
+     "decode_spread": [
+      103.08254255693247,
+      104.25525160736885
+     ]
+    },
+    "tool": {
+     "encode_s": 0.013518167004804127,
+     "prefill_s": 0.2678210419981042,
+     "ttft_s": 0.2813392090029083,
+     "prefill_tps": 1829.579917785058,
+     "decode_tps": 100.98327213689869,
+     "total_s": 0.8358865000045625,
+     "peak_gb": 21.77525455,
+     "gen_tokens": 57,
+     "quality": {
+      "valid_tool_call": true,
+      "name_ok": true,
+      "restaurant_ok": true,
+      "party_ok": true,
+      "time_ok": true,
+      "all_correct": true,
+      "args": {
+       "restaurant": "Hawksworth",
+       "party_size": "4",
+       "time": "7:30 PM"
+      }
+     },
+     "eff_bw_gbs_est": 176.62040864916574,
+     "decode_spread": [
+      94.42798980436811,
+      102.2582096778919
+     ]
+    },
+    "math": {
+     "encode_s": 0.020096125001145992,
+     "prefill_s": 0.15701037499820814,
+     "ttft_s": 0.177059375004319,
+     "prefill_tps": 611.4245635111412,
+     "decode_tps": 88.40517115783771,
+     "total_s": 0.2449287080016802,
+     "peak_gb": 21.14739441,
+     "gen_tokens": 7,
+     "quality": {
+      "correct": true
+     },
+     "eff_bw_gbs_est": 154.15772941818642,
+     "decode_spread": [
+      87.4241560868723,
+      88.82632751608034
+     ]
+    }
+   },
+   "thinking_on_reply10": {
+    "think_tokens": 126,
+    "first_token_s": 0.16141937499924097,
+    "first_spoken_s": 1.3593856669976958
+   }
+  },
+  "mlx-8bit": {
+   "tasks": {
+    "trans10": {
+     "encode_s": 0.024510791998181958,
+     "prefill_s": 0.17926387499755947,
+     "ttft_s": 0.20377466699574143,
+     "prefill_tps": 797.7067326138455,
+     "decode_tps": 65.98908709730682,
+     "total_s": 0.7186021660018014,
+     "peak_gb": 38.448017752,
+     "gen_tokens": 35,
+     "quality": {
+      "wer": 0,
+      "has_order_number": true
+     },
+     "eff_bw_gbs_est": 211.8206871545586,
+     "decode_spread": [
+      65.91731501042786,
+      66.4063580400466
+     ]
+    },
+    "trans60": {
+     "encode_s": 0.1093445839942433,
+     "prefill_s": 0.4144300830012071,
+     "ttft_s": 0.5237746669954504,
+     "prefill_tps": 1879.6898004089414,
+     "decode_tps": 66.57228327710754,
+     "total_s": 3.888538333994802,
+     "peak_gb": 39.461729396,
+     "gen_tokens": 225,
+     "quality": {
+      "wer": 0
+     },
+     "eff_bw_gbs_est": 214.7398005222633,
+     "decode_spread": [
+      65.68670959743177,
+      67.04831744304273
+     ]
+    },
+    "reply10": {
+     "encode_s": 0.024742458001128398,
+     "prefill_s": 0.18210591599927284,
+     "ttft_s": 0.20674754099309212,
+     "prefill_tps": 796.2399200725526,
+     "decode_tps": 64.4540111382831,
+     "total_s": 0.6565475829993375,
+     "peak_gb": 38.451753412,
+     "gen_tokens": 30,
+     "quality": {
+      "mentions_order": true,
+      "nonempty": true
+     },
+     "eff_bw_gbs_est": 206.8931929463819,
+     "decode_spread": [
+      64.32249970602248,
+      64.47309313412057
+     ]
+    },
+    "tool": {
+     "encode_s": 0.015434208005899563,
+     "prefill_s": 0.3149208329996327,
+     "ttft_s": 0.3301357080054004,
+     "prefill_tps": 1555.9466019847964,
+     "decode_tps": 65.01211476925127,
+     "total_s": 1.1936102079998818,
+     "peak_gb": 39.005767456,
+     "gen_tokens": 57,
+     "quality": {
+      "valid_tool_call": true,
+      "name_ok": true,
+      "restaurant_ok": true,
+      "party_ok": true,
+      "time_ok": true,
+      "all_correct": true,
+      "args": {
+       "restaurant": "Hawksworth",
+       "party_size": "4",
+       "time": "7:30 PM"
+      }
+     },
+     "eff_bw_gbs_est": 209.02552009937793,
+     "decode_spread": [
+      64.8267009855841,
+      65.15030934930621
+     ]
+    },
+    "math": {
+     "encode_s": 0.02127758300048299,
+     "prefill_s": 0.19706858300196473,
+     "ttft_s": 0.21834616600244772,
+     "prefill_tps": 487.14005316130425,
+     "decode_tps": 58.76438075880044,
+     "total_s": 0.3203944170018076,
+     "peak_gb": 38.386374185,
+     "gen_tokens": 7,
+     "quality": {
+      "correct": true
+     },
+     "eff_bw_gbs_est": 188.6298486624957,
+     "decode_spread": [
+      58.47081738922443,
+      58.85528876296942
+     ]
+    }
+   },
+   "thinking_on_reply10": {
+    "think_tokens": 212,
+    "first_token_s": 0.20573058300215052,
+    "first_spoken_s": 3.3952320419994066
+   }
+  },
+  "turn_detector": {
+   "median_chunk_ms": 125.94454200007021,
+   "mps_gb": 19.611585792
+  }
+ }
+}

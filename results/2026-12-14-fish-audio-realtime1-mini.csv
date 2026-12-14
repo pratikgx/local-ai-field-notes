@@ -1,0 +1,22 @@
+build,run,task,audio_s,prompt_tokens,first_token_ms,audio_encoder_ms,prompt_tok_s,gen_tok_s,peak_gb,gen_tok_s_min,gen_tok_s_max
+MLX 4-bit,clean (background app paused),trans10,8.37,143,152.9,23.3,1104,104.9,21.19,104.9,105.0
+MLX 4-bit,clean (background app paused),trans60,57.33,779,437.5,105.3,2344,106.1,22.13,106.0,106.1
+MLX 4-bit,clean (background app paused),reply10,8.37,145,153.4,23.3,1114,105.3,21.19,105.3,105.3
+MLX 4-bit,clean (background app paused),tool,3.48,490,257.2,13.4,2010,105.3,21.78,105.2,105.4
+MLX 4-bit,clean (background app paused),math,5.72,96,169.5,19.8,641,93.3,21.15,93.2,93.4
+MLX 8-bit,clean (background app paused),trans10,8.37,143,197.9,24.0,823,67.0,38.45,67.0,67.1
+MLX 8-bit,clean (background app paused),trans60,57.33,779,516.1,107.8,1908,67.3,39.46,66.5,67.4
+MLX 8-bit,clean (background app paused),reply10,8.37,145,202.3,24.6,816,64.8,38.45,64.4,64.9
+MLX 8-bit,clean (background app paused),tool,3.48,490,328.6,14.5,1561,65.2,39.01,65.2,65.2
+MLX 8-bit,clean (background app paused),math,5.72,96,221.0,21.0,480,59.0,38.39,58.9,59.0
+MLX 4-bit,earlier (background app running),trans10,8.37,143,154.7,23.7,1092,102.6,21.19,102.4,102.9
+MLX 4-bit,earlier (background app running),trans60,57.33,779,461.9,106.7,2193,103.8,22.13,103.3,105.3
+MLX 4-bit,earlier (background app running),reply10,8.37,145,158.5,23.6,1074,103.1,21.19,103.1,104.3
+MLX 4-bit,earlier (background app running),tool,3.48,490,281.3,13.5,1830,101.0,21.78,94.4,102.3
+MLX 4-bit,earlier (background app running),math,5.72,96,177.1,20.1,611,88.4,21.15,87.4,88.8
+MLX 8-bit,earlier (background app running),trans10,8.37,143,203.8,24.5,798,66.0,38.45,65.9,66.4
+MLX 8-bit,earlier (background app running),trans60,57.33,779,523.8,109.3,1880,66.6,39.46,65.7,67.0
+MLX 8-bit,earlier (background app running),reply10,8.37,145,206.7,24.7,796,64.5,38.45,64.3,64.5
+MLX 8-bit,earlier (background app running),tool,3.48,490,330.1,15.4,1556,65.0,39.01,64.8,65.2
+MLX 8-bit,earlier (background app running),math,5.72,96,218.3,21.3,487,58.8,38.39,58.5,58.9
+Fish ATD (PyTorch MPS fp32),clean (background app paused),turn detector,8.58,,125.9 per 320 ms chunk,,,,19.61,,
