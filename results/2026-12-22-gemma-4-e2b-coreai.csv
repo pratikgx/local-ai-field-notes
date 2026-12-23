@@ -1,0 +1,11 @@
+backend,workload,context_target,prefill_tokens,decode_tokens,prefill_tps_median,prefill_tps_min,prefill_tps_max,decode_tps_median,decode_tps_min,decode_tps_max,ttft_s_median,wall_s_median,peak_phys_footprint_gb,timed_runs
+Apple Core AI (ANE),context_sweep,512,501,256,7126.17,7095.33,7129.43,58.13,58.1,58.15,0.0875,4.4792,1.1941,3
+Apple Core AI (ANE),context_sweep,4096,4085,256,7307.97,7299.09,7360.5,54.76,54.7,54.8,0.5773,5.244,1.1941,3
+Apple Core AI (ANE),context_sweep,16384,16369,256,5427.7,5383.4,5442.87,40.48,40.47,40.52,3.0405,9.3594,1.1941,3
+Apple Core AI (ANE),context_sweep,32000,31993,256,3679.36,3655.68,3687.59,40.03,40.03,40.06,8.7202,15.1357,1.1941,3
+Apple Core AI (ANE),16k_document_summarization,16000,15994,106,5317.41,5271.27,5450.16,48.66,48.65,48.8,3.0284,5.2085,1.1941,3
+LiteRT Metal GPU,context_sweep,512,501,256,3823.21,3823.04,3828.61,104.98,104.98,105.06,0.1406,2.5706,2.8925,3
+LiteRT Metal GPU,context_sweep,4096,4085,256,4065.23,4063.28,4070.78,103.22,103.2,103.22,1.0146,3.4898,3.0036,3
+LiteRT Metal GPU,context_sweep,16384,16369,256,3690.77,3683.59,3696.64,93.68,93.65,93.68,4.4458,7.1865,3.0044,3
+LiteRT Metal GPU,context_sweep,32000,31993,7,3273.93,3254.76,3280.57,82.03,82.03,82.06,9.7842,9.8962,3.0061,3
+LiteRT Metal GPU,16k_document_summarization,16000,15994,104,3630.55,3627.05,3633.19,93.73,93.7,93.82,4.4161,5.5306,3.0061,3

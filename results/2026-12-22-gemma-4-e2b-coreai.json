@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-22 PT",
+  "hardware": "Mac mini, Apple M5 Pro, 64GB unified memory, macOS 27.2.1 (26B131), AC power",
+  "runtime": {
+    "litert-lm-nightly": "0.22.0.dev20261220",
+    "ai-edge-litert-sdk-apple-coreai-nightly": "2.6.0.dev20261221",
+    "coreai-core": "1.0.0",
+    "python": "3.12.15"
+  },
+  "settings": {
+    "thinking": "off",
+    "speculative_decoding_mtp": "off",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_num_tokens": 32768,
+    "warmup": 1,
+    "timed_runs": 3
+  },
+  "background": "a background app was paused at Pratik's request",
+  "backends": {
+    "npu": {
+      "label": "Apple Core AI (ANE)",
+      "model_file": "gemma-4-E2B-it_coreai_4k_32k.litertlm",
+      "model_size_gb": 3.2,
+      "engine_init_s": 132.489,
+      "peak_phys_footprint_gb_process": 1.1941,
+      "time_l": {
+        "wall_s": 515.12,
+        "user_cpu_s": 53.33,
+        "sys_cpu_s": 9.08,
+        "max_rss_bytes": 4612538368,
+        "peak_footprint_bytes": 1194120496
+      },
+      "quality_scores": {
+        "math": [
+          20,
+          20
+        ],
+        "code": [
+          10,
+          10
+        ],
+        "if": [
+          9,
+          10
+        ],
+        "needle_16k": [
+          5,
+          5
+        ],
+        "total": [
+          44,
+          45
+        ]
+      },
+      "context_sweep": [
+        {
+          "ctx_target": 512,
+          "prefill_tokens_median": 501,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 7126.17,
+          "prefill_tps_min": 7095.33,
+          "prefill_tps_max": 7129.43,
+          "decode_tps_median": 58.13,
+          "decode_tps_min": 58.1,
+          "decode_tps_max": 58.15,
+          "ttft_s_median": 0.0875,
+          "wall_s_median": 4.4792,
+          "phys_footprint_gb_max": 1.1863,
+          "peak_phys_footprint_gb": 1.1941
+        },
+        {
+          "ctx_target": 4096,
+          "prefill_tokens_median": 4085,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 7307.97,
+          "prefill_tps_min": 7299.09,
+          "prefill_tps_max": 7360.5,
+          "decode_tps_median": 54.76,
+          "decode_tps_min": 54.7,
+          "decode_tps_max": 54.8,
+          "ttft_s_median": 0.5773,
+          "wall_s_median": 5.244,
+          "phys_footprint_gb_max": 0.9643,
+          "peak_phys_footprint_gb": 1.1941
+        },
+        {
+          "ctx_target": 16384,
+          "prefill_tokens_median": 16369,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 5427.7,
+          "prefill_tps_min": 5383.4,
+          "prefill_tps_max": 5442.87,
+          "decode_tps_median": 40.48,
+          "decode_tps_min": 40.47,
+          "decode_tps_max": 40.52,
+          "ttft_s_median": 3.0405,
+          "wall_s_median": 9.3594,
+          "phys_footprint_gb_max": 0.9854,
+          "peak_phys_footprint_gb": 1.1941
+        },
+        {
+          "ctx_target": 32000,
+          "prefill_tokens_median": 31993,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 3679.36,
+          "prefill_tps_min": 3655.68,
+          "prefill_tps_max": 3687.59,
+          "decode_tps_median": 40.03,
+          "decode_tps_min": 40.03,
+          "decode_tps_max": 40.06,
+          "ttft_s_median": 8.7202,
+          "wall_s_median": 15.1357,
+          "phys_footprint_gb_max": 1.0161,
+          "peak_phys_footprint_gb": 1.1941
+        }
+      ],
+      "summarization_16k": {
+        "prefill_tokens_median": 15994,
+        "decode_tokens_median": 106,
+        "prefill_tps_median": 5317.41,
+        "decode_tps_median": 48.66,
+        "ttft_s_median": 3.0284,
+        "wall_s_median": 5.2085,
+        "phys_footprint_gb_max": 1.0147,
+        "peak_phys_footprint_gb": 1.1941,
+        "sample_summary": "The meeting archives consistently show a key decision across all reviewed builds (1001 through 1153) to **keep local quantization enabled by default and defer cloud fallback unless explicitly requested**. The primary recurring risk identified is the **cold-start compilation latency on the first launch**, which requires a clear progress indicator for end-users. Correspondingly, the action item for every owner (Devon, Priya, Liam, Sora, Elena, Maya) is to **publish updated latency histograms and verification notes before Friday**."
+      }
+    },
+    "gpu": {
+      "label": "LiteRT Metal GPU",
+      "model_file": "gemma-4-E2B-it.litertlm",
+      "model_size_gb": 2.482,
+      "engine_init_s": 0.448,
+      "peak_phys_footprint_gb_process": 3.0134,
+      "time_l": {
+        "wall_s": 266.99,
+        "user_cpu_s": 266.55,
+        "sys_cpu_s": 6.96,
+        "max_rss_bytes": 982089728,
+        "peak_footprint_bytes": 3013429888
+      },
+      "quality_scores": {
+        "math": [
+          19,
+          20
+        ],
+        "code": [
+          8,
+          10
+        ],
+        "if": [
+          9,
+          10
+        ],
+        "needle_16k": [
+          5,
+          5
+        ],
+        "total": [
+          41,
+          45
+        ]
+      },
+      "context_sweep": [
+        {
+          "ctx_target": 512,
+          "prefill_tokens_median": 501,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 3823.21,
+          "prefill_tps_min": 3823.04,
+          "prefill_tps_max": 3828.61,
+          "decode_tps_median": 104.98,
+          "decode_tps_min": 104.98,
+          "decode_tps_max": 105.06,
+          "ttft_s_median": 0.1406,
+          "wall_s_median": 2.5706,
+          "phys_footprint_gb_max": 2.8848,
+          "peak_phys_footprint_gb": 2.8925
+        },
+        {
+          "ctx_target": 4096,
+          "prefill_tokens_median": 4085,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 4065.23,
+          "prefill_tps_min": 4063.28,
+          "prefill_tps_max": 4070.78,
+          "decode_tps_median": 103.22,
+          "decode_tps_min": 103.2,
+          "decode_tps_max": 103.22,
+          "ttft_s_median": 1.0146,
+          "wall_s_median": 3.4898,
+          "phys_footprint_gb_max": 3.0036,
+          "peak_phys_footprint_gb": 3.0036
+        },
+        {
+          "ctx_target": 16384,
+          "prefill_tokens_median": 16369,
+          "decode_tokens_median": 256,
+          "prefill_tps_median": 3690.77,
+          "prefill_tps_min": 3683.59,
+          "prefill_tps_max": 3696.64,
+          "decode_tps_median": 93.68,
+          "decode_tps_min": 93.65,
+          "decode_tps_max": 93.68,
+          "ttft_s_median": 4.4458,
+          "wall_s_median": 7.1865,
+          "phys_footprint_gb_max": 3.0044,
+          "peak_phys_footprint_gb": 3.0044
+        },
+        {
+          "ctx_target": 32000,
+          "prefill_tokens_median": 31993,
+          "decode_tokens_median": 7,
+          "prefill_tps_median": 3273.93,
+          "prefill_tps_min": 3254.76,
+          "prefill_tps_max": 3280.57,
+          "decode_tps_median": 82.03,
+          "decode_tps_min": 82.03,
+          "decode_tps_max": 82.06,
+          "ttft_s_median": 9.7842,
+          "wall_s_median": 9.8962,
+          "phys_footprint_gb_max": 3.0061,
+          "peak_phys_footprint_gb": 3.0061
+        }
+      ],
+      "summarization_16k": {
+        "prefill_tokens_median": 15994,
+        "decode_tokens_median": 104,
+        "prefill_tps_median": 3630.55,
+        "decode_tps_median": 93.73,
+        "ttft_s_median": 4.4161,
+        "wall_s_median": 5.5306,
+        "phys_footprint_gb_max": 3.0061,
+        "peak_phys_footprint_gb": 3.0061,
+        "sample_summary": "The meeting archives consistently show a key decision across all reviewed builds (1001 through 1153) to **keep local quantization enabled by default and defer cloud fallback unless explicitly requested**. The primary recurring risk identified is the **cold-start compilation latency on first launch**, which requires a clear progress indicator for end users. Consequently, the primary action item for every owner (Devon, Priya, Liam, Sora, Elena, Maya) is to **publish updated latency histograms and verification notes before Friday**."
+      }
+    }
+  }
+}
