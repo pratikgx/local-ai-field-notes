@@ -1,0 +1,17 @@
+metric,M5 Pro fine-tune,Kamil M4 Pro published,M5 Pro stock Gemma 4 E2B
+speed search p50 ms,0.48,0.34,
+speed click (vision) p50 ms,864.2,1154.1,
+speed click decide step median ms,74.4,82.9,
+speed click vision grounding median ms,588.1,763.5,
+speed click with vision cache p50 ms,277.6,381.5,
+speed scroll p50 ms,0.47,0.53,
+speed find p50 ms,0.45,0.54,
+speed answer p50 ms,1879.9,2036.9,
+first request after launch p50 ms,55.7,121.6,
+everyday cases,10 CORRECT_INSTANT + 1 not measurable,10 CORRECT_INSTANT + 1 not measurable,
+eval_cascade 17 tasks,10/12 doable correct 0 wrong,not published in results,10/12 doable correct 0 wrong
+bench tasks 52 simulated,51/52,51/52,49/52
+bench tasks median task ms,466.5,564,547
+warm engine load ms,873,,1508
+first-ever engine load,22.3 s (load_ms),,about 130 s (first stock tasks run 158 s vs 28.9 s warm)
+peak memory footprint GB (speed bench),1.21,,

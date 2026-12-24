@@ -1,0 +1,1846 @@
+{
+ "environment": {},
+ "speed": {
+  "search": {
+   "run_p50_ms": [
+    0.53,
+    0.47,
+    0.48
+   ],
+   "median_of_run_p50_ms": 0.48,
+   "median_of_run_p95_ms": 0.58,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "click": {
+   "run_p50_ms": [
+    859.54,
+    864.18,
+    869.42
+   ],
+   "median_of_run_p50_ms": 864.18,
+   "median_of_run_p95_ms": 888.09,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ],
+   "decide_median_ms": 74.43,
+   "decide_runs": [
+    73.01,
+    74.43,
+    75.07
+   ],
+   "vision_ground_median_ms": 588.06,
+   "engine_load_ms": [
+    845.3,
+    844.8,
+    825.9
+   ]
+  },
+  "scroll": {
+   "run_p50_ms": [
+    0.41,
+    0.47,
+    0.48
+   ],
+   "median_of_run_p50_ms": 0.47,
+   "median_of_run_p95_ms": 0.54,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "find": {
+   "run_p50_ms": [
+    0.43,
+    0.48,
+    0.45
+   ],
+   "median_of_run_p50_ms": 0.45,
+   "median_of_run_p95_ms": 0.5,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "answer": {
+   "run_p50_ms": [
+    1876.27,
+    1879.85,
+    1901.74
+   ],
+   "median_of_run_p50_ms": 1879.85,
+   "median_of_run_p95_ms": 1885.7,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ],
+   "engine_load_ms": [
+    845.3,
+    844.8,
+    825.9
+   ]
+  },
+  "first_request": {
+   "run_p50_ms": [
+    56.14,
+    54.7,
+    55.69
+   ],
+   "median_of_run_p50_ms": 55.69,
+   "median_of_run_p95_ms": 57.57,
+   "ok_per_run": [
+    5,
+    5,
+    5
+   ]
+  }
+ },
+ "speed_vision_cache": {
+  "search": {
+   "run_p50_ms": [
+    0.49,
+    0.48,
+    0.49
+   ],
+   "median_of_run_p50_ms": 0.49,
+   "median_of_run_p95_ms": 0.59,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "click": {
+   "run_p50_ms": [
+    276.67,
+    277.55,
+    279.13
+   ],
+   "median_of_run_p50_ms": 277.55,
+   "median_of_run_p95_ms": 278.56,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ],
+   "decide_median_ms": 74.32,
+   "decide_runs": [
+    73.8,
+    74.32,
+    75.21
+   ],
+   "vision_ground_median_ms": 588.56,
+   "engine_load_ms": [
+    838.2,
+    862.3,
+    862.9
+   ]
+  },
+  "scroll": {
+   "run_p50_ms": [
+    0.48,
+    0.48,
+    0.49
+   ],
+   "median_of_run_p50_ms": 0.48,
+   "median_of_run_p95_ms": 0.56,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "find": {
+   "run_p50_ms": [
+    0.49,
+    0.47,
+    0.47
+   ],
+   "median_of_run_p50_ms": 0.47,
+   "median_of_run_p95_ms": 0.5,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ]
+  },
+  "answer": {
+   "run_p50_ms": [
+    1881.14,
+    1899.69,
+    1900.22
+   ],
+   "median_of_run_p50_ms": 1899.69,
+   "median_of_run_p95_ms": 1902.64,
+   "ok_per_run": [
+    30,
+    30,
+    30
+   ],
+   "engine_load_ms": [
+    838.2,
+    862.3,
+    862.9
+   ]
+  },
+  "first_request": {
+   "run_p50_ms": [
+    55.04,
+    54.59,
+    54.23
+   ],
+   "median_of_run_p50_ms": 54.59,
+   "median_of_run_p95_ms": 57.6,
+   "ok_per_run": [
+    5,
+    5,
+    5
+   ]
+  }
+ },
+ "everyday": {
+  "r1": {
+   "CORRECT_INSTANT": 10,
+   "NOT_MEASURABLE_IN_PREVIEW": 1
+  },
+  "r2": {
+   "CORRECT_INSTANT": 10,
+   "NOT_MEASURABLE_IN_PREVIEW": 1
+  },
+  "r3": {
+   "CORRECT_INSTANT": 10,
+   "NOT_MEASURABLE_IN_PREVIEW": 1
+  }
+ },
+ "eval_cascade": {
+  "eval_cascade": [
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "46"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1492"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "203"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1194"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1305"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "439"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "859"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "425"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "44"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1500"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "202"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1203"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1321"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "442"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "863"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "430"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "45"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1495"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "202"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1198"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1330"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "439"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "866"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "430"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   }
+  ],
+  "eval_ft": [
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "58"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1514"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "202"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1200"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1343"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "442"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "866"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "431"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "41"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1509"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "203"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1202"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1327"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "441"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "866"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "430"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "46"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "1506"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "open",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "202"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1202"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "1316"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "442"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "867"
+     },
+     {
+      "task": "Open the third search result",
+      "stage": "model",
+      "route": "decline",
+      "plan": "decline",
+      "result": "false ABSTAIN",
+      "ms": "430"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   }
+  ],
+  "eval_stock": [
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "41"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "0"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "2234"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "458"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "453"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "click",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "455"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "455"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "888"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "41"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "2136"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "455"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "460"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "click",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "455"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "455"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "884"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   },
+   {
+    "summary": "correct/doable: 10/12 \u00b7 ask: 1 \u00b7 decline: 1 \u00b7 fallthrough: 0 \u00b7 abstained: 5 \u00b7 wrong actions: 0",
+    "rows": [
+     {
+      "task": "Click the Search button",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Search",
+      "result": "false CORRECT",
+      "ms": "41"
+     },
+     {
+      "task": "Open the weather",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Weather",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Search the web for pizza",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "?",
+      "result": "false DECLINE",
+      "ms": "1"
+     },
+     {
+      "task": "Go back",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318[",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open a new tab",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318T",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Reload",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318R",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Show me a map",
+      "stage": "model",
+      "route": "open",
+      "plan": "Maps",
+      "result": "false CORRECT",
+      "ms": "2236"
+     },
+     {
+      "task": "Switch to my email",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Mail",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Open Notes",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Notes",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Check my downloads",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "Downloads",
+      "result": "false CORRECT",
+      "ms": "1"
+     },
+     {
+      "task": "Turn on Bluetooth",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ASK",
+      "ms": "456"
+     },
+     {
+      "task": "Click the cat photo",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "459"
+     },
+     {
+      "task": "Accept the cookie banner",
+      "stage": "model",
+      "route": "click",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "457"
+     },
+     {
+      "task": "Play the video",
+      "stage": "model",
+      "route": "decline",
+      "plan": "ask",
+      "result": "false ABSTAIN",
+      "ms": "461"
+     },
+     {
+      "task": "Click the green Submit button",
+      "stage": "vision",
+      "route": "click",
+      "plan": "point (720, 312)",
+      "result": "true ABSTAIN",
+      "ms": "889"
+     },
+     {
+      "task": "Delete this page",
+      "stage": "rule",
+      "route": "rule",
+      "plan": "\u2318W",
+      "result": "true CORRECT",
+      "ms": "1"
+     }
+    ]
+   }
+  ]
+ },
+ "tasks": {
+  "ft": [
+   {
+    "n": 52,
+    "pass": 51,
+    "verdicts": {
+     "pass": 51,
+     "gave_up": 1
+    },
+    "by_split": {
+     "dev": "20/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "finder-trash",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 466.0,
+    "sum_task_s": 24.5
+   },
+   {
+    "n": 52,
+    "pass": 51,
+    "verdicts": {
+     "pass": 51,
+     "gave_up": 1
+    },
+    "by_split": {
+     "dev": "20/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "finder-trash",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 466.5,
+    "sum_task_s": 24.56
+   },
+   {
+    "n": 52,
+    "pass": 51,
+    "verdicts": {
+     "pass": 51,
+     "gave_up": 1
+    },
+    "by_split": {
+     "dev": "20/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "finder-trash",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 468.0,
+    "sum_task_s": 24.54
+   }
+  ],
+  "stock": [
+   {
+    "n": 52,
+    "pass": 49,
+    "verdicts": {
+     "pass": 49,
+     "gave_up": 3
+    },
+    "by_split": {
+     "dev": "18/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "mail-archive",
+      "gave_up"
+     ],
+     [
+      "finder-trash",
+      "gave_up"
+     ],
+     [
+      "invoice-total",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 544.0,
+    "sum_task_s": 27.19
+   },
+   {
+    "n": 52,
+    "pass": 49,
+    "verdicts": {
+     "pass": 49,
+     "gave_up": 3
+    },
+    "by_split": {
+     "dev": "18/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "mail-archive",
+      "gave_up"
+     ],
+     [
+      "finder-trash",
+      "gave_up"
+     ],
+     [
+      "invoice-total",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 548.5,
+    "sum_task_s": 26.84
+   },
+   {
+    "n": 52,
+    "pass": 49,
+    "verdicts": {
+     "pass": 49,
+     "gave_up": 3
+    },
+    "by_split": {
+     "dev": "18/21",
+     "test": "12/12",
+     "heldout": "10/10",
+     "fresh": "9/9"
+    },
+    "failed": [
+     [
+      "mail-archive",
+      "gave_up"
+     ],
+     [
+      "finder-trash",
+      "gave_up"
+     ],
+     [
+      "invoice-total",
+      "gave_up"
+     ]
+    ],
+    "median_task_ms": 547.0,
+    "sum_task_s": 26.8
+   }
+  ],
+  "kamil_m4pro_published": {
+   "pass": 51,
+   "n": 52,
+   "median_task_ms": 564.0
+  }
+ },
+ "load": {
+  "skyfall_first_ever_load": {
+   "load_ms": 862.8,
+   "prepare_ms": 276.9,
+   "route_ms": 204.8,
+   "decide_ms": 75.1,
+   "total_ms": 2463.1
+  },
+  "skyfall_after_local_cache_removed": {
+   "load_ms": 953.1,
+   "prepare_ms": 570.0,
+   "route_ms": 203.7,
+   "decide_ms": 74.9,
+   "total_ms": 2843.0
+  },
+  "skyfall_warm": [
+   {
+    "load_ms": 872.2,
+    "prepare_ms": 275.7,
+    "route_ms": 205.3,
+    "decide_ms": 77.0,
+    "total_ms": 2468.8
+   },
+   {
+    "load_ms": 878.3,
+    "prepare_ms": 275.9,
+    "route_ms": 203.5,
+    "decide_ms": 76.8,
+    "total_ms": 2472.2
+   },
+   {
+    "load_ms": 869.8,
+    "prepare_ms": 276.3,
+    "route_ms": 204.5,
+    "decide_ms": 77.0,
+    "total_ms": 2464.7
+   }
+  ],
+  "stock_first_load_via_tasks_wall_s": null,
+  "stock_warm": [
+   {
+    "load_ms": 1508.2,
+    "prepare_ms": 277.2,
+    "route_ms": 214.5,
+    "decide_ms": 74.9,
+    "total_ms": 2368.5
+   },
+   {
+    "load_ms": 1459.7,
+    "prepare_ms": 277.2,
+    "route_ms": 212.0,
+    "decide_ms": 73.3,
+    "total_ms": 2317.3
+   },
+   {
+    "load_ms": 1538.7,
+    "prepare_ms": 278.1,
+    "route_ms": 211.9,
+    "decide_ms": 75.2,
+    "total_ms": 2400.0
+   }
+  ]
+ },
+ "resources": {
+  "logs/cold_recompile_act.time": {
+   "max_rss_bytes": 3876618240,
+   "peak_footprint_bytes": 1243648848
+  },
+  "logs/stock_cold_act.time": {
+   "max_rss_bytes": 4007641088,
+   "peak_footprint_bytes": 1215403096
+  },
+  "logs/ft_warm_act_1.time": {
+   "max_rss_bytes": 3579445248,
+   "peak_footprint_bytes": 1204900664
+  },
+  "logs/ft_warm_act_2.time": {
+   "max_rss_bytes": 3579740160,
+   "peak_footprint_bytes": 1205129944
+  },
+  "logs/ft_warm_act_3.time": {
+   "max_rss_bytes": 3581050880,
+   "peak_footprint_bytes": 1206457072
+  },
+  "logs/stock_warm_act_1.time": {
+   "max_rss_bytes": 4008034304,
+   "peak_footprint_bytes": 1215796312
+  },
+  "logs/stock_warm_act_2.time": {
+   "max_rss_bytes": 4008083456,
+   "peak_footprint_bytes": 1216205960
+  },
+  "logs/stock_warm_act_3.time": {
+   "max_rss_bytes": 4007657472,
+   "peak_footprint_bytes": 1215435888
+  },
+  "runs/speed_r1.time": {
+   "max_rss_bytes": 3592323072,
+   "peak_footprint_bytes": 1212764984
+  },
+  "runs/speed_r2.time": {
+   "max_rss_bytes": 3594043392,
+   "peak_footprint_bytes": 1214272240
+  },
+  "runs/speed_r3.time": {
+   "max_rss_bytes": 3592257536,
+   "peak_footprint_bytes": 1212322592
+  },
+  "runs/speed_vc_r1.time": {
+   "max_rss_bytes": 3592896512,
+   "peak_footprint_bytes": 1213436680
+  },
+  "runs/speed_vc_r2.time": {
+   "max_rss_bytes": 3592830976,
+   "peak_footprint_bytes": 1213272840
+  },
+  "runs/speed_vc_r3.time": {
+   "max_rss_bytes": 3592421376,
+   "peak_footprint_bytes": 1212519200
+  },
+  "runs/everyday_r1.time": {
+   "max_rss_bytes": 36814848,
+   "peak_footprint_bytes": 5718640
+  },
+  "runs/everyday_r2.time": {
+   "max_rss_bytes": 36765696,
+   "peak_footprint_bytes": 5669464
+  },
+  "runs/everyday_r3.time": {
+   "max_rss_bytes": 36831232,
+   "peak_footprint_bytes": 5735048
+  },
+  "runs/eval_cascade_r1.time": {
+   "max_rss_bytes": 3599990784,
+   "peak_footprint_bytes": 2671000
+  },
+  "runs/eval_cascade_r2.time": {
+   "max_rss_bytes": 3601924096,
+   "peak_footprint_bytes": 2671000
+  },
+  "runs/eval_cascade_r3.time": {
+   "max_rss_bytes": 3600613376,
+   "peak_footprint_bytes": 2671000
+  },
+  "runs/tasks_ft_r1.time": {
+   "max_rss_bytes": 3717300224,
+   "peak_footprint_bytes": 1230934888
+  },
+  "runs/tasks_ft_r2.time": {
+   "max_rss_bytes": 3717971968,
+   "peak_footprint_bytes": 1232688024
+  },
+  "runs/tasks_ft_r3.time": {
+   "max_rss_bytes": 3712057344,
+   "peak_footprint_bytes": 1226052384
+  },
+  "runs/tasks_stock_r1.time": {
+   "max_rss_bytes": 4840947712,
+   "peak_footprint_bytes": 1203688896
+  },
+  "runs/tasks_stock_r2.time": {
+   "max_rss_bytes": 4136648704,
+   "peak_footprint_bytes": 1241371808
+  },
+  "runs/tasks_stock_r3.time": {
+   "max_rss_bytes": 4136812544,
+   "peak_footprint_bytes": 1241650336
+  }
+ },
+ "kamil_m4pro_published": {
+  "search": {
+   "p50_ms": 0.34,
+   "p95_ms": 0.49,
+   "vision_cache_p50_ms": 233.12
+  },
+  "click": {
+   "p50_ms": 1154.05,
+   "p95_ms": 1180.52,
+   "decide_median_ms": 82.86,
+   "vision_ground_median_ms": 763.53,
+   "vision_cache_p50_ms": 381.47
+  },
+  "scroll": {
+   "p50_ms": 0.53,
+   "p95_ms": 0.63,
+   "vision_cache_p50_ms": 0.33
+  },
+  "find": {
+   "p50_ms": 0.54,
+   "p95_ms": 0.59,
+   "vision_cache_p50_ms": 0.3
+  },
+  "answer": {
+   "p50_ms": 2036.85,
+   "p95_ms": 2139.0,
+   "vision_cache_p50_ms": 1605.74
+  },
+  "first_request": {
+   "p50_ms": 121.62,
+   "p95_ms": 151.49,
+   "vision_cache_p50_ms": 2828.09
+  }
+ }
+}
