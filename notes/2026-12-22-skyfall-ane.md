@@ -51,7 +51,7 @@ Peak memory footprint: fine-tune 1.213 GB in the speed bench and 1.231 GB in the
 - Preview and simulation only, so pass rates compare models and builds, not success on a real Mac. Live desktop control and voice were not tested.
 - The M4 Pro numbers are Kamil's published results on a different chip, not runs on my machine.
 - The fine-tune is a 4K Core AI bundle and stock is the bucketed 4K-32K bundle, so the fine-tune vs stock comparison is not apples to apples on bundle layout.
-- My summary lists a 22.3 s first-ever engine load for the fine-tune, and chart 2 shows it, but the saved raw logs do not contain that figure (the act log labelled first-ever reports a load of 862.8 ms). I treat 22.3 s as unverified. The first stock 52-task run took 158.36 s versus 28.86 s and 28.84 s for the next two runs.
+- My summary lists a 22.3 s first-ever engine load for the fine-tune, but the saved raw logs do not contain that figure (the act log labelled first-ever reports a load of 862.8 ms). I treat 22.3 s as unverified. Chart 2 shows only the verified warm loads (0.87 s fine-tune vs 1.51 s stock) and the verified peak memory footprints (1.21, 1.23, 1.24 GB). The first stock 52-task run took 158.36 s versus 28.86 s and 28.84 s for the next two runs.
 - Energy use was not measured.
 
 ## Charts
