@@ -1,0 +1,75 @@
+{
+ "skyfall": {
+  "tag": "v0.4.0",
+  "commit": "04da3e61e0dccfdb36538f21469e06a00a274afe",
+  "tag_object": "0850dc8dbadd1be1d50b4870b9e15b2541e29db0"
+ },
+ "model": {
+  "id": "gemma-4-E2B-skyfall_coreai_4k-1.1",
+  "version": "1.1",
+  "revision": "8d9ce5cb45c29009c2b47b0e5e83878f56d0c901",
+  "sha256": "e843e31a6697bad728db5e8125efcf5c9b0e9a34a44e49db49f82829293d9232",
+  "bytes": 3193123456
+ },
+ "cli_sha256": "9052cd5a30f6f1c4223caf22f416f5512a414d2c850b0feaf87538602bf74fde",
+ "machine": "Apple M5 Max, 128 GB, macOS 27.3.1 (26C91), battery power",
+ "speed_original_3": {
+  "search_p50_ms": 0.14,
+  "scroll_p50_ms": 0.12,
+  "find_p50_ms": 0.13,
+  "click_gpu_vision_p50_ms": 624.61,
+  "click_run_p50_ms": [
+   450.98,
+   628.16,
+   624.61
+  ],
+  "decide_median_ms": 72.1,
+  "vision_ground_median_ms": 319.58,
+  "answer_p50_ms": 281.73,
+  "first_request_p50_ms": 47.37
+ },
+ "speed_click_reruns_4_to_6_p50_ms": [
+  619.61,
+  620.6,
+  619.29
+ ],
+ "speed_vision_cache": {
+  "click_p50_ms": 124.05,
+  "run_p50_ms": [
+   125.5,
+   122.24,
+   124.05
+  ],
+  "decide_median_ms": 75.77
+ },
+ "tasks": {
+  "pass": "49/52",
+  "median_task_ms": 339.0,
+  "run_medians": [
+   338.5,
+   339.0,
+   343.5
+  ],
+  "missed": [
+   "event-invite",
+   "finder-trash",
+   "fresh-mouse-scrolling"
+  ]
+ },
+ "everyday": "10 CORRECT_INSTANT + 1 NOT_MEASURABLE_IN_PREVIEW, all 3 runs",
+ "eval_cascade": "10/12 doable correct, 0 wrong, confirmation check ok, all 3 runs",
+ "warm_load_ms": [
+  886.069333,
+  891.25,
+  876.362333
+ ],
+ "warm_load_median_ms": 886.069333,
+ "cold_load_ms": 23450.803625,
+ "peak_footprint_bytes": {
+  "speed_r1": 1305285552,
+  "speed_r2": 1285985200,
+  "speed_r3": 1275269968,
+  "tasks_max": 1327895376,
+  "warm_act_median": 1250022128
+ }
+}

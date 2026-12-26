@@ -1,0 +1,19 @@
+metric,M5 Max 128GB Skyfall 0.4.0 model 1.1,M5 Pro Mac mini 64GB Skyfall 0.2.7 model 1.0,Kamil M4 Pro published (bench/results dated 2026-12-21/22)
+bench tasks pass,49/52,51/52,51/52
+bench tasks missed,"event-invite; finder-trash; fresh-mouse-scrolling",finder-trash,not listed in summary
+bench tasks median ms,339.0,466.5,564
+ANE decision median ms,72.1,74.4,82.9
+click with vision cache p50 ms,124.1,277.6,381.5
+click with GPU vision p50 ms,624.6 (run 1 outlier 451.0; reruns 4-6 median 620.6),864.2,1154.1
+vision grounding median ms,319.6,588.1,763.5
+written answer p50 ms,281.7,1879.9,2036.9
+search p50 ms,0.14,0.48,0.34
+scroll p50 ms,0.12,0.47,0.53
+find p50 ms,0.13,0.45,0.54
+first request after launch p50 ms,47.4,55.7,121.6
+warm engine load ms,886.1,873,
+first-ever engine load ms,23450.8,see earlier notes,
+peak memory footprint speed bench GB,1.305,1.21,
+peak memory footprint tasks GB,1.328,1.23,
+everyday,10 CORRECT_INSTANT + 1 not measurable,10 CORRECT_INSTANT + 1 not measurable,10 CORRECT_INSTANT + 1 not measurable
+eval cascade 17,10/12 doable correct 0 wrong,10/12 doable correct 0 wrong,not published
