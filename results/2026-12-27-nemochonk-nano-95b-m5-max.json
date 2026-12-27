@@ -1,0 +1,366 @@
+{
+  "env": {
+    "chip": "Apple M5 Max",
+    "ram_gb": 128,
+    "macos": "27.3.1 (26C91)",
+    "mlx": "0.32.5",
+    "omlx": "0.8.9",
+    "mlx_lm": "0.32.3.dev8+g0d4d3d04f",
+    "python": "3.12.16",
+    "power_start": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t36%; discharging; 3:55 remaining present: true | adapter: Connected: No;",
+    "therm_start": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "disk_free": "/dev/disk3s5    15Ti   346Gi    14Ti     3%    562k  152G    0%   /System/Volumes/Data",
+    "model": "mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp",
+    "quant": "oQ4e-mtp",
+    "suite": "v1",
+    "model_path": "~/launch-benchmarks/nemochonk-nano-95b-2026-12-27/models/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp",
+    "size_gb": 58.44,
+    "date": "2026-12-27 10:43 MST",
+    "peak_bandwidth_gbs": 614,
+    "bandwidth_source": "https://support.apple.com/en-us/126318",
+    "reasoning_effort": "low",
+    "mtp": "disabled (MTP head not loaded, plain decode)",
+    "command": "~/launch-benchmarks/.venv-nemochonk/bin/python scripts/bench_nemochonk.py",
+    "load_s": 6.8,
+    "mem_after_load_gb": 56.622503824,
+    "eos_ids": [
+      2
+    ],
+    "weight_roles_gb": {
+      "vision": 3.339,
+      "mtp": 1.815,
+      "embed_in": 0.856,
+      "embed_out": 0.856,
+      "routed_expert": 47.916,
+      "attention": 2.356,
+      "shared_expert": 0.749,
+      "router": 0.088,
+      "dense_mlp": 0.321,
+      "latent_proj": 0.14,
+      "norm_other": 0.0
+    },
+    "tensor_bytes_total": 58435994492,
+    "tensor_bytes_loaded_no_mtp": 56621126524,
+    "n_full_attn_layers": 8,
+    "n_linear_attn_layers": 32,
+    "therm_end": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "power_end": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t16%; discharging; 0:48 remaining present: true | adapter: Connected: No;",
+    "elapsed_s": 639.0
+  },
+  "perf": [
+    {
+      "ctx": 512,
+      "power": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t36%; discharging; 3:55 remaining present: true | adapter: Connected: No;",
+      "rerun_for_spread": false,
+      "prompt_tokens": 512,
+      "prompt_tps": 2368.256109816548,
+      "gen_tokens": 256,
+      "gen_tps": 70.90031724013669,
+      "ttft_s": 0.2161928339919541,
+      "peak_mem_gb": 57.968370856,
+      "kv_cache_after_prompt_gb": 0.033652736,
+      "kv_cache_end_gb": 0.036274176,
+      "stopped_eos": false,
+      "run_spread_fraction": 0.006859900366029873,
+      "always_on_weight_bytes_est": 4510531644.0,
+      "routed_expert_bytes_per_token_est": 935854080.0,
+      "weight_bytes_per_token_est": 5446385724.0,
+      "kv_bytes_at_ctx_est": 4194304,
+      "kv_cache_measured_bytes_after_prompt": 33652736.0,
+      "bytes_per_token_est": 5450580028.0,
+      "effective_bandwidth_gbs_estimate": 386.4478531279531,
+      "bandwidth_utilization_estimate": 0.6293938976025295,
+      "bandwidth_note": "Estimate from model geometry, not a hardware counter. Always-on = attention (GDP linear + sparse MQA + indexer) + shared experts + routers + dense MLPs + latent up/down projections + norms/wide-residual + full untied lm_head + one input-embedding row; vision tower and MTP head excluded (not used in text decode). Routed experts scaled by 10/512. KV: 8 full-attention layers x (1 KV head x 256 K + 256 V) x 2 bytes (bf16 assumed) x min(ctx, index_topk=2048) because sparse attention reads at most 2048 selected tokens; indexer key cache not counted; 32 GDP linear-attention layers keep fixed-size state, not counted."
+    },
+    {
+      "ctx": 4096,
+      "power": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t35%; discharging; 3:45 remaining present: true | adapter: Connected: No;",
+      "rerun_for_spread": false,
+      "prompt_tokens": 4096,
+      "prompt_tps": 2677.8067612044642,
+      "gen_tokens": 256,
+      "gen_tps": 66.66489805037646,
+      "ttft_s": 1.5296099999977741,
+      "peak_mem_gb": 60.19502387,
+      "kv_cache_after_prompt_gb": 0.070352896,
+      "kv_cache_end_gb": 0.072974336,
+      "stopped_eos": false,
+      "run_spread_fraction": 0.00451238031569241,
+      "always_on_weight_bytes_est": 4510531644.0,
+      "routed_expert_bytes_per_token_est": 935854080.0,
+      "weight_bytes_per_token_est": 5446385724.0,
+      "kv_bytes_at_ctx_est": 16777216,
+      "kv_cache_measured_bytes_after_prompt": 70352896.0,
+      "bytes_per_token_est": 5463162940.0,
+      "effective_bandwidth_gbs_estimate": 364.20120042769497,
+      "bandwidth_utilization_estimate": 0.593161564214487,
+      "bandwidth_note": "Estimate from model geometry, not a hardware counter. Always-on = attention (GDP linear + sparse MQA + indexer) + shared experts + routers + dense MLPs + latent up/down projections + norms/wide-residual + full untied lm_head + one input-embedding row; vision tower and MTP head excluded (not used in text decode). Routed experts scaled by 10/512. KV: 8 full-attention layers x (1 KV head x 256 K + 256 V) x 2 bytes (bf16 assumed) x min(ctx, index_topk=2048) because sparse attention reads at most 2048 selected tokens; indexer key cache not counted; 32 GDP linear-attention layers keep fixed-size state, not counted."
+    },
+    {
+      "ctx": 16384,
+      "power": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t33%; discharging; 3:25 remaining present: true | adapter: Connected: No;",
+      "rerun_for_spread": false,
+      "prompt_tokens": 16384,
+      "prompt_tps": 2376.9383734549297,
+      "gen_tokens": 256,
+      "gen_tps": 65.64751956099902,
+      "ttft_s": 6.892900625010952,
+      "peak_mem_gb": 60.323589144,
+      "kv_cache_after_prompt_gb": 0.196182016,
+      "kv_cache_end_gb": 0.198803456,
+      "stopped_eos": false,
+      "run_spread_fraction": 0.0051859906711884665,
+      "always_on_weight_bytes_est": 4510531644.0,
+      "routed_expert_bytes_per_token_est": 935854080.0,
+      "weight_bytes_per_token_est": 5446385724.0,
+      "kv_bytes_at_ctx_est": 16777216,
+      "kv_cache_measured_bytes_after_prompt": 196182016.0,
+      "bytes_per_token_est": 5463162940.0,
+      "effective_bandwidth_gbs_estimate": 358.64309596857487,
+      "bandwidth_utilization_estimate": 0.5841092768217832,
+      "bandwidth_note": "Estimate from model geometry, not a hardware counter. Always-on = attention (GDP linear + sparse MQA + indexer) + shared experts + routers + dense MLPs + latent up/down projections + norms/wide-residual + full untied lm_head + one input-embedding row; vision tower and MTP head excluded (not used in text decode). Routed experts scaled by 10/512. KV: 8 full-attention layers x (1 KV head x 256 K + 256 V) x 2 bytes (bf16 assumed) x min(ctx, index_topk=2048) because sparse attention reads at most 2048 selected tokens; indexer key cache not counted; 32 GDP linear-attention layers keep fixed-size state, not counted."
+    },
+    {
+      "ctx": 32768,
+      "power": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t31%; discharging; 3:05 remaining present: true | adapter: Connected: No;",
+      "rerun_for_spread": false,
+      "prompt_tokens": 32768,
+      "prompt_tps": 2266.15274613864,
+      "gen_tokens": 256,
+      "gen_tps": 64.9276394454382,
+      "ttft_s": 14.459749041998293,
+      "peak_mem_gb": 61.124471832,
+      "kv_cache_after_prompt_gb": 0.363954176,
+      "kv_cache_end_gb": 0.366575616,
+      "stopped_eos": false,
+      "run_spread_fraction": 0.0033460679723471953,
+      "always_on_weight_bytes_est": 4510531644.0,
+      "routed_expert_bytes_per_token_est": 935854080.0,
+      "weight_bytes_per_token_est": 5446385724.0,
+      "kv_bytes_at_ctx_est": 16777216,
+      "kv_cache_measured_bytes_after_prompt": 363954176.0,
+      "bytes_per_token_est": 5463162940.0,
+      "effective_bandwidth_gbs_estimate": 354.7102736000001,
+      "bandwidth_utilization_estimate": 0.5777040286644953,
+      "bandwidth_note": "Estimate from model geometry, not a hardware counter. Always-on = attention (GDP linear + sparse MQA + indexer) + shared experts + routers + dense MLPs + latent up/down projections + norms/wide-residual + full untied lm_head + one input-embedding row; vision tower and MTP head excluded (not used in text decode). Routed experts scaled by 10/512. KV: 8 full-attention layers x (1 KV head x 256 K + 256 V) x 2 bytes (bf16 assumed) x min(ctx, index_topk=2048) because sparse attention reads at most 2048 selected tokens; indexer key cache not counted; 32 GDP linear-attention layers keep fixed-size state, not counted."
+    },
+    {
+      "ctx": 65536,
+      "power": "Now drawing from 'Battery Power' |  -InternalBattery-0 (id=27852899)\t25%; discharging; 2:05 remaining present: true | adapter: Connected: No;",
+      "rerun_for_spread": false,
+      "prompt_tokens": 65536,
+      "prompt_tps": 1916.52895130163,
+      "gen_tokens": 256,
+      "gen_tps": 60.4527402489725,
+      "ttft_s": 34.195152625004994,
+      "peak_mem_gb": 62.62929308,
+      "kv_cache_after_prompt_gb": 0.699498496,
+      "kv_cache_end_gb": 0.702119936,
+      "stopped_eos": false,
+      "run_spread_fraction": 0.04035956583126402,
+      "always_on_weight_bytes_est": 4510531644.0,
+      "routed_expert_bytes_per_token_est": 935854080.0,
+      "weight_bytes_per_token_est": 5446385724.0,
+      "kv_bytes_at_ctx_est": 16777216,
+      "kv_cache_measured_bytes_after_prompt": 699498496.0,
+      "bytes_per_token_est": 5463162940.0,
+      "effective_bandwidth_gbs_estimate": 330.2631701496329,
+      "bandwidth_utilization_estimate": 0.5378878992665032,
+      "bandwidth_note": "Estimate from model geometry, not a hardware counter. Always-on = attention (GDP linear + sparse MQA + indexer) + shared experts + routers + dense MLPs + latent up/down projections + norms/wide-residual + full untied lm_head + one input-embedding row; vision tower and MTP head excluded (not used in text decode). Routed experts scaled by 10/512. KV: 8 full-attention layers x (1 KV head x 256 K + 256 V) x 2 bytes (bf16 assumed) x min(ctx, index_topk=2048) because sparse attention reads at most 2048 selected tokens; indexer key cache not counted; 32 GDP linear-attention layers keep fixed-size state, not counted."
+    }
+  ],
+  "quality": {
+    "math": [
+      20,
+      20
+    ],
+    "code": [
+      10,
+      10
+    ],
+    "if": [
+      10,
+      10
+    ],
+    "tools": [
+      5,
+      5
+    ]
+  },
+  "quality_gen_s": 101.70977091789246,
+  "tools": [
+    {
+      "i": 0,
+      "q": "What's the weather in Vancouver right now? Use celsius.",
+      "expected": "get_weather",
+      "got_name": "get_weather",
+      "got_args": {
+        "city": "Vancouver",
+        "unit": "celsius"
+      },
+      "name_ok": true,
+      "closed_think": true,
+      "ok": true,
+      "gen_tokens": 40
+    },
+    {
+      "i": 1,
+      "q": "Convert 250 US dollars to euros.",
+      "expected": "convert_currency",
+      "got_name": "convert_currency",
+      "got_args": {
+        "amount": 250,
+        "from_currency": "USD",
+        "to_currency": "EUR"
+      },
+      "name_ok": true,
+      "closed_think": true,
+      "ok": true,
+      "gen_tokens": 47
+    },
+    {
+      "i": 2,
+      "q": "What time is it in Tokyo right now?",
+      "expected": "get_time",
+      "got_name": "get_time",
+      "got_args": {
+        "timezone": "Asia/Tokyo"
+      },
+      "name_ok": true,
+      "closed_think": true,
+      "ok": true,
+      "gen_tokens": 47
+    },
+    {
+      "i": 3,
+      "q": "Put 'Dentist' on my calendar for 2026-11-12 at 3pm.",
+      "expected": "create_event",
+      "got_name": "create_event",
+      "got_args": {
+        "title": "Dentist",
+        "date": "2026-11-12",
+        "time": "15:00"
+      },
+      "name_ok": true,
+      "closed_think": true,
+      "ok": true,
+      "gen_tokens": 78
+    },
+    {
+      "i": 4,
+      "q": "My bill came to $84.50 and I want to leave an 18% tip. How much is the tip?",
+      "expected": "calculate_tip",
+      "got_name": "calculate_tip",
+      "got_args": {
+        "bill_amount": 84.5,
+        "tip_percent": 18
+      },
+      "name_ok": true,
+      "closed_think": true,
+      "ok": true,
+      "gen_tokens": 50
+    }
+  ],
+  "needle": [
+    {
+      "ctx": 32768,
+      "depth": 0.1,
+      "prompt_tokens": 32704,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 17.846712827682495,
+      "prompt_tps": 1940.340444550274,
+      "peak_mem_gb": 61.060967448
+    },
+    {
+      "ctx": 32768,
+      "depth": 0.3,
+      "prompt_tokens": 32703,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 17.866373777389526,
+      "prompt_tps": 1934.7095381862828,
+      "peak_mem_gb": 61.058984984
+    },
+    {
+      "ctx": 32768,
+      "depth": 0.5,
+      "prompt_tokens": 32704,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 18.106485843658447,
+      "prompt_tps": 1908.294949101577,
+      "peak_mem_gb": 61.060967448
+    },
+    {
+      "ctx": 32768,
+      "depth": 0.7,
+      "prompt_tokens": 32704,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 17.90889811515808,
+      "prompt_tps": 1910.1617883770002,
+      "peak_mem_gb": 61.060967448
+    },
+    {
+      "ctx": 32768,
+      "depth": 0.9,
+      "prompt_tokens": 32704,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 18.3927800655365,
+      "prompt_tps": 1877.4242702291467,
+      "peak_mem_gb": 61.060967448
+    },
+    {
+      "ctx": 65536,
+      "depth": 0.25,
+      "prompt_tokens": 65472,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 40.99674081802368,
+      "prompt_tps": 1638.081109081323,
+      "peak_mem_gb": 62.533086232
+    },
+    {
+      "ctx": 65536,
+      "depth": 0.5,
+      "prompt_tokens": 65472,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 41.46400713920593,
+      "prompt_tps": 1617.483414914171,
+      "peak_mem_gb": 62.533086232
+    },
+    {
+      "ctx": 65536,
+      "depth": 0.75,
+      "prompt_tokens": 65473,
+      "ok": true,
+      "found_in_think": true,
+      "answer": "cobalt-heron-4471",
+      "secs": 41.54863095283508,
+      "prompt_tps": 1615.611148823279,
+      "peak_mem_gb": 62.533086232
+    }
+  ],
+  "elapsed_s": 638.9575490951538,
+  "settings": {
+    "temp": 0,
+    "seed": 0,
+    "gen_tokens_perf": 256,
+    "warmup": 1,
+    "runs": 3,
+    "reasoning_effort": "low",
+    "mtp": "off",
+    "prefill_step": 2048,
+    "runtime": "oMLX 0.8.9 (Mistral Large 5 loader), mlx 0.32.5"
+  }
+}
