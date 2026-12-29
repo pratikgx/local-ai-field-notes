@@ -1,0 +1,57 @@
+phase,phase_folder,tier,build,thinking,task,task_type,passed,total,perfect,baseline_passed,agent_sessions,task_wall_s,client_completion_tokens,reasoning_tokens,client_prompt_tokens,tool_calls
+1,phase1_8bit_thinking_on,1,8-bit,on,01-pomodoro,web app,5,9,False,,2,490.5,9861,2324,83345,17
+1,phase1_8bit_thinking_on,1,8-bit,on,02-markdown,web app,10,10,True,,1,983.8,19791,7657,175260,12
+1,phase1_8bit_thinking_on,1,8-bit,on,03-expenses,web app,9,9,True,,1,1189.4,23517,9165,384090,19
+1,phase1_8bit_thinking_on,1,8-bit,on,04-kanban,web app,10,10,True,,1,411.2,8700,1321,66872,10
+1,phase1_8bit_thinking_on,1,8-bit,on,05-regex,web app,9,9,True,,1,687.2,14257,5819,163626,14
+1,phase1_8bit_thinking_on,1,8-bit,on,06-converter,web app,9,9,True,,1,456.2,9704,2183,88466,10
+1,phase1_8bit_thinking_on,1,8-bit,on,07-habits,web app,8,8,True,,1,524.2,11212,3622,77359,9
+1,phase1_8bit_thinking_on,1,8-bit,on,08-json,web app,9,9,True,,1,757.0,15668,6091,160849,12
+1,phase1_8bit_thinking_on,1,8-bit,on,09-flashcards,web app,5,10,False,,2,1309.7,24466,8766,298919,26
+1,phase1_8bit_thinking_on,1,8-bit,on,10-budget,web app,10,10,True,,1,868.6,15606,3494,279576,20
+1,phase1_8bit_thinking_on,1,8-bit,on,11-palette,web app,9,9,True,,1,1348.7,26407,12702,410682,19
+1,phase1_8bit_thinking_on,1,8-bit,on,12-typing,web app,9,9,True,,1,1278.8,24626,12097,353099,18
+1,phase1_8bit_thinking_on,1,8-bit,on,13-loan,web app,9,9,True,,1,717.8,12694,4871,107810,10
+1,phase1_8bit_thinking_on,1,8-bit,on,14-csv,web app,10,10,True,,1,866.2,15854,5605,184653,14
+1,phase1_8bit_thinking_on,1,8-bit,on,15-password,web app,10,10,True,,1,883.4,18297,5542,245249,16
+1,phase1_8bit_thinking_on,1,8-bit,on,16-timezone,web app,9,9,True,,1,689.6,15376,6582,138283,11
+2,phase2_4bit_thinking_on,1,4-bit,on,01-pomodoro,web app,5,9,False,,2,1639.6,31012,21942,120797,14
+2,phase2_4bit_thinking_on,1,4-bit,on,02-markdown,web app,10,10,True,,1,613.9,12688,4426,123964,11
+2,phase2_4bit_thinking_on,1,4-bit,on,03-expenses,web app,9,9,True,,1,1378.1,26176,11335,266651,16
+2,phase2_4bit_thinking_on,1,4-bit,on,04-kanban,web app,10,10,True,,1,961.0,18874,6579,251515,17
+2,phase2_4bit_thinking_on,1,4-bit,on,05-regex,web app,9,9,True,,1,425.2,8806,2294,56108,8
+2,phase2_4bit_thinking_on,1,4-bit,on,06-converter,web app,9,9,True,,1,784.4,15885,3422,188570,16
+2,phase2_4bit_thinking_on,1,4-bit,on,07-habits,web app,8,8,True,,1,510.2,10679,3332,69916,9
+2,phase2_4bit_thinking_on,1,4-bit,on,08-json,web app,9,9,True,,1,734.2,14971,6168,126911,11
+2,phase2_4bit_thinking_on,1,4-bit,on,09-flashcards,web app,5,10,False,,2,1283.9,24263,8440,204537,18
+2,phase2_4bit_thinking_on,1,4-bit,on,10-budget,web app,10,10,True,,1,756.6,13001,3894,92029,9
+2,phase2_4bit_thinking_on,1,4-bit,on,11-palette,web app,9,9,True,,1,925.5,15742,5845,115021,10
+2,phase2_4bit_thinking_on,1,4-bit,on,12-typing,web app,9,9,True,,1,1830.8,12357,4968,90326,11
+2,phase2_4bit_thinking_on,1,4-bit,on,13-loan,web app,9,9,True,,1,776.1,13108,5620,171514,14
+2,phase2_4bit_thinking_on,1,4-bit,on,14-csv,web app,10,10,True,,1,598.4,10039,2595,81244,9
+2,phase2_4bit_thinking_on,1,4-bit,on,15-password,web app,10,10,True,,1,592.0,17112,4988,151709,12
+2,phase2_4bit_thinking_on,1,4-bit,on,16-timezone,web app,9,9,True,,1,1828.4,13212,6574,76655,9
+3,phase3_8bit_thinking_off,1,8-bit,off,01-pomodoro,web app,5,9,False,,2,374.6,7192,1503,57748,16
+3,phase3_8bit_thinking_off,1,8-bit,off,02-markdown,web app,10,10,True,,1,602.2,12098,3596,78325,8
+3,phase3_8bit_thinking_off,1,8-bit,off,03-expenses,web app,9,9,True,,1,331.7,6767,689,48661,8
+3,phase3_8bit_thinking_off,1,8-bit,off,04-kanban,web app,10,10,True,,1,317.8,6450,230,46412,8
+3,phase3_8bit_thinking_off,1,8-bit,off,05-regex,web app,9,9,True,,1,282.1,5721,1276,37530,7
+3,phase3_8bit_thinking_off,1,8-bit,off,06-converter,web app,9,9,True,,1,193.3,3886,371,19689,4
+3,phase3_8bit_thinking_off,1,8-bit,off,07-habits,web app,8,8,True,,1,181.4,3672,249,18032,6
+3,phase3_8bit_thinking_off,1,8-bit,off,08-json,web app,9,9,True,,1,321.6,6612,1493,40927,7
+3,phase3_8bit_thinking_off,1,8-bit,off,09-flashcards,web app,5,10,False,,2,550.6,10543,2272,84920,16
+3,phase3_8bit_thinking_off,1,8-bit,off,10-budget,web app,10,10,True,,1,318.0,5792,684,47242,8
+3,phase3_8bit_thinking_off,1,8-bit,off,11-palette,web app,9,9,True,,1,428.5,8401,1571,58257,8
+3,phase3_8bit_thinking_off,1,8-bit,off,12-typing,web app,9,9,True,,1,241.7,4036,370,13336,3
+3,phase3_8bit_thinking_off,1,8-bit,off,13-loan,web app,9,9,True,,1,369.9,7009,1054,49371,8
+3,phase3_8bit_thinking_off,1,8-bit,off,14-csv,web app,10,10,True,,1,267.1,4688,151,28708,6
+3,phase3_8bit_thinking_off,1,8-bit,off,15-password,web app,9,10,False,,2,2462.6,10283,1577,51271,16
+3,phase3_8bit_thinking_off,1,8-bit,off,16-timezone,web app,5,9,False,,2,363.6,11656,3296,120502,19
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-01-url-shortener,backend from scratch,0,20,False,0,2,1361.6,15968,13377,11656,6
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-02-task-api,backend from scratch,0,20,False,0,2,1361.6,238,60,9196,5
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-03-ledger-engine,backend from scratch,0,20,False,0,2,1357.3,222,62,9274,4
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-04-kv-store,backend from scratch,0,20,False,0,2,1357.4,185,44,6069,4
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-05-fix-scheduler,bug fix,10,20,False,10,2,1357.0,270,25,11881,6
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-06-fix-markdown-compiler,bug fix,15,22,False,15,2,1356.8,529,39,22116,10
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-07-fix-query-engine,bug fix,13,22,False,13,2,1356.8,465,48,32103,11
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,t2-08-fix-rate-limiter,bug fix,20,20,True,10,1,467.2,9389,4165,56236,6

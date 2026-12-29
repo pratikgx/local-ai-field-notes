@@ -1,0 +1,5 @@
+phase,phase_folder,tier,build,thinking,runs,tasks,agent_sessions,tests_passed,tests_total,perfect_tasks,baseline_passed,wall_s,wall_min,completed_generated_tokens,reasoning_tokens,prompt_tokens,prefix_cache_tokens,requests_success,requests_cancelled,peak_memory_bytes,peak_memory_gb,power
+1,phase1_8bit_thinking_on,1,8-bit,on,1,16,18,140,149,14,,1931.3,32.2,266268,97841,3223652,3088378,253,0,54911727248,54.91,"Battery power, 96% to 39%"
+2,phase2_4bit_thinking_on,1,4-bit,on,1,16,18,140,149,14,,3258.5,54.3,260969,102422,2225273,2088888,214,0,56842810712,56.84,"Started on battery at 38%, plugged in during the run, ended on AC at 69%"
+3,phase3_8bit_thinking_off,1,8-bit,off,1,16,20,135,149,12,,2888.8,48.1,117348,20382,827766,735435,154,0,48782866016,48.78,"AC power, 74% to 98%"
+4,phase4_tier2_8bit_thinking_on,2,8-bit,on,1,8,15,58,164,1,48,1366.1,22.8,27863,17820,166319,111114,48,14,39977711224,39.98,"Started on AC at 99%, unplugged near the end, ended on battery at 100%"
