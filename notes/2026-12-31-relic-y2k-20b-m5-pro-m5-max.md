@@ -105,6 +105,8 @@ The MacBook Pro's first Base runs were on battery. I reran all three speed tests
 ## Links
 
 - Dataset (data, raw runs, the fix, scripts, charts): https://huggingface.co/datasets/pratikgx/relic-y2k-20b-mac-benchmarks
+- MLX 4-bit model (4.5 bits per weight): https://huggingface.co/pratikgx/Relic-Y2K-20B-Base-MLX-4bit
+- MLX 8-bit model (8.5 bits per weight): https://huggingface.co/pratikgx/Relic-Y2K-20B-Base-MLX-8bit
 - Results: [results/2026-12-31-relic-y2k-20b-m5-pro-m5-max.csv](../results/2026-12-31-relic-y2k-20b-m5-pro-m5-max.csv)
 
 Credit to General Reasoning for Relic-Y2K. Measurements: CC BY 4.0, attribution Pratik Gandhi.
